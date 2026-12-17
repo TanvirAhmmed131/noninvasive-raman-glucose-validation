@@ -1,4 +1,4 @@
-# raman-glucose-validation-design
+# noninvasive-raman-glucose-validation
 
 Code and derived data for:
 

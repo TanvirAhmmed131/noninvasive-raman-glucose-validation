@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the article below and this repository."
-title: "raman-glucose-validation-design: code and derived data for 'Validation design and reported error of noninvasive Raman glucose estimation'"
+title: "noninvasive-raman-glucose-validation: code and derived data for 'Validation design and reported error of noninvasive Raman glucose estimation'"
 type: software
 authors:
   - family-names: Ahmmed
@@ -10,6 +10,7 @@ authors:
     given-names: Sungho
     affiliation: "Department of Electronic Engineering, Yeungnam University, Gyeongsan, South Korea"
 license: MIT
+repository-code: "https://github.com/TanvirAhmmed131/noninvasive-raman-glucose-validation"
 version: "1.0.0"
 date-released: "2026-12-17"
 preferred-citation:
