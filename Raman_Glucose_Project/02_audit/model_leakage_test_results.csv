@@ -1,0 +1,61 @@
+test_id,test_name,model_config_id,model_family,pipeline_id,outer_fold,inner_fold,status,maximum_absolute_difference,expected_exception,observed_exception,details
+1,VALIDATION_X_CANNOT_CHANGE_FITTED_STATE,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Perturbed local validation feature copy was never passed to fit.
+2,OUTER_TEST_X_CANNOT_CHANGE_FITTED_STATE,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Perturbed raw outer-test copy was never preprocessed or passed to fit.
+3,VALIDATION_TARGET_NOT_ACCEPTED,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Fit and predict APIs have no validation-target parameter.
+4,OUTER_TARGET_ISOLATION,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Module neither imports pandas nor reads metadata; no outer target array was constructed.
+5,SCALER_TRAINING_PROVENANCE,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,NOT_APPLICABLE_PASS,,,,This frozen configuration has no model-specific scaler.
+6,REPEATED_FIT_DETERMINISM,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Repeated fitting compared all required state hashes.
+7,TRAINING_ORDER_INVARIANCE,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,Matching training rows were reversed; fit sorts by spectrum_id.
+8,REPEATED_PREDICT_DETERMINISM,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,0.0,,,Repeated validation feature prediction only.
+9,PREDICTION_COMPLETENESS_AND_SHAPE,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,,,No prediction values retained.
+10,FEATURE_CONTRACT,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,ModelContractError,ModelContractError,Exactly 940 features enforced.
+11,GLOBAL_FIT_REJECTION,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,ModelContractError,ModelContractError,All-35-patient fit rejected before estimator fitting.
+12,CONVERGENCE_WARNING_ENFORCEMENT,DUMMY_MEAN,MEAN_ONLY,PP00_RAW_MC,1,1,PASS,,ModelConvergenceError,ModelConvergenceError,Shared warning-capture helper raises ModelConvergenceError.
+1,VALIDATION_X_CANNOT_CHANGE_FITTED_STATE,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed local validation feature copy was never passed to fit.
+2,OUTER_TEST_X_CANNOT_CHANGE_FITTED_STATE,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed raw outer-test copy was never preprocessed or passed to fit.
+3,VALIDATION_TARGET_NOT_ACCEPTED,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Fit and predict APIs have no validation-target parameter.
+4,OUTER_TARGET_ISOLATION,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Module neither imports pandas nor reads metadata; no outer target array was constructed.
+5,SCALER_TRAINING_PROVENANCE,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,NOT_APPLICABLE_PASS,,,,This frozen configuration has no model-specific scaler.
+6,REPEATED_FIT_DETERMINISM,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Repeated fitting compared all required state hashes.
+7,TRAINING_ORDER_INVARIANCE,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,Matching training rows were reversed; fit sorts by spectrum_id.
+8,REPEATED_PREDICT_DETERMINISM,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,0.0,,,Repeated validation feature prediction only.
+9,PREDICTION_COMPLETENESS_AND_SHAPE,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,,,No prediction values retained.
+10,FEATURE_CONTRACT,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,ModelContractError,ModelContractError,Exactly 940 features enforced.
+11,GLOBAL_FIT_REJECTION,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,ModelContractError,ModelContractError,All-35-patient fit rejected before estimator fitting.
+12,CONVERGENCE_WARNING_ENFORCEMENT,PLS_N02,PLSR,PP01_SG15P1_MC,1,1,PASS,,ModelConvergenceError,ModelConvergenceError,Shared warning-capture helper raises ModelConvergenceError.
+1,VALIDATION_X_CANNOT_CHANGE_FITTED_STATE,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed local validation feature copy was never passed to fit.
+2,OUTER_TEST_X_CANNOT_CHANGE_FITTED_STATE,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed raw outer-test copy was never preprocessed or passed to fit.
+3,VALIDATION_TARGET_NOT_ACCEPTED,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Fit and predict APIs have no validation-target parameter.
+4,OUTER_TARGET_ISOLATION,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Module neither imports pandas nor reads metadata; no outer target array was constructed.
+5,SCALER_TRAINING_PROVENANCE,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Scaler was fitted inside training-only fit and unchanged after prediction.
+6,REPEATED_FIT_DETERMINISM,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Repeated fitting compared all required state hashes.
+7,TRAINING_ORDER_INVARIANCE,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,Matching training rows were reversed; fit sorts by spectrum_id.
+8,REPEATED_PREDICT_DETERMINISM,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,0.0,,,Repeated validation feature prediction only.
+9,PREDICTION_COMPLETENESS_AND_SHAPE,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,,,No prediction values retained.
+10,FEATURE_CONTRACT,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,ModelContractError,ModelContractError,Exactly 940 features enforced.
+11,GLOBAL_FIT_REJECTION,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,ModelContractError,ModelContractError,All-35-patient fit rejected before estimator fitting.
+12,CONVERGENCE_WARNING_ENFORCEMENT,RIDGE_A0001,RIDGE,PP01_SG15P1_MC,1,1,PASS,,ModelConvergenceError,ModelConvergenceError,Shared warning-capture helper raises ModelConvergenceError.
+1,VALIDATION_X_CANNOT_CHANGE_FITTED_STATE,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Perturbed local validation feature copy was never passed to fit.
+2,OUTER_TEST_X_CANNOT_CHANGE_FITTED_STATE,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Perturbed raw outer-test copy was never preprocessed or passed to fit.
+3,VALIDATION_TARGET_NOT_ACCEPTED,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Fit and predict APIs have no validation-target parameter.
+4,OUTER_TARGET_ISOLATION,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Module neither imports pandas nor reads metadata; no outer target array was constructed.
+5,SCALER_TRAINING_PROVENANCE,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Scaler was fitted inside training-only fit and unchanged after prediction.
+6,REPEATED_FIT_DETERMINISM,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Repeated fitting compared all required state hashes.
+7,TRAINING_ORDER_INVARIANCE,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Matching training rows were reversed; fit sorts by spectrum_id.
+8,REPEATED_PREDICT_DETERMINISM,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,0.0,,,Repeated validation feature prediction only.
+9,PREDICTION_COMPLETENESS_AND_SHAPE,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,,,No prediction values retained.
+10,FEATURE_CONTRACT,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,ModelContractError,ModelContractError,Exactly 940 features enforced.
+11,GLOBAL_FIT_REJECTION,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,ModelContractError,ModelContractError,All-35-patient fit rejected before estimator fitting.
+12,CONVERGENCE_WARNING_ENFORCEMENT,ENET_A03_L01,ELASTIC_NET,PP02_SG15P1_SNV_MC,1,1,PASS,,ModelConvergenceError,ModelConvergenceError,Shared warning-capture helper raises ModelConvergenceError.
+1,VALIDATION_X_CANNOT_CHANGE_FITTED_STATE,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Perturbed local validation feature copy was never passed to fit.
+2,OUTER_TEST_X_CANNOT_CHANGE_FITTED_STATE,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Perturbed raw outer-test copy was never preprocessed or passed to fit.
+3,VALIDATION_TARGET_NOT_ACCEPTED,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Fit and predict APIs have no validation-target parameter.
+4,OUTER_TARGET_ISOLATION,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Module neither imports pandas nor reads metadata; no outer target array was constructed.
+5,SCALER_TRAINING_PROVENANCE,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Scaler was fitted inside training-only fit and unchanged after prediction.
+6,REPEATED_FIT_DETERMINISM,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Repeated fitting compared all required state hashes.
+7,TRAINING_ORDER_INVARIANCE,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Matching training rows were reversed; fit sorts by spectrum_id.
+8,REPEATED_PREDICT_DETERMINISM,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,0.0,,,Repeated validation feature prediction only.
+9,PREDICTION_COMPLETENESS_AND_SHAPE,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,No prediction values retained.
+10,FEATURE_CONTRACT,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,ModelContractError,ModelContractError,Exactly 940 features enforced.
+11,GLOBAL_FIT_REJECTION,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,ModelContractError,ModelContractError,All-35-patient fit rejected before estimator fitting.
+12,CONVERGENCE_WARNING_ENFORCEMENT,SVR_C01_E01,RBF_SVR,PP03_SG15P1_EMSC6_MC,1,1,PASS,,ModelConvergenceError,ModelConvergenceError,Shared warning-capture helper raises ModelConvergenceError.

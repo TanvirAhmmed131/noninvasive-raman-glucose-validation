@@ -1,0 +1,387 @@
+{
+  "artifact_type": "PHASE_D_EXECUTION_PREFLIGHT",
+  "checks": [
+    {
+      "details": "",
+      "expected": "082ddabe013d86de3d5a93d972a6ab75095992ff0c0feb09ad9d9c2a1f2176f3",
+      "id": "sha256::02_audit/phase_d_statistical_analysis_protocol.md",
+      "observed": "082ddabe013d86de3d5a93d972a6ab75095992ff0c0feb09ad9d9c2a1f2176f3",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "id": "sha256::05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv",
+      "observed": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "id": "sha256::05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json",
+      "observed": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "id": "sha256::02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "observed": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "id": "sha256::01_raw_extracted/metadata.csv",
+      "observed": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::rows",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::unique_patient_id",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::positive_spectrum_counts",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::total_spectra",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::outer_folds",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::seven_patients_per_fold",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::metrics_finite",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::mse_nonnegative",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_a_patient_metrics::rmse_equals_sqrt_mse",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::rows",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::patients",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::one_fold_per_patient",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::seven_patients_per_fold",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::patient_spectrum_counts_match",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "outer_manifest::patient_fold_mapping_matches",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::rows",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::patients",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::collection_depth_complete_finite",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::skin_thickness_complete_finite",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::one_collection_depth_per_patient",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::one_skin_thickness_per_patient",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::patient_identity_match",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "metadata::patient_spectrum_counts_match",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "patient_structural_table::rows",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "patient_structural_table::schema",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "patient_structural_table::patient_id_unique",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "patient_structural_table::all_values_finite",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "patient_structural_table::total_spectra",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "all_patient_identities_match",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "{\"asymptotic_spearman_pvalue_access_present\": false, \"evaluate_sequence_valid\": true, \"frozen_constants_valid\": true, \"frozen_formula_snippets_present\": true, \"function_formula_checks\": {\"_benjamini_hochberg\": true, \"_bootstrap_primary_rho\": true, \"_cd_group_label\": true, \"_leave_one_out_influence\": true, \"_monte_carlo_permutation_test\": true, \"_run_primary_analysis\": true, \"_run_secondary_analyses\": true, \"_spearman_rho\": true}, \"preflight_prohibited_statistical_calls\": [], \"preflight_reaches_sensitive_function\": false, \"required_functions_present\": true, \"sensitive_functions_capability_guarded\": true}",
+      "expected": true,
+      "id": "future_evaluate_path_implemented",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "governed_inputs_stable_through_preflight",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": "5ee3c2d876a83e9ab7ffeaf8e0ad0fb906bdc7d41a49910ca470893421f76274",
+      "id": "script_28_bytes_match_ast_audit",
+      "observed": "5ee3c2d876a83e9ab7ffeaf8e0ad0fb906bdc7d41a49910ca470893421f76274",
+      "status": "PASS"
+    },
+    {
+      "details": "",
+      "expected": true,
+      "id": "phase_d_preflight_activity_zero",
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "created_at_utc": "2026-08-14T09:37:35Z",
+  "engine_version": "1.0",
+  "expected": {
+    "outer_folds": 5,
+    "patient_table_columns": [
+      "patient_id",
+      "outer_fold",
+      "n_spectra",
+      "collection_depth_um",
+      "skin_thickness_um",
+      "mae_mmol_L",
+      "mse_mmol2_L2",
+      "rmse_mmol_L",
+      "bias_mmol_L"
+    ],
+    "patients": 35,
+    "patients_per_fold": 7,
+    "spectra": 4341
+  },
+  "frozen_evaluate_contract": {
+    "bh_fdr_q": 0.05,
+    "bootstrap_interval": "LINEAR_PERCENTILE_2.5_97.5",
+    "bootstrap_rng_separate_from_permutation_rng": true,
+    "bootstrap_seed": 20260804,
+    "bootstrap_undefined_draw_rule": "REDRAW_CONTINUING_RNG_STREAM",
+    "bootstrap_unit": "PATIENT_PAIR",
+    "bootstrap_valid_replicates": 10000,
+    "cd_classification": "PARTIALLY PERFORMANCE-INFORMED",
+    "cd_groups": [
+      "140-200",
+      "240-270",
+      "280-320",
+      "UNMAPPED"
+    ],
+    "extreme_rule": "abs(rho_perm) >= abs(rho_obs)",
+    "interpretation": "OBSERVATIONAL_DIAGNOSTIC_NON_CAUSAL",
+    "leave_one_out": "EVERY_PATIENT; RHO_ONLY; NO_P_VALUES; NO_EXCLUSION",
+    "monte_carlo_plus_one": "(b + 1) / (B + 1)",
+    "permutations": 100000,
+    "primary": "collection_depth_um vs patient MAE; Spearman rho; two-sided",
+    "primary_permutation_seed": 20260804,
+    "secondary_family_size": 3,
+    "secondary_seeds": {
+      "CD_BIAS": 20260807,
+      "CD_RMSE": 20260806,
+      "SC_MAE": 20260805
+    }
+  },
+  "hashes": {
+    "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+    "02_audit/participant_disjoint_outer_fold_manifest.csv": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+    "02_audit/phase_d_statistical_analysis_protocol.md": "082ddabe013d86de3d5a93d972a6ab75095992ff0c0feb09ad9d9c2a1f2176f3",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+    "08_code/28_run_phase_d_diagnostic.py": "5ee3c2d876a83e9ab7ffeaf8e0ad0fb906bdc7d41a49910ca470893421f76274"
+  },
+  "in_memory_patient_table": {
+    "association_or_group_statistic_calculated": false,
+    "columns": [
+      "patient_id",
+      "outer_fold",
+      "n_spectra",
+      "collection_depth_um",
+      "skin_thickness_um",
+      "mae_mmol_L",
+      "mse_mmol2_L2",
+      "rmse_mmol_L",
+      "bias_mmol_L"
+    ],
+    "rows": 35,
+    "saved_during_preflight": false
+  },
+  "metadata_access_boundary": {
+    "access_state": "COMPLETE_PERMITTED_COLUMNS_ONLY",
+    "any_other_metadata_column_loaded": false,
+    "columns_loaded": [
+      "patient_id",
+      "collection_depth_um",
+      "skin_thickness_um"
+    ],
+    "permitted_columns": [
+      "patient_id",
+      "collection_depth_um",
+      "skin_thickness_um"
+    ],
+    "phase_b_result_accessed": false
+  },
+  "mode": "PREFLIGHT_ONLY",
+  "observed": {
+    "complete_collection_depth_patients": 35,
+    "complete_skin_thickness_patients": 35,
+    "evaluate_path_implemented": true,
+    "in_memory_patient_table_rows": 35,
+    "in_memory_patient_table_schema_exact": true,
+    "metadata_patients": 35,
+    "one_collection_depth_per_patient": true,
+    "one_skin_thickness_per_patient": true,
+    "patient_identity_match": true,
+    "phase_a_governed_inputs_valid": true,
+    "phase_a_patients": 35,
+    "phase_a_spectra": 4341,
+    "protocol_hash_valid": true
+  },
+  "operation_counters": {
+    "bootstrap_valid_replicates": 0,
+    "leave_one_out_calculations": 0,
+    "permutations_executed": 0,
+    "phase_d_statistics_calculated": false,
+    "secondary_tests_executed": 0
+  },
+  "outputs": {
+    "preflight_json": "06_diagnostics/phase_d/phase_d_execution_preflight.json"
+  },
+  "phase_d_evaluation_authorized_by_this_run": false,
+  "schema_version": "1.0",
+  "status": "PASS"
+}

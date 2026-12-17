@@ -1,0 +1,22 @@
+{
+  "bootstrap_shared_draws": true,
+  "bootstrap_unit": "participant",
+  "operations": {
+    "bootstrap_replicates": 10000,
+    "inner_predictions": 0,
+    "inner_selection_metrics": 0,
+    "inner_validation_target_values": 0,
+    "model_fits": 0,
+    "outer_evaluation_target_values": 45,
+    "outer_performance_evaluations": 6,
+    "outer_predictions": 0,
+    "preprocessing_fits": 0,
+    "publication_conversions": 0,
+    "raw_spectra_parsed": 0,
+    "reference_mapping_values": 0,
+    "training_target_values": 0
+  },
+  "prediction_lock_verified_before_targets": true,
+  "redraws": 0,
+  "status": "PASS"
+}

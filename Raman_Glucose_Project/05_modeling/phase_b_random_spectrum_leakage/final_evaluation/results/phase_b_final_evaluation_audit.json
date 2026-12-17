@@ -1,0 +1,87 @@
+{
+  "additional_metrics_calculated": false,
+  "bootstrap_contract": {
+    "discard_or_redraw": false,
+    "draws_per_stratum": 7,
+    "one_continuing_rng": true,
+    "paired_draws": true,
+    "quantile_method": "linear",
+    "replicates": 10000,
+    "seed": 20260804,
+    "strata": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unit": "PATIENT"
+  },
+  "created_at_utc": "2026-08-14T08:56:48Z",
+  "gap_sign": "PHASE_A_MINUS_PHASE_B",
+  "governing_hashes": {
+    "fold_lock_sha256": {
+      "1": "56465290d4286febafff31d234a6e97803127a4ec0ca96983dcd59c9f9acc276",
+      "2": "792d85859b838a59a449af3c66f4d667cfb540db75dbaae39ef22087a9ff6ca7",
+      "3": "b6fa3c24ce547c2376033e3008e398fa8bfb77edbb62f7c6adfaa2edb9c23009",
+      "4": "e6e9d900cd251d3ea21ae89bc2b7ff5f32528803d66a70f517711b00f626d8bc",
+      "5": "4d147ff0d999b4a3e4cc96e84293898240fbd1d482f2653f6a7efcb341568bd8"
+    },
+    "freeze_script_26_sha256": "47e7429fa57f6df162f09f443affdfb5d19d1362d6a18c532caef83668f019e6",
+    "metadata_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+    "outer_manifest_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+    "phase_a_governed_inputs": {
+      "02_audit/participant_disjoint_outer_fold_manifest.csv": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "02_audit/phase_a_final_evaluation_ci_amendment_01.md": "bd8a50e89730482f2ac380410317f534b8040a5b2d1972eca3d5dfba6c250fa2",
+      "02_audit/phase_a_final_evaluation_protocol.md": "5ba1f8bd7e3341056062bb24cef2f490044487dac0282fa267e117861b8c3f18",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48"
+    },
+    "phase_b_preflight_v2_sha256": "aef3946be53217b2d2e52dd3f5768dd400938defd1d1f1247bd51d371e315f04",
+    "protocol_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+    "protocol_sidecar_sha256": "3b86ac1c69454630bf265f28a2b8d0177598e079d17302c6267925164b5668a0",
+    "script_25_sha256": "e4691d2bf6449c68158c05450202678bf7b5dfa02cae8c6ca77e71e178440406",
+    "script_27_sha256": "e2ea25f66a6e5ab46ac10c18290d70bfc0a07ed4e5b887588f6474a031c446d6"
+  },
+  "metric_contract": {
+    "mean_patient_bias": "mean(patient Bias)",
+    "patient_metrics": [
+      "patient_id",
+      "n_spectra",
+      "mae_mmol_L",
+      "mse_mmol2_L2",
+      "rmse_mmol_L",
+      "bias_mmol_L"
+    ],
+    "pb_mae": "mean(patient MAE)",
+    "pb_rmse": "sqrt(mean(patient MSE))",
+    "secondary": [
+      "pooled MAE",
+      "pooled RMSE"
+    ]
+  },
+  "operation_counters": {
+    "bootstrap_replicates_executed": 10000,
+    "phase_a_patient_metric_recalculations": 0,
+    "phase_b_metric_calculations": 1,
+    "reference_rows_loaded": 4341,
+    "validation_optimism_gap_calculations": 2
+  },
+  "output_hashes": {
+    "phase_b_final_metrics_and_validation_optimism_gap.json": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+    "phase_b_paired_bootstrap_replicates.csv": "8fcd4adfa4c0f399b8ef00f2fd03c53071a32695db1e70f4c9fd936adf2a66f3",
+    "phase_b_patient_metrics.csv": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc"
+  },
+  "preflight_sha256": "33b735a4c5b91b448d3871e828eb1856db720227cdb05b8cbef7ca28de7b969f",
+  "reference_join": {
+    "one_to_one": true,
+    "predictions_finite": true,
+    "references_finite": true,
+    "rows": 4341
+  },
+  "schema_version": "1.0",
+  "scientific_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "spectrum_level_reference_residual_or_error_file_created": false,
+  "status": "PASS",
+  "structural_gate_status": "PASS"
+}

@@ -1,0 +1,2582 @@
+{
+  "checks": [
+    {
+      "category": "filesystem",
+      "check": "required path exists: 05_modeling/participant_disjoint_nested_cv_phase_a",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "filesystem",
+      "check": "required path exists: 02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "filesystem",
+      "check": "required path exists: 01_raw_extracted/metadata.csv",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "filesystem",
+      "check": "required path exists: 02_audit/phase_a_final_evaluation_protocol.md",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "filesystem",
+      "check": "required path exists: 08_code/22_evaluate_phase_a_locked_predictions.py",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "PB-MAE exact formula",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "PB-RMSE exact formula",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "mean patient bias exact formula",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "MARD deferred",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "range analysis deferred",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "error grid deferred",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "CI blocker",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "patient resampling unit",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "protocol",
+      "check": "preflight only",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "final manifest contains exact five expected fold-lock hashes",
+      "details": "",
+      "expected": {
+        "1": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+        "2": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+        "3": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+        "4": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+        "5": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b"
+      },
+      "observed": {
+        "1": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+        "2": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+        "3": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+        "4": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+        "5": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "final lock states that reference glucose is absent",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "final lock states that outer metrics were not calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "final lock manifest contains the exact governed path set",
+      "details": "",
+      "expected": [
+        "02_audit/model_implementation_hashes.sha256",
+        "02_audit/model_protocol_hashes.sha256",
+        "02_audit/participant_disjoint_validation_hashes.sha256",
+        "02_audit/preprocessing_implementation_hashes.sha256",
+        "02_audit/preprocessing_protocol_hashes.sha256",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_candidate_summary.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_failure_log.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_fit_ledger.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_patient_metrics.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+        "08_code/20_run_nested_cv_phase_a.py",
+        "08_code/raman_models.py",
+        "08_code/raman_preprocessing.py"
+      ],
+      "observed": [
+        "02_audit/model_implementation_hashes.sha256",
+        "02_audit/model_protocol_hashes.sha256",
+        "02_audit/participant_disjoint_validation_hashes.sha256",
+        "02_audit/preprocessing_implementation_hashes.sha256",
+        "02_audit/preprocessing_protocol_hashes.sha256",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_candidate_summary.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_failure_log.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_fit_ledger.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_patient_metrics.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+        "08_code/20_run_nested_cv_phase_a.py",
+        "08_code/raman_models.py",
+        "08_code/raman_preprocessing.py"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "all final lock-manifest governed hashes match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "final Phase A hash sidecar contains the exact governed path set",
+      "details": "",
+      "expected": [
+        "05_modeling/participant_disjoint_nested_cv_phase_a/environment.json",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_candidate_summary.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_failure_log.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_fit_ledger.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_patient_metrics.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_execution_report.md",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json"
+      ],
+      "observed": [
+        "05_modeling/participant_disjoint_nested_cv_phase_a/environment.json",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_candidate_summary.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_failure_log.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_fit_ledger.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/inner_patient_metrics.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_execution_report.md",
+        "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "all final Phase A hash-sidecar entries match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "run manifest contains the frozen number of source hashes",
+      "details": "",
+      "expected": 38,
+      "observed": 38,
+      "status": "PASS"
+    },
+    {
+      "category": "lock hierarchy",
+      "check": "all run-manifest frozen source hashes match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "top-level selection fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "one final selected-configuration row per fold",
+      "details": "",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "all final selections succeeded after development refit",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "all final selection ranks are one",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "successful top-level refit fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "exactly one successful final refit/prediction row per fold",
+      "details": "",
+      "expected": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "observed": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 1 lock-sidecar SHA-256",
+      "details": "",
+      "expected": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "observed": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 1 lock matches final lock manifest",
+      "details": "",
+      "expected": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "observed": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 1 sidecar entries all match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 1 checkpoint status",
+      "details": "",
+      "expected": "COMPLETE_AND_LOCKED",
+      "observed": "COMPLETE_AND_LOCKED",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 1 checkpoint identity",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 1 completed inner-fold count",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 1 checkpoint prediction count",
+      "details": "",
+      "expected": 718,
+      "observed": 718,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 1 checkpoint lock hash",
+      "details": "",
+      "expected": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "observed": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 1 frozen selected identity",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "observed": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 1 selected rank",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 1 selected ID agrees with frozen ranking",
+      "details": "",
+      "expected": "PP00_RAW_MC__DUMMY_MEAN",
+      "observed": "PP00_RAW_MC__DUMMY_MEAN",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 1 checkpoint and selection selected ID agree",
+      "details": "",
+      "expected": "PP00_RAW_MC__DUMMY_MEAN",
+      "observed": "PP00_RAW_MC__DUMMY_MEAN",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 1 has exactly one successful refit/prediction attempt",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 1 successful refit identity",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "observed": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 1 top-level selection agrees",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "observed": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 1 top-level successful refit agrees",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "observed": [
+        "PP00_RAW_MC__DUMMY_MEAN",
+        "PP00_RAW_MC",
+        "DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 prediction row count",
+      "details": "",
+      "expected": 718,
+      "observed": 718,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 prediction fold identity",
+      "details": "",
+      "expected": [
+        1
+      ],
+      "observed": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 has no duplicate rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 has no missing required prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 prediction_order values are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 1 prediction order is one-based sequential",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 1 selected_joint_candidate_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC__DUMMY_MEAN"
+      ],
+      "observed": [
+        "PP00_RAW_MC__DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 1 selected_pipeline_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC"
+      ],
+      "observed": [
+        "PP00_RAW_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 1 selected_model_config_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "DUMMY_MEAN"
+      ],
+      "observed": [
+        "DUMMY_MEAN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 1 preprocessing_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "d1fcbfcb6b73f807df2223851b8eb3b06192469809cfecfbab2bf6755c21c42a"
+      ],
+      "observed": [
+        "d1fcbfcb6b73f807df2223851b8eb3b06192469809cfecfbab2bf6755c21c42a"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 1 model_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "ae33d977856c4db31e2ab6d0ece3aa74c88cf55a02b886cb104434cc9c23ccf2"
+      ],
+      "observed": [
+        "ae33d977856c4db31e2ab6d0ece3aa74c88cf55a02b886cb104434cc9c23ccf2"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 1 top-level preprocessing_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "d1fcbfcb6b73f807df2223851b8eb3b06192469809cfecfbab2bf6755c21c42a",
+      "observed": "d1fcbfcb6b73f807df2223851b8eb3b06192469809cfecfbab2bf6755c21c42a",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 1 top-level model_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "ae33d977856c4db31e2ab6d0ece3aa74c88cf55a02b886cb104434cc9c23ccf2",
+      "observed": "ae33d977856c4db31e2ab6d0ece3aa74c88cf55a02b886cb104434cc9c23ccf2",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 2 lock-sidecar SHA-256",
+      "details": "",
+      "expected": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "observed": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 2 lock matches final lock manifest",
+      "details": "",
+      "expected": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "observed": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 2 sidecar entries all match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 2 checkpoint status",
+      "details": "",
+      "expected": "COMPLETE_AND_LOCKED",
+      "observed": "COMPLETE_AND_LOCKED",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 2 checkpoint identity",
+      "details": "",
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 2 completed inner-fold count",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 2 checkpoint prediction count",
+      "details": "",
+      "expected": 900,
+      "observed": 900,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 2 checkpoint lock hash",
+      "details": "",
+      "expected": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "observed": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 2 frozen selected identity",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 2 selected rank",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 2 selected ID agrees with frozen ranking",
+      "details": "",
+      "expected": "PP01_SG15P1_MC__RIDGE_A0100",
+      "observed": "PP01_SG15P1_MC__RIDGE_A0100",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 2 checkpoint and selection selected ID agree",
+      "details": "",
+      "expected": "PP01_SG15P1_MC__RIDGE_A0100",
+      "observed": "PP01_SG15P1_MC__RIDGE_A0100",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 2 has exactly one successful refit/prediction attempt",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 2 successful refit identity",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 2 top-level selection agrees",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 2 top-level successful refit agrees",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__RIDGE_A0100",
+        "PP01_SG15P1_MC",
+        "RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 prediction row count",
+      "details": "",
+      "expected": 900,
+      "observed": 900,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 prediction fold identity",
+      "details": "",
+      "expected": [
+        2
+      ],
+      "observed": [
+        2
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 has no duplicate rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 has no missing required prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 prediction_order values are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 2 prediction order is one-based sequential",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 2 selected_joint_candidate_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__RIDGE_A0100"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 2 selected_pipeline_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 2 selected_model_config_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "RIDGE_A0100"
+      ],
+      "observed": [
+        "RIDGE_A0100"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 2 preprocessing_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "cde7d8504a570a5f867916f99889b733f75a636e77a983ad36a8ae7f7433108c"
+      ],
+      "observed": [
+        "cde7d8504a570a5f867916f99889b733f75a636e77a983ad36a8ae7f7433108c"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 2 model_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "ae58d72a764175b4d799b3610131ed3f9652f7f0532e2b0b86cda93bbb74edcf"
+      ],
+      "observed": [
+        "ae58d72a764175b4d799b3610131ed3f9652f7f0532e2b0b86cda93bbb74edcf"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 2 top-level preprocessing_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "cde7d8504a570a5f867916f99889b733f75a636e77a983ad36a8ae7f7433108c",
+      "observed": "cde7d8504a570a5f867916f99889b733f75a636e77a983ad36a8ae7f7433108c",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 2 top-level model_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "ae58d72a764175b4d799b3610131ed3f9652f7f0532e2b0b86cda93bbb74edcf",
+      "observed": "ae58d72a764175b4d799b3610131ed3f9652f7f0532e2b0b86cda93bbb74edcf",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 3 lock-sidecar SHA-256",
+      "details": "",
+      "expected": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "observed": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 3 lock matches final lock manifest",
+      "details": "",
+      "expected": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "observed": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 3 sidecar entries all match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 3 checkpoint status",
+      "details": "",
+      "expected": "COMPLETE_AND_LOCKED",
+      "observed": "COMPLETE_AND_LOCKED",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 3 checkpoint identity",
+      "details": "",
+      "expected": 3,
+      "observed": 3,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 3 completed inner-fold count",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 3 checkpoint prediction count",
+      "details": "",
+      "expected": 936,
+      "observed": 936,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 3 checkpoint lock hash",
+      "details": "",
+      "expected": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "observed": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 3 frozen selected identity",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 3 selected rank",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 3 selected ID agrees with frozen ranking",
+      "details": "",
+      "expected": "PP01_SG15P1_MC__SVR_C01_E02",
+      "observed": "PP01_SG15P1_MC__SVR_C01_E02",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 3 checkpoint and selection selected ID agree",
+      "details": "",
+      "expected": "PP01_SG15P1_MC__SVR_C01_E02",
+      "observed": "PP01_SG15P1_MC__SVR_C01_E02",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 3 has exactly one successful refit/prediction attempt",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 3 successful refit identity",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 3 top-level selection agrees",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 3 top-level successful refit agrees",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__SVR_C01_E02",
+        "PP01_SG15P1_MC",
+        "SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 prediction row count",
+      "details": "",
+      "expected": 936,
+      "observed": 936,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 prediction fold identity",
+      "details": "",
+      "expected": [
+        3
+      ],
+      "observed": [
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 has no duplicate rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 has no missing required prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 prediction_order values are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 3 prediction order is one-based sequential",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 3 selected_joint_candidate_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC__SVR_C01_E02"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC__SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 3 selected_pipeline_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP01_SG15P1_MC"
+      ],
+      "observed": [
+        "PP01_SG15P1_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 3 selected_model_config_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "SVR_C01_E02"
+      ],
+      "observed": [
+        "SVR_C01_E02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 3 preprocessing_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "409465f7d2808330dacd4a12631547e483fa1045cd6904a66d7228b4326f4246"
+      ],
+      "observed": [
+        "409465f7d2808330dacd4a12631547e483fa1045cd6904a66d7228b4326f4246"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 3 model_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "0d7e79bb66b4b28cd80a3e78ea59bccad3ce2ec89c0a772d541e21ee5fba995c"
+      ],
+      "observed": [
+        "0d7e79bb66b4b28cd80a3e78ea59bccad3ce2ec89c0a772d541e21ee5fba995c"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 3 top-level preprocessing_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "409465f7d2808330dacd4a12631547e483fa1045cd6904a66d7228b4326f4246",
+      "observed": "409465f7d2808330dacd4a12631547e483fa1045cd6904a66d7228b4326f4246",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 3 top-level model_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "0d7e79bb66b4b28cd80a3e78ea59bccad3ce2ec89c0a772d541e21ee5fba995c",
+      "observed": "0d7e79bb66b4b28cd80a3e78ea59bccad3ce2ec89c0a772d541e21ee5fba995c",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 4 lock-sidecar SHA-256",
+      "details": "",
+      "expected": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "observed": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 4 lock matches final lock manifest",
+      "details": "",
+      "expected": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "observed": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 4 sidecar entries all match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 4 checkpoint status",
+      "details": "",
+      "expected": "COMPLETE_AND_LOCKED",
+      "observed": "COMPLETE_AND_LOCKED",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 4 checkpoint identity",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 4 completed inner-fold count",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 4 checkpoint prediction count",
+      "details": "",
+      "expected": 843,
+      "observed": 843,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 4 checkpoint lock hash",
+      "details": "",
+      "expected": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "observed": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 4 frozen selected identity",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 4 selected rank",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 4 selected ID agrees with frozen ranking",
+      "details": "",
+      "expected": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "observed": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 4 checkpoint and selection selected ID agree",
+      "details": "",
+      "expected": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "observed": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 4 has exactly one successful refit/prediction attempt",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 4 successful refit identity",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 4 top-level selection agrees",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 4 top-level successful refit agrees",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 prediction row count",
+      "details": "",
+      "expected": 843,
+      "observed": 843,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 prediction fold identity",
+      "details": "",
+      "expected": [
+        4
+      ],
+      "observed": [
+        4
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 has no duplicate rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 has no missing required prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 prediction_order values are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 4 prediction order is one-based sequential",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 4 selected_joint_candidate_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 4 selected_pipeline_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 4 selected_model_config_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PLS_N06"
+      ],
+      "observed": [
+        "PLS_N06"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 4 preprocessing_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "be4bbe61094b959e84d689778ef2cf699bad8397338d022cce428c30647bb7ae"
+      ],
+      "observed": [
+        "be4bbe61094b959e84d689778ef2cf699bad8397338d022cce428c30647bb7ae"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 4 model_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "15e033cec658c9304947cdeb3dba26fb7490192afb071a42d99ce036b22ca843"
+      ],
+      "observed": [
+        "15e033cec658c9304947cdeb3dba26fb7490192afb071a42d99ce036b22ca843"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 4 top-level preprocessing_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "be4bbe61094b959e84d689778ef2cf699bad8397338d022cce428c30647bb7ae",
+      "observed": "be4bbe61094b959e84d689778ef2cf699bad8397338d022cce428c30647bb7ae",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 4 top-level model_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "15e033cec658c9304947cdeb3dba26fb7490192afb071a42d99ce036b22ca843",
+      "observed": "15e033cec658c9304947cdeb3dba26fb7490192afb071a42d99ce036b22ca843",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 5 lock-sidecar SHA-256",
+      "details": "",
+      "expected": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "observed": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 5 lock matches final lock manifest",
+      "details": "",
+      "expected": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "observed": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "status": "PASS"
+    },
+    {
+      "category": "fold lock",
+      "check": "fold 5 sidecar entries all match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 5 checkpoint status",
+      "details": "",
+      "expected": "COMPLETE_AND_LOCKED",
+      "observed": "COMPLETE_AND_LOCKED",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 5 checkpoint identity",
+      "details": "",
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 5 completed inner-fold count",
+      "details": "",
+      "expected": 4,
+      "observed": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 5 checkpoint prediction count",
+      "details": "",
+      "expected": 944,
+      "observed": 944,
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "fold 5 checkpoint lock hash",
+      "details": "",
+      "expected": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "observed": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 5 frozen selected identity",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 5 selected rank",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 5 selected ID agrees with frozen ranking",
+      "details": "",
+      "expected": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "observed": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 5 checkpoint and selection selected ID agree",
+      "details": "",
+      "expected": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "observed": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 5 has exactly one successful refit/prediction attempt",
+      "details": "",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 5 successful refit identity",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "fold 5 top-level selection agrees",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 5 top-level successful refit agrees",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02",
+        "PP03_SG15P1_EMSC6_MC",
+        "PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 prediction row count",
+      "details": "",
+      "expected": 944,
+      "observed": 944,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 prediction fold identity",
+      "details": "",
+      "expected": [
+        5
+      ],
+      "observed": [
+        5
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 has no duplicate rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 has no missing required prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 prediction_order values are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "predictions",
+      "check": "fold 5 prediction order is one-based sequential",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 5 selected_joint_candidate_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC__PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 5 selected_pipeline_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "observed": [
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 5 selected_model_config_id agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "PLS_N02"
+      ],
+      "observed": [
+        "PLS_N02"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 5 preprocessing_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "161ec782908a27165656372e1ccda992874d056d3f223a80ac7bb17efe218068"
+      ],
+      "observed": [
+        "161ec782908a27165656372e1ccda992874d056d3f223a80ac7bb17efe218068"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "prediction identity",
+      "check": "fold 5 model_state_hash agrees with selection/refit",
+      "details": "",
+      "expected": [
+        "2d31af03707b7d0e73939a8a03b6fac6b55cee0a05f44e15e36c36e7dbc9b05c"
+      ],
+      "observed": [
+        "2d31af03707b7d0e73939a8a03b6fac6b55cee0a05f44e15e36c36e7dbc9b05c"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 5 top-level preprocessing_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "161ec782908a27165656372e1ccda992874d056d3f223a80ac7bb17efe218068",
+      "observed": "161ec782908a27165656372e1ccda992874d056d3f223a80ac7bb17efe218068",
+      "status": "PASS"
+    },
+    {
+      "category": "refit",
+      "check": "fold 5 top-level model_state_hash agrees with checkpoint refit",
+      "details": "",
+      "expected": "2d31af03707b7d0e73939a8a03b6fac6b55cee0a05f44e15e36c36e7dbc9b05c",
+      "observed": "2d31af03707b7d0e73939a8a03b6fac6b55cee0a05f44e15e36c36e7dbc9b05c",
+      "status": "PASS"
+    },
+    {
+      "category": "checkpoint",
+      "check": "five checkpoint fold identities are present and unique",
+      "details": "",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "consolidated predictions equal exact union of five fold files",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "total prediction rows",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "globally unique spectrum IDs",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "globally unique source rows",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "unique patients",
+      "details": "",
+      "expected": 35,
+      "observed": 35,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "no duplicate consolidated prediction rows",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "no missing consolidated prediction fields",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "all consolidated prediction values are numeric and finite",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "consolidated outer_fold identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "consolidated patient_id identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "consolidated source_row identifiers are integral",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "fold prediction counts",
+      "details": "",
+      "expected": {
+        "1": 718,
+        "2": 900,
+        "3": 936,
+        "4": 843,
+        "5": 944
+      },
+      "observed": {
+        "1": 718,
+        "2": 900,
+        "3": 936,
+        "4": 843,
+        "5": 944
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "each patient belongs to exactly one outer-test fold",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "global predictions",
+      "check": "source rows are complete zero-based sequence 0 to 4340",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "required frozen manifest columns present",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest row count",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest spectrum IDs unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest source rows unique",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "all manifest spectra are in primary cohort",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "split unit is patient_id",
+      "details": "",
+      "expected": [
+        "patient_id"
+      ],
+      "observed": [
+        "patient_id"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "outer assignment seed",
+      "details": "",
+      "expected": [
+        20260804
+      ],
+      "observed": [
+        20260804
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "prediction source_row values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "prediction patient_id values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "prediction outer_fold values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest source_row values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest patient_id values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest outer_fold values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "prediction identifiers and fold membership exactly match manifest",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "manifest assigns every patient to exactly one outer-test fold",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer manifest",
+      "check": "each outer fold has seven unique test patients",
+      "details": "",
+      "expected": {
+        "1": 7,
+        "2": 7,
+        "3": 7,
+        "4": 7,
+        "5": 7
+      },
+      "observed": {
+        "1": 7,
+        "2": 7,
+        "3": 7,
+        "4": 7,
+        "5": 7
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata declares exactly one glucose reference column",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata identifier row count",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata identifier mapping is one-to-one",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata source_row values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata patient_id values are integral for alignment",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "metadata identifiers match the frozen fold manifest one-to-one",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference mapping",
+      "check": "every prediction has exactly one future reference mapping by all four identifiers",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "reference isolation",
+      "check": "reference glucose values loaded during preflight",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "reference isolation",
+      "check": "prediction-reference relationship inspected",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "preflight",
+      "check": "preflight completed without structural exception",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "performance metrics calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "patient errors written",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "residuals written",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "confidence intervals calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "Phase B comparison calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "Phase D association calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "safety",
+      "check": "full evaluation blocked because Phase A CI definition is not frozen",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "created_at_utc": "2026-08-07T10:00:08Z",
+  "evaluation_readiness": "BLOCKED_CI_DEFINITION",
+  "expected": {
+    "fold_lock_sidecar_sha256": {
+      "1": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "2": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "3": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "4": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "5": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b"
+    },
+    "fold_prediction_counts": {
+      "1": 718,
+      "2": 900,
+      "3": 936,
+      "4": 843,
+      "5": 944
+    },
+    "outer_folds": 5,
+    "total_predictions": 4341,
+    "unique_patients": 35
+  },
+  "folds": [
+    {
+      "checkpoint_status": "COMPLETE_AND_LOCKED",
+      "lock_entries_verified": true,
+      "lock_sidecar_sha256": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+      "lock_sidecar_sha256_matches_expected": true,
+      "model_state_hash": "ae33d977856c4db31e2ab6d0ece3aa74c88cf55a02b886cb104434cc9c23ccf2",
+      "outer_fold": 1,
+      "prediction_file": "05_modeling/participant_disjoint_nested_cv_phase_a/checkpoints/outer_fold_01/outer_predictions_unreferenced.csv",
+      "prediction_file_sha256": "8593f6f3d2da01ead6df5a152e6137dccb83e7ea9771564ee495bafc62b56c2e",
+      "prediction_rows": 718,
+      "preprocessing_state_hash": "d1fcbfcb6b73f807df2223851b8eb3b06192469809cfecfbab2bf6755c21c42a",
+      "selected_joint_candidate_id": "PP00_RAW_MC__DUMMY_MEAN",
+      "unique_patients": 7,
+      "unique_spectra": 718
+    },
+    {
+      "checkpoint_status": "COMPLETE_AND_LOCKED",
+      "lock_entries_verified": true,
+      "lock_sidecar_sha256": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+      "lock_sidecar_sha256_matches_expected": true,
+      "model_state_hash": "ae58d72a764175b4d799b3610131ed3f9652f7f0532e2b0b86cda93bbb74edcf",
+      "outer_fold": 2,
+      "prediction_file": "05_modeling/participant_disjoint_nested_cv_phase_a/checkpoints/outer_fold_02/outer_predictions_unreferenced.csv",
+      "prediction_file_sha256": "70ad3ab652efe2571ea6a54854c6b49153c4dfbf1d29665a475ea823d2d29294",
+      "prediction_rows": 900,
+      "preprocessing_state_hash": "cde7d8504a570a5f867916f99889b733f75a636e77a983ad36a8ae7f7433108c",
+      "selected_joint_candidate_id": "PP01_SG15P1_MC__RIDGE_A0100",
+      "unique_patients": 7,
+      "unique_spectra": 900
+    },
+    {
+      "checkpoint_status": "COMPLETE_AND_LOCKED",
+      "lock_entries_verified": true,
+      "lock_sidecar_sha256": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+      "lock_sidecar_sha256_matches_expected": true,
+      "model_state_hash": "0d7e79bb66b4b28cd80a3e78ea59bccad3ce2ec89c0a772d541e21ee5fba995c",
+      "outer_fold": 3,
+      "prediction_file": "05_modeling/participant_disjoint_nested_cv_phase_a/checkpoints/outer_fold_03/outer_predictions_unreferenced.csv",
+      "prediction_file_sha256": "a0c416f8b57af0629bb6e252a68c09ad7f55f4dd00f9cc82e5e5362128260c53",
+      "prediction_rows": 936,
+      "preprocessing_state_hash": "409465f7d2808330dacd4a12631547e483fa1045cd6904a66d7228b4326f4246",
+      "selected_joint_candidate_id": "PP01_SG15P1_MC__SVR_C01_E02",
+      "unique_patients": 7,
+      "unique_spectra": 936
+    },
+    {
+      "checkpoint_status": "COMPLETE_AND_LOCKED",
+      "lock_entries_verified": true,
+      "lock_sidecar_sha256": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+      "lock_sidecar_sha256_matches_expected": true,
+      "model_state_hash": "15e033cec658c9304947cdeb3dba26fb7490192afb071a42d99ce036b22ca843",
+      "outer_fold": 4,
+      "prediction_file": "05_modeling/participant_disjoint_nested_cv_phase_a/checkpoints/outer_fold_04/outer_predictions_unreferenced.csv",
+      "prediction_file_sha256": "c4e35c1b79455efe05792c885ed883053becce0aeac781fc808a2e4d3b73aff7",
+      "prediction_rows": 843,
+      "preprocessing_state_hash": "be4bbe61094b959e84d689778ef2cf699bad8397338d022cce428c30647bb7ae",
+      "selected_joint_candidate_id": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "unique_patients": 7,
+      "unique_spectra": 843
+    },
+    {
+      "checkpoint_status": "COMPLETE_AND_LOCKED",
+      "lock_entries_verified": true,
+      "lock_sidecar_sha256": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b",
+      "lock_sidecar_sha256_matches_expected": true,
+      "model_state_hash": "2d31af03707b7d0e73939a8a03b6fac6b55cee0a05f44e15e36c36e7dbc9b05c",
+      "outer_fold": 5,
+      "prediction_file": "05_modeling/participant_disjoint_nested_cv_phase_a/checkpoints/outer_fold_05/outer_predictions_unreferenced.csv",
+      "prediction_file_sha256": "bd77b7ad28eb37907781e498141c886af29a92716316bdc7258f418a2b0193d5",
+      "prediction_rows": 944,
+      "preprocessing_state_hash": "161ec782908a27165656372e1ccda992874d056d3f223a80ac7bb17efe218068",
+      "selected_joint_candidate_id": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "unique_patients": 7,
+      "unique_spectra": 944
+    }
+  ],
+  "full_evaluation_authorized": false,
+  "hashes": {
+    "evaluation_protocol_sha256": "5ba1f8bd7e3341056062bb24cef2f490044487dac0282fa267e117861b8c3f18",
+    "preflight_script_sha256": "85fe6597f9e910545d403953a7ddcfacc02ab8667df50687dd63f2239aa06efa"
+  },
+  "metric_definition_status": {
+    "confidence_intervals": "NOT_FROZEN_BLOCKING_FULL_EVALUATION",
+    "consensus_error_grid": "DEFERRED_IMPLEMENTATION_NOT_FROZEN",
+    "core_patient_balanced_metrics": "EXACT_FROZEN_DEFINITIONS_PRESENT",
+    "glucose_range_performance": "DEFERRED_BOUNDARIES_NOT_FROZEN",
+    "mard": "DEFERRED_EXACT_DENOMINATOR_AND_ZERO_RULE_NOT_FROZEN",
+    "pooled_mae_rmse": "SECONDARY_DEFINITIONS_FROZEN_PRE_EVALUATION"
+  },
+  "mode": "PREFLIGHT_ONLY",
+  "paths": {
+    "evaluation_protocol": "02_audit/phase_a_final_evaluation_protocol.md",
+    "frozen_metadata": "01_raw_extracted/metadata.csv",
+    "frozen_outer_manifest": "02_audit/participant_disjoint_outer_fold_manifest.csv",
+    "phase_a_package": "05_modeling/participant_disjoint_nested_cv_phase_a",
+    "preflight_report": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_final_evaluation_preflight.json",
+    "preflight_script": "08_code/22_evaluate_phase_a_locked_predictions.py"
+  },
+  "patient_errors_written": false,
+  "performance_metrics_calculated": false,
+  "phase_a_ci_definition_status": "NOT_FROZEN",
+  "phase_b_comparisons_calculated": false,
+  "phase_d_associations_calculated": false,
+  "protocol_version": "1.0",
+  "reference_values_loaded": false,
+  "residuals_written": false,
+  "status": "PASS",
+  "summary": {
+    "fold_prediction_counts": {
+      "1": 718,
+      "2": 900,
+      "3": 936,
+      "4": 843,
+      "5": 944
+    },
+    "outer_manifest_alignment": true,
+    "reference_column_present": true,
+    "reference_mapping_integrity": true,
+    "reference_values_loaded": false,
+    "total_prediction_count": 4341,
+    "unique_patient_count": 35,
+    "unique_source_row_count": 4341,
+    "unique_spectrum_count": 4341
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "final_validation_performance_calculated": false,
+  "final_validation_reference_loaded": false,
+  "lock_commit_marker": "patient_prediction_lock.sha256",
+  "lock_written_last": true,
+  "patient_id": 1,
+  "prediction_count": 20,
+  "prediction_file_sha256": "4ab86d091ffa7ef803631cdafb0c73be5c05dbbe7597d80f5f9d15eb7eae1386",
+  "refit_audit_sha256": "848caedcb9a6ce036feea8fa03128ae3088db7e6c4cc3b5038fa3720452a300d",
+  "schema_version": "1.0",
+  "selected_model_config_id": "PLS_N15",
+  "selected_n_components": 15,
+  "selection_lock_sha256": "1f5b69b1e521e97c81facb84886cd9ccd33c9a0adbe5e8215359d8da02e7a99f",
+  "status": "COMPLETE_AND_LOCKED"
+}

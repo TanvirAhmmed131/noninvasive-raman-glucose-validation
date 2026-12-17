@@ -1,0 +1,15 @@
+{
+  "completed_at_utc": "2026-08-11T05:39:27Z",
+  "completed_candidate_partitions": 516,
+  "expected_candidate_partitions": 516,
+  "lock_commit_marker": "outer_prediction_lock.sha256",
+  "lock_written_last": true,
+  "outer_fold": 2,
+  "outer_prediction_rows": 868,
+  "outer_prediction_sha256": "b66f2fd945ec5849aa7ca38a779f34791519ce6aba96c0a1e3f35e42b80ad01a",
+  "outer_refit_audit_sha256": "eeaec6e82fb150817d6572ac23f79ee0fd3bc6eb24ca4968b1f18861a9428792",
+  "outer_test_performance_calculated": false,
+  "outer_test_reference_loaded": false,
+  "selected_joint_candidate_id": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+  "status": "COMPLETE_AND_LOCKED"
+}

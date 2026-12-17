@@ -1,0 +1,529 @@
+{
+  "acceptance_statement": "Patient 1 existing runtime is accepted as an immutable completed Phase C reference-free prediction commit under Amendment 02.",
+  "activity": {
+    "final_validation_glucose_loaded": false,
+    "final_validation_performance_calculated": false,
+    "model_fits": 0,
+    "new_predictions": 0,
+    "oof_archival_candidate_aggregates_recomputed_from_committed_sums": 8,
+    "preprocessing_fits": 0,
+    "raw_glucose_values_loaded": 0,
+    "reference_rows_loaded": 0,
+    "runtime_files_modified": 0
+  },
+  "artifact_type": "PHASE_C_PATIENT_01_FORENSIC_RECOVERY_AUDIT",
+  "authorities": {
+    "all_25_historical_governed_hashes_valid": true,
+    "amendment_02_sha256": "2d682ff290b1182a513147a65c2293e2c799b0151af4ed1f34cf4094d7b1e003",
+    "historical_preflight_sha256": "b3684a9f9dd2add2cb7aaffab9b22792bb280a73a5f53c305746de09849e4dbb",
+    "historical_preflight_status": "PASS",
+    "historical_preflight_zero_activity": true,
+    "historical_script_31_sha256": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+    "script_32_sha256": "76e97b236da8f89c945fae3723bee6f17c6fa02989c8004ad0f5fccf6745459e"
+  },
+  "candidate_reconstruction": {
+    "archive_comparison_tolerance_used_for_ranking": false,
+    "blocks_per_candidate": 10,
+    "candidate_aggregates": [
+      {
+        "model_config_id": "PLS_N02",
+        "n_components": 2,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 3.7130056112092142,
+        "pooled_oof_rmse": 4.4268691054546165,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 360.1615442872938,
+        "sum_squared_error": 1900.92549745237
+      },
+      {
+        "model_config_id": "PLS_N04",
+        "n_components": 4,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 3.791779472592064,
+        "pooled_oof_rmse": 4.658246078344605,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 367.80260884143024,
+        "sum_squared_error": 2104.8278830620507
+      },
+      {
+        "model_config_id": "PLS_N06",
+        "n_components": 6,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 3.411600209235794,
+        "pooled_oof_rmse": 4.322286993663446,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 330.925220295872,
+        "sum_squared_error": 1812.169990992442
+      },
+      {
+        "model_config_id": "PLS_N08",
+        "n_components": 8,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 3.0797864642533583,
+        "pooled_oof_rmse": 3.882541934653562,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 298.73928703257576,
+        "sum_squared_error": 1462.190791811312
+      },
+      {
+        "model_config_id": "PLS_N10",
+        "n_components": 10,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 2.8479634748738145,
+        "pooled_oof_rmse": 3.5984223393682417,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 276.25245706276,
+        "sum_squared_error": 1256.0184032490479
+      },
+      {
+        "model_config_id": "PLS_N12",
+        "n_components": 12,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 2.3620641373833067,
+        "pooled_oof_rmse": 3.065246514438933,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 229.12022132618077,
+        "sum_squared_error": 911.3864108451626
+      },
+      {
+        "model_config_id": "PLS_N15",
+        "n_components": 15,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 2.313486701328973,
+        "pooled_oof_rmse": 2.999774789347766,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 224.40821002891036,
+        "sum_squared_error": 872.8689323202243
+      },
+      {
+        "model_config_id": "PLS_N20",
+        "n_components": 20,
+        "oof_identity_count": 97,
+        "pooled_oof_mae": 2.8256929761932073,
+        "pooled_oof_rmse": 3.6542415465549314,
+        "stored_aggregate_comparison_within_absolute_1e_12": true,
+        "successful_blocks": 10,
+        "sum_absolute_error": 274.0922186907411,
+        "sum_squared_error": 1295.2876842151131
+      }
+    ],
+    "candidate_count": 8,
+    "metadata_glucose_loaded": false,
+    "oof_identities_per_candidate": 97,
+    "ranking": [
+      "PLS_N15",
+      "PLS_N12",
+      "PLS_N10",
+      "PLS_N20",
+      "PLS_N08",
+      "PLS_N06",
+      "PLS_N02",
+      "PLS_N04"
+    ],
+    "ranking_rule": [
+      "lowest_unrounded_pooled_oof_rmse",
+      "tie_only_if_abs_r_i_minus_r_min_strictly_less_than_1e-12",
+      "smallest_n_components_among_tied_candidates"
+    ],
+    "recomputed_selected_model_config_id": "PLS_N15",
+    "recomputed_selected_n_components": 15,
+    "recomputed_selected_oof_mae": 2.3134867013289733,
+    "recomputed_selected_oof_rmse": 2.999774789347766,
+    "runner_up_model_config_id": "PLS_N12",
+    "runner_up_oof_rmse": 3.065246514438933,
+    "selection_margin": 0.06547172509116672,
+    "source": "80_COMMITTED_GOVERNED_BUNDLE_SUFFICIENT_STATISTICS"
+  },
+  "check_summary": {
+    "failed": 0,
+    "passed": 18,
+    "total": 18
+  },
+  "checks": [
+    {
+      "id": "historical_authorities_hash_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "runtime_inventory_exact_88",
+      "status": "PASS"
+    },
+    {
+      "id": "inner_manifest_patient01_exact",
+      "status": "PASS"
+    },
+    {
+      "id": "all_80_bundles_success_and_self_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "all_candidates_exact_97_oof_identities",
+      "status": "PASS"
+    },
+    {
+      "id": "original_selection_rule_recomputed",
+      "status": "PASS"
+    },
+    {
+      "id": "pls_n15_remains_unique_winner",
+      "status": "PASS"
+    },
+    {
+      "id": "serialization_defect_confirmed",
+      "status": "PASS"
+    },
+    {
+      "id": "narrow_in_memory_normalization_restores_semantics",
+      "status": "PASS"
+    },
+    {
+      "id": "selection_lock_chain_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "final_prediction_reference_free_and_exact",
+      "status": "PASS"
+    },
+    {
+      "id": "prediction_vector_hash_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "final_validation_identity_hash_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "final_refit_and_checkpoint_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "patient_prediction_lock_exact_and_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "historical_engine_order_and_target_isolation_valid",
+      "status": "PASS"
+    },
+    {
+      "id": "runtime_unchanged_during_checks",
+      "status": "PASS"
+    },
+    {
+      "id": "zero_prohibited_activity",
+      "status": "PASS"
+    }
+  ],
+  "corrected_v2_engine_created": false,
+  "created_at_utc": "2026-08-24T10:20:00Z",
+  "data_access_boundary": {
+    "final_validation_performance_calculated": false,
+    "final_validation_prediction_reference_join_executed": false,
+    "final_validation_reference_loaded": false,
+    "inner_recomputation_source": "COMMITTED_BUNDLE_SSE_AND_SAE_ONLY",
+    "metadata_access_mode": "SHA256_BYTES_ONLY",
+    "metadata_glucose_loaded": false,
+    "metadata_parsed": false
+  },
+  "decision": {
+    "acceptance_statement": "Patient 1 existing runtime is accepted as an immutable completed Phase C reference-free prediction commit under Amendment 02.",
+    "corrected_v2_requires_separate_preflight": true,
+    "historical_script_31_must_not_be_used_for_new_patients": true,
+    "no_rerun_authorized_or_required": true,
+    "only_blocker_was_serialization_validator_defect": true,
+    "patient_01_accepted_without_rerun": true,
+    "phase_c_final_performance_evaluation_authorized": false
+  },
+  "evaluation_authorized_by_this_audit": false,
+  "final_performance_evaluation_authorized": false,
+  "final_prediction_audit": {
+    "final_validation_identity_hash_valid": true,
+    "final_validation_identity_sha256": "8272412a598078fb96460fd1a8f0d1443094d8a184dc914af087c999e583ebae",
+    "model_bound_state_hash": "fa1e02a0b8f0dfba99927c017f470341a145d04956dcdeaa5f92f2fb33a9c5a3",
+    "prediction_file_sha256": "0d82cfcf73a9a091502b97d5f2984d9aa8499e60bcf94486e603f27019a92ef7",
+    "prediction_rows": 20,
+    "prediction_values_serialized_in_recovery_audit": false,
+    "prediction_vector_hash_valid": true,
+    "prediction_vector_sha256": "595d198a6564719f168edfb75cc845dd474095f2f1259fb014d49bf9d4a20524",
+    "predictions_all_finite": true,
+    "preprocessing_bound_state_hash": "d499949dac79c8e00b97929779efad8474b6b5895f5eb6e11a80cdc8d72abbda",
+    "prohibited_columns_present": false,
+    "reference_free": true,
+    "reference_values_loaded": 0,
+    "schema": [
+      "patient_id",
+      "spectrum_id",
+      "source_row",
+      "analysis_day",
+      "prediction_mmol_L",
+      "selected_model_config_id",
+      "selected_n_components",
+      "selection_lock_sha256",
+      "preprocessing_bound_state_hash",
+      "model_bound_state_hash"
+    ],
+    "schema_exact": true,
+    "selected_model_config_id": "PLS_N15",
+    "selected_n_components": 15,
+    "selection_lock_sha256": "cea63bb17c6fb2771cc66d6166c470e5c5d68cc08e5a1f97854b6659da0f6477",
+    "unique_composite_identities": 20,
+    "unique_source_rows": 20,
+    "unique_spectrum_ids": 20
+  },
+  "final_refit_and_checkpoint": {
+    "checkpoint_prediction_count": 20,
+    "checkpoint_status": "COMPLETE_AND_LOCKED",
+    "fallback_used": false,
+    "final_refit_audit_sha256": "974f33383629b02124b0f742391dcce51472773bd41a0f0dfcaaf21a8788e3d9",
+    "final_refit_status": "PASS",
+    "final_validation_performance_calculated": false,
+    "final_validation_reference_loaded": false,
+    "lock_written_last": true,
+    "referenced_file_hashes_valid": true,
+    "refit_attempt_count": 1
+  },
+  "historical_script_31_retired_for_new_patients_pending_separate_v2_preflight": true,
+  "immutability": {
+    "pinned_external_hashes_unchanged": true,
+    "runtime_bytes_unchanged": true,
+    "runtime_directories_unchanged": true,
+    "runtime_modified": false,
+    "runtime_snapshot_after_checks_sha256": "3e595111407c15931edc2f31d812b126e0652caab24b715a265a6d7168583bfd",
+    "runtime_snapshot_before_sha256": "3e595111407c15931edc2f31d812b126e0652caab24b715a265a6d7168583bfd"
+  },
+  "inner_bundle_audit": {
+    "bundle_memberships_valid": true,
+    "bundle_prediction_hashes_valid": true,
+    "bundle_self_digests_valid": true,
+    "configurations": 8,
+    "held_out_blocks_per_candidate": 10,
+    "inner_bundles": 80,
+    "preprocessing_state_constant_within_block": true,
+    "successful_inner_bundles": 80
+  },
+  "inner_manifest": {
+    "calibration_identity_hash": "fbfafe2190238610ef730802356a5efbb1c44bdc069d7caf155913b625637eba",
+    "eligible_patients": 33,
+    "patient_01_block_counts": [
+      12,
+      12,
+      12,
+      9,
+      12,
+      7,
+      8,
+      8,
+      9,
+      8
+    ],
+    "patient_01_calibration_rows": 97,
+    "schema": [
+      "patient_id",
+      "spectrum_id",
+      "source_row",
+      "analysis_day",
+      "phase_c_role",
+      "inner_block"
+    ],
+    "target_columns_loaded": [],
+    "total_rows": 3279
+  },
+  "no_rerun_authorized_or_required": true,
+  "patient_prediction_lock": {
+    "all_member_hashes_valid": true,
+    "duplicate_members": 0,
+    "external_members": 27,
+    "historical_preflight_entry_valid": true,
+    "historical_script_entry_valid": true,
+    "lock_sha256": "1f578ad79eff20c00cb09b01df6f931a052207545a517183838a6a5bed31ce67",
+    "member_count": 114,
+    "member_set_exact": true,
+    "metadata_access_mode": "SHA256_BYTES_ONLY",
+    "metadata_values_parsed": false,
+    "pinned_external_governance_valid": true,
+    "runtime_members_excluding_lock": 87,
+    "strict_ascii_lf": true,
+    "strictly_sorted": true,
+    "unsafe_members": 0
+  },
+  "required_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+  "rerun_authorized": false,
+  "resume_authorized": false,
+  "run_manifest": {
+    "engine_sha256": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+    "final_performance_calculation_authorized": false,
+    "final_validation_reference_access_authorized": false,
+    "patient_id": 1,
+    "preflight_sha256": "b3684a9f9dd2add2cb7aaffab9b22792bb280a73a5f53c305746de09849e4dbb",
+    "valid": true
+  },
+  "runtime_inventory": {
+    "extra_files": 0,
+    "inner_json_bundles": 80,
+    "missing_files": 0,
+    "runtime_directories": 9,
+    "runtime_files": 88,
+    "runtime_member_sha256": {
+      "candidate_summary.json": "586af718e9ec60500f8e579037f484787e093fe2b895d05a3c0c2c07ff78ea01",
+      "checkpoint_state.json": "f14fd4702d2f55be90bd5eb91bdf720ee5a52fe327f40bd935757c30e424cb4c",
+      "final_predictions_unreferenced.csv": "0d82cfcf73a9a091502b97d5f2984d9aa8499e60bcf94486e603f27019a92ef7",
+      "final_refit_audit.json": "974f33383629b02124b0f742391dcce51472773bd41a0f0dfcaaf21a8788e3d9",
+      "final_refit_intent.json": "df06fd2435f685fc1063e3cff38bbc4a364fcf14611699b7b0cdd95c46ff88a2",
+      "inner/PLS_N02/block_01.json": "8ee21c7c144e3494914629d66a96993897a639ea76f043277b2a63ae2824cfc1",
+      "inner/PLS_N02/block_02.json": "95c0dc8ed477f06a0ef1d272c4bacd38c3db4bdf72c6142489a19e8e0aab2114",
+      "inner/PLS_N02/block_03.json": "8dc82660a83193f8badb967f67fb10bc13060cfcbde395e6cbd1f0902721b0df",
+      "inner/PLS_N02/block_04.json": "d2ad069a8b547a491a699136510bdf266157c28e3479aec75d1f5d92a680de92",
+      "inner/PLS_N02/block_05.json": "fe955bf26b0f106460d97b2b244418badfd3e2028259f5eb712fcb8a792f881d",
+      "inner/PLS_N02/block_06.json": "6058f36f22e966c820a4ebd1226f21c0ecd130114e74d180507076d926257695",
+      "inner/PLS_N02/block_07.json": "a23dd390fb6fba3d79f110b8ade415cdb4200c906edbfb959ee803354c08f6bc",
+      "inner/PLS_N02/block_08.json": "a3ea408ad206dcf8132ccfb9c9ad562b62a67310ad2f079ad915af06a1a05c17",
+      "inner/PLS_N02/block_09.json": "3f0da07b47bbc23a9c3796c81e0af91d215122296c6a56834bc85c3cb820e85d",
+      "inner/PLS_N02/block_10.json": "91ef474c81cbe32056b3b0f86232b23c7e93c9a4249db5dc2ad8dc2275ffc30e",
+      "inner/PLS_N04/block_01.json": "b9113b04fdefe2b012ec0dff7550cc00f2521009d33e473fb8f042e75c9d9bb2",
+      "inner/PLS_N04/block_02.json": "372c6c6fc1535886e1feafd129a77a48855c4daf42f4fbc8de3589583ade1611",
+      "inner/PLS_N04/block_03.json": "d605aed042afe0d95d6639e31dde74216f05c824c33ebab8c05a87d6fb7ce2d8",
+      "inner/PLS_N04/block_04.json": "55373c5db35ea216fe4ce6077f148e90feb36419eed2cb63e5f6075b93f495a2",
+      "inner/PLS_N04/block_05.json": "3305b705caa26263703bcb43bdae3ca0ac6b34518abed47a0800f494d270df22",
+      "inner/PLS_N04/block_06.json": "f23511e4eec9999080ad42b558137c1e5b2b0d04265ec7a11fe5edebb3b0f279",
+      "inner/PLS_N04/block_07.json": "c479d3358df3834f923126feadb6975a024dd395caf4ebcd566b29af23f5b85b",
+      "inner/PLS_N04/block_08.json": "6142898268cbdd8a4ecefe3cef7d457bd833eaf4ff6ddab7dcbcffad81329693",
+      "inner/PLS_N04/block_09.json": "27e40af0c686b84bfa0640dcbcfcb7e43727753c22052256699fc98466317e6e",
+      "inner/PLS_N04/block_10.json": "f411fd627b46215270088eb5b4b5303f492135a45341e54eb20cc901ae7f084b",
+      "inner/PLS_N06/block_01.json": "d264aac2d7aecbc7e493eaba833fe31bd4f4d91b82273bdc47e36d597df4019e",
+      "inner/PLS_N06/block_02.json": "3fcdc560b057710291e58460b167c1fcaf8a7eb64a9e3db8d62b8468d0cb24d7",
+      "inner/PLS_N06/block_03.json": "1e4e35c59fdda96b06ab454683e6f59e7ee615fabe47e3eee7b57818a01b5ba1",
+      "inner/PLS_N06/block_04.json": "3d19991012e9664a5c40afd9d920830b5ae97c490367db9cd484c7e595fd3bca",
+      "inner/PLS_N06/block_05.json": "d817deb120329d6c6f481a0a91b8e5139dc2d8adbe672465fe2d9dedab0a13d3",
+      "inner/PLS_N06/block_06.json": "be21de795ee58e598e8cfc813f2c86b9b0fd0a7c379cd6a3a1c1ea20869982cd",
+      "inner/PLS_N06/block_07.json": "1c57363b80aafa04f7eed9b606cdaad77792d8e2b823d6e6db2f410a9fc50bfe",
+      "inner/PLS_N06/block_08.json": "582e1fd505dba1cd363bed2982fb76a1940c70739f4a92d277c8c9af2a89f2bf",
+      "inner/PLS_N06/block_09.json": "c43c901290db51f4d968b172044821e05fc973a6c7210a8c4097ae85c88e5a01",
+      "inner/PLS_N06/block_10.json": "fc8da320947feb23dc0f0d3004e2976ae5ecfe2f79646b3263594cb3ec936713",
+      "inner/PLS_N08/block_01.json": "8d4895db85be18430e0d0f37042536d526811f145ffb25a3039dda04d3f089fc",
+      "inner/PLS_N08/block_02.json": "ee343906de57d965cb4183b57c08dae61ddf1f80cc49c1f1048fc119f5ef3c95",
+      "inner/PLS_N08/block_03.json": "47848e3ccef7fe4df23cf765e3037529ff4097f92a79d178fa73d09c90e04b49",
+      "inner/PLS_N08/block_04.json": "86a81ee68822c220978f152d3b6a8d536f77efe30aff489dc9f4e2c71d65a214",
+      "inner/PLS_N08/block_05.json": "94c7eee73286e02d1f4fac4047470530e88c16ebe3699988b8a3d9a83bdb22d8",
+      "inner/PLS_N08/block_06.json": "907c1a2a899fdb66ba7af2b68cd912d94a01ae0f46f3b5a759b5d2044dea86ef",
+      "inner/PLS_N08/block_07.json": "6ad431e496c5816d3f0d761002d22b21032fd07a55b3a2c34ae9318cd70893ac",
+      "inner/PLS_N08/block_08.json": "ea4440c2691e58ac5e1e55d8372f29179937a0a49172400847b1d2c9b60909e5",
+      "inner/PLS_N08/block_09.json": "c3c7f5ccd2aafd3037907e7cfb7fa6b4afb4706bd7992f5f46c71307e08c03e9",
+      "inner/PLS_N08/block_10.json": "f727c76649c6db6317f3e4e54b28a3be4c2c2a2830a8a50c6d3091e9a543f530",
+      "inner/PLS_N10/block_01.json": "5d5dd2aa1d60937a140db684247a5695d0fc355d7c1f0280693b4e4a9cfce918",
+      "inner/PLS_N10/block_02.json": "4fcbc32e947a7287c6c3a4fae13a554c3dad6d4384dc1a14d4279390cb91f121",
+      "inner/PLS_N10/block_03.json": "23de1282b0e4e8e54a73388c5f71ab6b37959e64c6402e9ccd13a10d5c8b1455",
+      "inner/PLS_N10/block_04.json": "4611e03b2f7f5fd402477a190a5651d8d0887190b16e37d64fdadbd30f1ec1d2",
+      "inner/PLS_N10/block_05.json": "f4e07ce4d2979fd0dd86099c1a196a4bafa76df32a80c8b3e02e80ea37a166f7",
+      "inner/PLS_N10/block_06.json": "b93e39abbf253661d3e9a5f9724ea4dac3ea019b4233715a5b8895f1ea4837f7",
+      "inner/PLS_N10/block_07.json": "e4fad4f3f3f3a9e9f90be744054f64ace52317f21b074deeee354d336ee903f7",
+      "inner/PLS_N10/block_08.json": "9c8155baf0390afce516f0adad04a58f680978ade39f58bab6780076f7e292af",
+      "inner/PLS_N10/block_09.json": "dece3d40ed6d1faf483d1c9507dca55f6e760088ca7f82990d57329b6da4bc27",
+      "inner/PLS_N10/block_10.json": "d898ad59f57d055a09529f6e28699cc1701791c3b1db329dc86a62a01672f865",
+      "inner/PLS_N12/block_01.json": "80546031066c24dc2a54bce23893ad712777cb2b7e80bc3867f4812f268d4583",
+      "inner/PLS_N12/block_02.json": "fc9f8a1200abc51929f8e6162b69a9449af6220a2a6455d2fdd22dbed26c9926",
+      "inner/PLS_N12/block_03.json": "38a0e0cb0328c8e667deca26f3ae25de7064fe7bfc01e9142105720d282d5a00",
+      "inner/PLS_N12/block_04.json": "f75e371ece8da8e83159fab00a2c62f7398d691bd8bad07c021f0da4b32e3e96",
+      "inner/PLS_N12/block_05.json": "d4a7199aa248f0c3c3c3608149f2e8e459a5a40504a0e856ac9087eb2820a3f9",
+      "inner/PLS_N12/block_06.json": "9a654ecd34e5274952673ea94a2f489b724beee9dac67a34c823a04d46d24c6a",
+      "inner/PLS_N12/block_07.json": "cea7b9bc7c9831bbd70c4ceb6ea9704caa2b6dc10107696ff7ac2f926a126eea",
+      "inner/PLS_N12/block_08.json": "77bc96e31d057202a10efe9230445a36df667f10394be3048fe139f981ffd810",
+      "inner/PLS_N12/block_09.json": "eb723df0ffa53375733faba29c3980ee8061e4d705377989f274278a0d5ca25b",
+      "inner/PLS_N12/block_10.json": "8ad610e029675dde396c862a6b995306b7eb4d518d7937135c378958d6d88fd2",
+      "inner/PLS_N15/block_01.json": "e7e6f7b401e197c2a3d4b30b4e53988ea17fe27ca36646c8a1b7db5a6a0a8b0f",
+      "inner/PLS_N15/block_02.json": "83d24b43546b22acc80cf274792bafa4355b961002fecda9776985c2bb3844ff",
+      "inner/PLS_N15/block_03.json": "74d0c859c57a530a1619315d1a63bd21013373d9f2f6df6c66a605666f7b99b5",
+      "inner/PLS_N15/block_04.json": "92b6a42e508287e4794e487ef9493b1844a8cb0b60b9d02dd3c8063d3920b188",
+      "inner/PLS_N15/block_05.json": "7e7d4322151216341ffd9ca777ef7a712dc9410d8ebef944f52fb81e47709aff",
+      "inner/PLS_N15/block_06.json": "0e9a3e8f9208deb713a2f0faa75dd8fca8ba09964a9f6e748782ee674f0afecb",
+      "inner/PLS_N15/block_07.json": "4e5d66eaceb07163d774e3b712b7aa3b172fc48a3e74ef9c85499e77da41944e",
+      "inner/PLS_N15/block_08.json": "f9189492da83989afa822e7fa56cb3b07bf97c540a8cc75849e5bb5eeda4c600",
+      "inner/PLS_N15/block_09.json": "f7f2b1e6c93fc7ea1d21b3cd3ea83af7b7e6550aa46402d67c1ff9f3e06ebb35",
+      "inner/PLS_N15/block_10.json": "f949027dfd8306ebcdd78870d2984cbe6ce98307068fd2c0acfbc0ebd8a75a64",
+      "inner/PLS_N20/block_01.json": "973429d334dd5410b770630d6c08ff0a10f45023b8428edf1863de9ec0059273",
+      "inner/PLS_N20/block_02.json": "7eb7be23b16ed65717380685854e66cd2ea4a006bfca306a4ea343af3cf2cf5e",
+      "inner/PLS_N20/block_03.json": "239939ebe2d1ae58a6caa7abf788f1e8eb42fde864bcf493199bc924b34e8695",
+      "inner/PLS_N20/block_04.json": "8167aa8ab9be3fe603245d6f37882c2eb8014040d036a805abf3e73cf6cbe9f2",
+      "inner/PLS_N20/block_05.json": "b078ade3baf6cbfe7281d9de293ec9b8fdad490dfbda835082c5370d41a4bb47",
+      "inner/PLS_N20/block_06.json": "b6882e4ec9b83cafcd942369bd34aada782344c1dd14528a5c9881962c07328c",
+      "inner/PLS_N20/block_07.json": "8485b52f114edf7ffdf7da77313b56e40ac193647e3b7708b8c34655a36e48e7",
+      "inner/PLS_N20/block_08.json": "6964eae8e1112a3d77fa516d7debbb17b429bd607a78171ee522c0adeb0f5cb4",
+      "inner/PLS_N20/block_09.json": "80addd70058f8cbf21f1c250d8aabefcffe8db047bef09610dde3b8e06f18409",
+      "inner/PLS_N20/block_10.json": "2a63e638469a08d9b6c53a685bed8e90e1d80705d4fec3f3f6448ce5c496486d",
+      "patient_prediction_lock.sha256": "1f578ad79eff20c00cb09b01df6f931a052207545a517183838a6a5bed31ce67",
+      "patient_run_manifest.json": "66fc0cbacd03ec7b039b729a0d642a6857f12c62ef257da3a500db10293d49ac",
+      "patient_selection_lock.json": "cea63bb17c6fb2771cc66d6166c470e5c5d68cc08e5a1f97854b6659da0f6477"
+    },
+    "runtime_snapshot_sha256": "3e595111407c15931edc2f31d812b126e0652caab24b715a265a6d7168583bfd",
+    "symlinks": 0,
+    "top_level_governed_files": 8
+  },
+  "schema_version": "1.0",
+  "scope": "FORENSIC_RECOVERY_VALIDATION_ONLY",
+  "selection_chain": {
+    "calibration_identity_sha256": "fbfafe2190238610ef730802356a5efbb1c44bdc069d7caf155913b625637eba",
+    "candidate_summary_hash_matches_selection_lock": true,
+    "candidate_summary_sha256": "586af718e9ec60500f8e579037f484787e093fe2b895d05a3c0c2c07ff78ea01",
+    "patient_selection_lock_sha256": "cea63bb17c6fb2771cc66d6166c470e5c5d68cc08e5a1f97854b6659da0f6477",
+    "selected_model_config_id": "PLS_N15",
+    "selected_n_components": 15,
+    "selection_evidence_coherent": true,
+    "selection_lock_matches_checkpoint": true,
+    "selection_lock_matches_final_refit_audit": true,
+    "selection_lock_matches_final_refit_intent": true
+  },
+  "serialization_defect": {
+    "archive_comparison_absolute_tolerance": 1e-12,
+    "archive_comparison_relative_tolerance": 0.0,
+    "archive_tolerance_used_for_ranking": false,
+    "candidate_summary_string_true_count": 16,
+    "historical_selection_ranking_hash": "87ef6702b215bb1bf2bf9395758a7cd22285bc52d702455f11da511cd7e2ec48",
+    "historical_string_ranking_hash_valid": true,
+    "max_independent_aggregation_deltas": {
+      "historical_order_mae_delta": 8.881784197001252e-16,
+      "historical_order_rmse_delta": 4.440892098500626e-16,
+      "historical_order_sae_delta": 5.684341886080802e-14,
+      "historical_order_sse_delta": 4.547473508864641e-13
+    },
+    "normalization_applied_in_memory_only": true,
+    "normalization_rule": {
+      "False": false,
+      "True": true
+    },
+    "numpy_all_returns_numpy_bool": true,
+    "numpy_bool_bypasses_historical_numeric_branches": true,
+    "runner_up": "PLS_N12",
+    "runner_up_pooled_oof_rmse": 3.065246514438933,
+    "selection_lock_string_true_count": 8,
+    "selection_margin": 0.06547172509116672,
+    "serialization_defect_confirmed": true,
+    "string_boolean_paths_confined_to_valid_fields": true,
+    "winner": "PLS_N15",
+    "winner_n_components": 15,
+    "winner_pooled_oof_mae": 2.3134867013289733,
+    "winner_pooled_oof_rmse": 2.999774789347766
+  },
+  "static_historical_engine_audit": {
+    "final_prediction_lock_reference_free": true,
+    "final_publisher_exact_reference_free_schema_confirmed": true,
+    "final_route_metric_reduction_calls": [],
+    "final_validation_performance_calculation_present": false,
+    "final_validation_prediction_present": true,
+    "final_validation_route_reaches_reference_loader": false,
+    "final_validation_target_or_reference_loader_present": false,
+    "heldout_calibration_reference_load_line": 1848,
+    "heldout_prediction_before_calibration_reference_load": true,
+    "heldout_prediction_line": 1830,
+    "historical_patient_route_executed": false,
+    "historical_script_imported": false,
+    "phase_c_performance_counter_writes": 0,
+    "serialization_defect_source_confirmed": true,
+    "temporal_structure_loaded_with_safe_columns_only": true
+  },
+  "status": "PASS"
+}

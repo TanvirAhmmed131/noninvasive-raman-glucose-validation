@@ -1,0 +1,761 @@
+{
+  "checks": [
+    {
+      "category": "dataset",
+      "check": "metadata_columns_exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "exactly_4341_spectra",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "spectrum_ids_unique",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "source_rows_unique",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "source_rows_zero_based_sequential",
+      "details": "",
+      "expected": [
+        0,
+        4340
+      ],
+      "observed": [
+        0,
+        4340
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "exactly_35_patients",
+      "details": "",
+      "expected": 35,
+      "observed": 35,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "no_qc_exclusion",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "mapping",
+      "check": "outer_reference_mapping_preserved",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "mapping",
+      "check": "inner_reference_mapping_preserved",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "five_outer_folds",
+      "details": "",
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "outer_fold_labels_exact",
+      "details": "",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "each_spectrum_once_as_outer_test",
+      "details": "",
+      "expected": 1,
+      "observed": [
+        1
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "development_test_spectrum_overlap_zero",
+      "details": "",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "same_patient_development_test_overlap_present",
+      "details": "Intentional subject overlap.",
+      "expected": "positive in every fold",
+      "observed": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer",
+      "check": "patient_stratification_even_as_feasible",
+      "details": "",
+      "expected": "maximum per-patient fold difference <= 1",
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "inner",
+      "check": "four_inner_folds_per_outer",
+      "details": "",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "observed": "exact for all five outer folds",
+      "status": "PASS"
+    },
+    {
+      "category": "inner",
+      "check": "each_development_spectrum_once_as_inner_validation",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "inner",
+      "check": "training_validation_spectrum_overlap_zero",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "inner",
+      "check": "same_patient_training_validation_overlap_present",
+      "details": "Intentional subject overlap.",
+      "expected": "positive in all 20 partitions",
+      "observed": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "inner",
+      "check": "patient_stratification_even_as_feasible",
+      "details": "",
+      "expected": "maximum per-patient fold difference <= 1",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen_definitions",
+      "check": "four_pipeline_ids_unchanged",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC",
+        "PP01_SG15P1_MC",
+        "PP02_SG15P1_SNV_MC",
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "observed": [
+        "PP00_RAW_MC",
+        "PP01_SG15P1_MC",
+        "PP02_SG15P1_SNV_MC",
+        "PP03_SG15P1_EMSC6_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "frozen_definitions",
+      "check": "model_configuration_count",
+      "details": "",
+      "expected": 33,
+      "observed": 33,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen_definitions",
+      "check": "joint_candidate_count",
+      "details": "",
+      "expected": 129,
+      "observed": 129,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen_definitions",
+      "check": "dummy_mean_baseline_preserved",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC"
+      ],
+      "observed": [
+        "PP00_RAW_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "leakage_boundary",
+      "check": "stratified_spectrum_splitter_only",
+      "details": "",
+      "expected": "StratifiedKFold imported; grouping splitter absent",
+      "observed": [
+        "StratifiedKFold"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "leakage_boundary",
+      "check": "no_patient_disjoint_rule",
+      "details": "",
+      "expected": "same-patient overlap in every partition",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "execution_boundary",
+      "check": "no_preprocessing_fit",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "execution_boundary",
+      "check": "no_model_fit",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "execution_boundary",
+      "check": "no_predictions",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "execution_boundary",
+      "check": "no_phase_a_outer_metric_calculation",
+      "details": "Phase A files are hash-checked only; no Phase A table is parsed.",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "outer_manifest_schema_exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_test_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_test_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "inner_manifest_schema_exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_fold",
+        "inner_validation_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_fold",
+        "inner_validation_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "outer_manifest_row_count",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "inner_manifest_row_count",
+      "details": "",
+      "expected": 17364,
+      "observed": 17364,
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "outer_mapping_round_trip",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "inner_mapping_round_trip",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "round_trip",
+      "check": "all_frozen_hashes_match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "check": "no_phase_a_files_modified",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "check": "no_existing_protected_file_modified",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "dataset": {
+    "patients": 35,
+    "spectra": 4341
+  },
+  "frozen_output_hashes": {
+    "inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+    "outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+    "phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8"
+  },
+  "inner_balance": [
+    {
+      "inner_fold": 1,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    }
+  ],
+  "outer_balance": [
+    {
+      "development_patients": 35,
+      "development_spectra": 3472,
+      "outer_fold": 1,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 869,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 2,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 3,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 4,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 5,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    }
+  ],
+  "prohibited_operations_executed": {
+    "model_fit": false,
+    "phase_a_outer_test_metric_calculation": false,
+    "prediction": false,
+    "preprocessing_fit": false
+  },
+  "protocol_date": "2026-08-07",
+  "protocol_version": "1.0",
+  "required_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "result": "PASSED",
+  "software_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "source_hashes": {
+    "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+    "02_audit/joint_preprocessing_model_registry.csv": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+    "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+    "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+    "phase_a_file_count": 82,
+    "phase_a_snapshot_sha256": "3146e4ec9da342ce39f2bb41cca636d882dda2e322776ed7a4204f7a62e5dfed"
+  },
+  "split_design": {
+    "grouping": false,
+    "inner_folds": 4,
+    "inner_seed_rule": "20260804 + outer_fold",
+    "intentional_subject_overlap": true,
+    "outer_folds": 5,
+    "outer_seed": 20260804,
+    "stratification_label": "patient_id",
+    "unit": "spectrum_id"
+  }
+}

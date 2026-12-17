@@ -1,0 +1,227 @@
+{
+  "archive": {
+    "authorities": [
+      {
+        "line": 12,
+        "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\results_lock.sha256"
+      },
+      {
+        "line": 11,
+        "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\prediction_lock.sha256"
+      },
+      {
+        "line": 10,
+        "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+      },
+      {
+        "line": 13,
+        "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256"
+      }
+    ],
+    "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\v32d4-osfstorage-archive.zip",
+    "sha256": "86489c192f4df44171b61c2a94a973da5396e83d0656204a0f43688b1c954535"
+  },
+  "execution_sources": {
+    "protocol": {
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\EXT_PD_MEAN_COMPARATOR_PROTOCOL_DRAFT.md",
+      "sha256": "4d05464a69cd730011b11b0e0c0ad7fd11127633bcf08220ea19ebef42360d00"
+    },
+    "runner": {
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\EXT_PD_MEAN_COMPARATOR_IMPLEMENTATION\\run_ext_pd_mean_comparator.py",
+      "sha256": "89e25d1341a2549cd03f969e044076f50fa3f4a712ba872f88fc13f8e696324c"
+    },
+    "verifier": {
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\EXT_PD_MEAN_COMPARATOR_IMPLEMENTATION\\verify_ext_pd_mean_comparator.py",
+      "sha256": "d3867e09823e9d460cd01b0e4a5625eb8c4cfc421b6c6b3925f0f587ad617c6f"
+    }
+  },
+  "sources": {
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\external_replication_osf_v32d4_wrist_protocol.md": {
+      "authorities": [
+        {
+          "line": 1,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "9fa9bd5b3121c99371a0a029fbbf70b945d2372c0ef422249c82df437dd936ef"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\external_replication_osf_v32d4_wrist_protocol_part_b.md": {
+      "authorities": [
+        {
+          "line": 2,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "a69947190b374164696468cbb349b2359bc15c0ceaf44b1cf9881c35ef51a42c"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\03_scripts\\external_replication_osf_v32d4_wrist_engine.py": {
+      "authorities": [
+        {
+          "line": 3,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "069c2f1bcad19421e7d497028fe893a26bcac3299140085787929bf225eb7d3c"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\candidate_registry.json": {
+      "authorities": [
+        {
+          "line": 5,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256"
+        }
+      ],
+      "sha256": "489e8f65e0ff1d1dcf6249b25ea123f2217873026197eed9128fc79e467c4c2c"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\headline_metrics.json": {
+      "authorities": [
+        {
+          "line": 8,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\results_lock.sha256"
+        },
+        {
+          "line": 56,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\MANUSCRIPT_SOURCE_INDEX.md"
+        }
+      ],
+      "sha256": "4013ba8419703da6a692f8f6e259ad694d6eefcf76e73c3e3fe78c65275aeac6"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\outer_predictions_reference_free.csv": {
+      "authorities": [
+        {
+          "line": 8,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\prediction_lock.sha256"
+        }
+      ],
+      "sha256": "bf2bc48278dbe6cbd2d922609a8b55297fbbf4307e765eb670d6b16d8baa80be"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\outer_split_manifest.csv": {
+      "authorities": [
+        {
+          "line": 6,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "c18d410abdc0fbd0646feb038ab9532b0827d71754ceadc7c9ca2ef0d71ec841"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\participant_manifest.csv": {
+      "authorities": [
+        {
+          "line": 8,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256"
+        }
+      ],
+      "sha256": "607f76a16e7ccab374ca3d1d10f8e137bd2f46ad4ea0db5731d09bf55b7add44"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\prediction_lock.sha256": {
+      "authorities": [
+        {
+          "line": 10,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\results_lock.sha256"
+        }
+      ],
+      "sha256": "f202e03d190943f3f1f78c78f93fd5679bc7b49cd24ae22308097a1c1e66cdec"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256": {
+      "authorities": [
+        {
+          "line": 7,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "6a2cbcc70ccc3c8d152822df73dad4723c13fbc306052f61a4d7e36acbbdb10e"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\replication_report.md": {
+      "authorities": [
+        {
+          "line": 11,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\results_lock.sha256"
+        }
+      ],
+      "sha256": "1555bc6f4d68d7c3d882f584b5091d95baa753bea3263b58ac9a95336217bfab"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\results_lock.sha256": {
+      "authorities": [
+        {
+          "locator": "Exact path in the authenticated protocol; request pin"
+        }
+      ],
+      "sha256": "6fd653b61a74cec60ec1cd37bf5ff1e7e660c33df085902383802fce2b693c06"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\retained_spectra_manifest.csv": {
+      "authorities": [
+        {
+          "line": 11,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256"
+        }
+      ],
+      "sha256": "9bc89ed77286cf2c26551ff91b224c09c32bae1f7225a92ed53884f6b3242155"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\source_inventory.csv": {
+      "authorities": [
+        {
+          "line": 12,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\preparation_lock.sha256"
+        }
+      ],
+      "sha256": "7082b32a5438815f1692cd9d90373e1ee20d8d73feb1fa068c0ed3756ff54f4a"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256": {
+      "authorities": [
+        {
+          "line": 10,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\prediction_lock.sha256"
+        }
+      ],
+      "sha256": "531dd355c737db22e5c46c4a03fd8257d70854eca8a996a689b66836d4f2fb27"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\training_budget_manifest.csv": {
+      "authorities": [
+        {
+          "line": 9,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\split_lock.sha256"
+        }
+      ],
+      "sha256": "d17aa99ea1f0a2c23053a21fe4ff458d878bc846143e87a129146f991eeb5991"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\MANUSCRIPT_SOURCE_INDEX.md": {
+      "authorities": [
+        {
+          "locator": "Exact path in the authenticated protocol; request pin"
+        }
+      ],
+      "sha256": "9408883b06d2fe1a2778e2d7aa817b5a25747b168a0f0cb5a38c40db9501f21e"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\TABLE_5_WORKING_COPY.md": {
+      "authorities": [
+        {
+          "locator": "Exact path in the authenticated protocol; request pin"
+        }
+      ],
+      "sha256": "12aa805a24e14cb86738287b24fa5580e52f9b11f036cfb88a086d0eb720da91"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafts\\Raman_Glucose_Journal_Neutral_Working_Draft_04.md": {
+      "authorities": [
+        {
+          "locator": "Exact path in the authenticated protocol; request pin"
+        }
+      ],
+      "sha256": "6fad8590070b5c20eade15313855e06013edb58f6ebb77bf71e127d1867b32fd"
+    },
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1\\protocol.md": {
+      "authorities": [
+        {
+          "line": 81,
+          "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Manuscript_Drafting_Packet\\MANUSCRIPT_SOURCE_INDEX.md"
+        }
+      ],
+      "sha256": "47ffbbacc53e1fa37a8c01ce86ccc8860d18e72233ee777d3da5c0caf1ee8173"
+    }
+  },
+  "workbook_member": {
+    "authority": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\source_inventory.csv",
+    "bytes": 39442,
+    "line": 2,
+    "name": "Volunteers_information.xlsx",
+    "sha256": "dd2af9907797ef555697789e207148ca2efc9e5c23d6192465eceeae2608fce4"
+  }
+}

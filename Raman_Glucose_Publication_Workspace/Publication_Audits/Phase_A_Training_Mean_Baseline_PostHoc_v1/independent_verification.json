@@ -1,0 +1,122 @@
+{
+  "absolute_tolerance": 1e-12,
+  "completed_at_utc": "2026-11-05T07:51:10.211590+00:00",
+  "completion_condition": "Valid results_lock.sha256 with exact eleven-member coverage must also be present.",
+  "constant_checks": [
+    {
+      "absolute_difference_mmol_L": 0.0,
+      "maximum_locked_prediction_difference_mmol_L": 0.0,
+      "numpy_primary_constant_mmol_L": 9.470867313976825,
+      "outer_fold": 1,
+      "sklearn_dummy_constant_mmol_L": 9.470867313976825,
+      "status": "PASS"
+    },
+    {
+      "absolute_difference_mmol_L": 0.0,
+      "maximum_locked_prediction_difference_mmol_L": 0.0,
+      "numpy_primary_constant_mmol_L": 9.534560466186543,
+      "outer_fold": 2,
+      "sklearn_dummy_constant_mmol_L": 9.534560466186543,
+      "status": "PASS"
+    },
+    {
+      "absolute_difference_mmol_L": 0.0,
+      "maximum_locked_prediction_difference_mmol_L": 0.0,
+      "numpy_primary_constant_mmol_L": 9.786086945477633,
+      "outer_fold": 3,
+      "sklearn_dummy_constant_mmol_L": 9.786086945477633,
+      "status": "PASS"
+    },
+    {
+      "absolute_difference_mmol_L": 0.0,
+      "maximum_locked_prediction_difference_mmol_L": 0.0,
+      "numpy_primary_constant_mmol_L": 9.601578910320148,
+      "outer_fold": 4,
+      "sklearn_dummy_constant_mmol_L": 9.601578910320148,
+      "status": "PASS"
+    },
+    {
+      "absolute_difference_mmol_L": 0.0,
+      "maximum_locked_prediction_difference_mmol_L": 0.0,
+      "numpy_primary_constant_mmol_L": 9.834039430813455,
+      "outer_fold": 5,
+      "sklearn_dummy_constant_mmol_L": 9.834039430813455,
+      "status": "PASS"
+    }
+  ],
+  "environment": {
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2"
+  },
+  "execution_binding": {
+    "argv": [
+      "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1\\verify_baseline.py",
+      "--verify",
+      "--authorized-source-sha256",
+      "c791ddc1ac8a29016822d2356b5aff8a19c939e57466fe70596ac34a3404c90e",
+      "--authorized-primary-sha256",
+      "1c473052b417d2ab2484b88353dbaf911abde8cd4f7b7a4e17313ae182d1dec0",
+      "--authorized-protocol-sha256",
+      "47ffbbacc53e1fa37a8c01ce86ccc8860d18e72233ee777d3da5c0caf1ee8173",
+      "--authorized-manifest-sha256",
+      "8b0a1348b8c59a333a547453cb3a4b0e7279495dea8a99d2015e0305cc642d76"
+    ],
+    "source_sha256": "c791ddc1ac8a29016822d2356b5aff8a19c939e57466fe70596ac34a3404c90e"
+  },
+  "existing_publication_files_modified": 0,
+  "fold_1_metric_check": {
+    "pb_mae_mmol_L": 3.56222366590386,
+    "pb_rmse_mmol_L": 4.520053905567839,
+    "status": "PASS"
+  },
+  "fold_1_prediction_maximum_absolute_difference_mmol_L": 0.0,
+  "identity_coverage": {
+    "outer_folds": 5,
+    "patients": 35,
+    "prediction_rows": 4341,
+    "status": "PASS",
+    "unique_source_rows": 4341,
+    "unique_spectrum_ids": 4341
+  },
+  "independent_headline": {
+    "pb_mae_mmol_L": 3.340158622068491,
+    "pb_rmse_mmol_L": 4.205399825577881
+  },
+  "independent_implementation": "Separate process; sklearn DummyRegressor on zero placeholders; Python math.fsum metrics; no primary arithmetic helpers imported.",
+  "local_payload_sha256_before_independent_verification": {
+    "baseline_comparison.json": "8b19e7c2ce659968289aeb78cd67301c2992ce3bd95258cce7cd69802101090a",
+    "baseline_patient_metrics.csv": "e341ee5bf53b71ef3894c216b9999c39ee990a39c34f876de8083157d0d1e47e",
+    "baseline_prediction_lock.sha256": "2caae7272179fe4bee8d994ef7a99998c15ad14bd78a1cea32ad96835eedd082",
+    "baseline_predictions_reference_free.csv": "0e6e0339593b1cded01777e3f9e90b06d04ecfe2ac3e40cc6904c13698b0fc5f",
+    "protocol.md": "47ffbbacc53e1fa37a8c01ce86ccc8860d18e72233ee777d3da5c0caf1ee8173",
+    "protocol_hashes.sha256": "dc0385eac2f9d96168e774ef2d08ad9fd37e4a74eea5baedf3c257934aa55bf8",
+    "run_baseline.py": "1c473052b417d2ab2484b88353dbaf911abde8cd4f7b7a4e17313ae182d1dec0",
+    "source_manifest.json": "8b0a1348b8c59a333a547453cb3a4b0e7279495dea8a99d2015e0305cc642d76",
+    "verify_baseline.py": "c791ddc1ac8a29016822d2356b5aff8a19c939e57466fe70596ac34a3404c90e"
+  },
+  "original_authorities_checked": 23,
+  "original_files_modified": 0,
+  "original_source_hashes_unchanged": true,
+  "patient_metric_maximum_absolute_differences": {
+    "mae_mmol_L": 8.881784197001252e-16,
+    "mse_mmol2_L2": 1.4210854715202004e-14,
+    "rmse_mmol_L": 8.881784197001252e-16
+  },
+  "post_hoc": true,
+  "relative_tolerance": 0,
+  "status": "COMPLETE_AND_LOCKED",
+  "verification_operation_counters": {
+    "additional_scientific_endpoints": 0,
+    "bootstrap_replicates": 0,
+    "correlations": 0,
+    "dummy_constant_fits_on_placeholder_features": 5,
+    "new_confidence_intervals": 0,
+    "original_metrics_recalculated": 0,
+    "original_models_fitted_or_refitted": 0,
+    "p_values": 0,
+    "preprocessing_operations": 0
+  }
+}

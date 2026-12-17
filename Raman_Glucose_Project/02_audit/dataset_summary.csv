@@ -1,0 +1,111 @@
+category,metric,value,status,notes
+file,spectra.npy_exists,True,PASSED,Required read-only input file exists.
+file,raman_axis.npy_exists,True,PASSED,Required read-only input file exists.
+file,metadata.csv_exists,True,PASSED,Required read-only input file exists.
+dimension,spectra_is_numpy_numeric_array,True,PASSED,Loaded safely with NumPy read-only memory mapping.
+dimension,spectra_is_two_dimensional,True,PASSED,Expected spectra-by-Raman-variable matrix.
+dimension,raman_axis_is_numpy_numeric_array,True,PASSED,Loaded safely with NumPy read-only memory mapping.
+dimension,raman_axis_is_one_dimensional,True,PASSED,Expected one-dimensional Raman-shift vector.
+dimension,metadata_is_pandas_dataframe,True,PASSED,Loaded with pandas.read_csv(float_precision='round_trip').
+dimension,metadata_row_count_equals_spectra_rows,True,PASSED,One metadata row is required for each spectrum.
+dimension,raman_axis_length_equals_spectra_columns,True,PASSED,One Raman-axis value is required for each spectral column.
+dimension,metadata_columns_exactly_match_specification,True,PASSED,Required ordered metadata columns are used.
+dimension,spectra_shape,"(4341, 940)",INFORMATIONAL,Raw NumPy array shape.
+dimension,spectra_dtype,float64,INFORMATIONAL,Raw NumPy dtype.
+dimension,raman_axis_shape,"(940,)",INFORMATIONAL,Raw NumPy array shape.
+dimension,raman_axis_dtype,float64,INFORMATIONAL,Raw NumPy dtype.
+dimension,metadata_shape,"(4341, 8)",INFORMATIONAL,Pandas DataFrame shape.
+dimension,metadata_dtypes,"{'spectrum_id': dtype('O'), 'source_row': dtype('int64'), 'patient_id': dtype('int64'), 'analysis_day': dtype('int64'), 'timestamp_raw': dtype('float64'), 'glucose_mmol_L': dtype('float64'), 'collection_depth_um': dtype('int64'), 'skin_thickness_um': dtype('int64')}",INFORMATIONAL,Pandas dtypes by metadata column.
+spectra_integrity,total_spectral_values,4080540,INFORMATIONAL,All raw intensity cells.
+spectra_integrity,nan_count,0,INFORMATIONAL,NaN values are counted explicitly.
+spectra_integrity,positive_inf_count,0,INFORMATIONAL,Positive infinity values are counted explicitly.
+spectra_integrity,negative_inf_count,0,INFORMATIONAL,Negative infinity values are counted explicitly.
+spectra_integrity,total_non_finite_count,0,INFORMATIONAL,NaN and both signs of infinity.
+spectra_integrity,spectra_with_at_least_one_nan,0,INFORMATIONAL,Rows containing one or more NaN values.
+spectra_integrity,spectra_with_at_least_one_inf,0,INFORMATIONAL,Rows containing one or more positive or negative infinity values.
+spectra_integrity,all_zero_spectra,0,INFORMATIONAL,A row is all-zero only when every raw intensity equals exactly 0.
+spectra_integrity,zero_variance_spectra,0,INFORMATIONAL,All finite intensity values in a row are exactly identical; rows without finite values are excluded.
+spectra_integrity,constant_spectra,0,INFORMATIONAL,Equivalent to zero-variance spectra in this audit: all finite values are identical.
+spectra_integrity,spectra_without_finite_values,0,INFORMATIONAL,Explicitly excluded from finite minimum/maximum and constant-row calculations.
+spectra_integrity,global_minimum_finite_intensity,4199.2259271516969,INFORMATIONAL,Minimum calculated over finite raw intensities only.
+spectra_integrity,global_maximum_finite_intensity,55363.62189420309,INFORMATIONAL,Maximum calculated over finite raw intensities only.
+spectra_integrity,exact_duplicate_spectrum_groups,0,INFORMATIONAL,Complete raw rows are hash-candidates and each candidate is confirmed by exact NumPy equality.
+spectra_integrity,spectra_in_exact_duplicate_groups,0,INFORMATIONAL,"Number of spectra belonging to duplicate groups, including first occurrences."
+spectra_integrity,duplicate_copies_beyond_first,0,INFORMATIONAL,Sum of duplicate-group sizes minus one; no duplicates are removed.
+metadata_integrity,spectrum_id_dtype,object,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,spectrum_id_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,spectrum_id_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,spectrum_id_unique_value_count,4341,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,source_row_dtype,int64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,source_row_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,source_row_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,source_row_unique_value_count,4341,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,source_row_minimum,0,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,source_row_maximum,4340,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,patient_id_dtype,int64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,patient_id_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,patient_id_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,patient_id_unique_value_count,35,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,patient_id_minimum,1,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,patient_id_maximum,35,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,analysis_day_dtype,int64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,analysis_day_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,analysis_day_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,analysis_day_unique_value_count,69,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,analysis_day_minimum,0,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,analysis_day_maximum,69,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,timestamp_raw_dtype,float64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,timestamp_raw_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,timestamp_raw_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,timestamp_raw_unique_value_count,4341,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,timestamp_raw_minimum,350.43409722222225,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,timestamp_raw_maximum,809.9358680555556,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,glucose_mmol_L_dtype,float64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,glucose_mmol_L_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,glucose_mmol_L_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,glucose_mmol_L_unique_value_count,2790,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,glucose_mmol_L_minimum,1.8,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,glucose_mmol_L_maximum,30,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,collection_depth_um_dtype,int64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,collection_depth_um_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,collection_depth_um_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,collection_depth_um_unique_value_count,20,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,collection_depth_um_minimum,140,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,collection_depth_um_maximum,318,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,skin_thickness_um_dtype,int64,INFORMATIONAL,Pandas dtype after round-trip CSV read.
+metadata_integrity,skin_thickness_um_missing_value_count,0,INFORMATIONAL,Pandas-recognized missing values.
+metadata_integrity,skin_thickness_um_non_missing_count,4341,INFORMATIONAL,Pandas-recognized non-missing values.
+metadata_integrity,skin_thickness_um_unique_value_count,29,INFORMATIONAL,Unique non-missing values.
+metadata_integrity,skin_thickness_um_minimum,109,INFORMATIONAL,Minimum non-missing numeric value.
+metadata_integrity,skin_thickness_um_maximum,201,INFORMATIONAL,Maximum non-missing numeric value.
+metadata_integrity,spectrum_id_has_no_missing_values,True,PASSED,Every spectrum_id must be present.
+metadata_integrity,spectrum_id_values_are_unique,True,PASSED,spectrum_id must uniquely identify a spectrum.
+metadata_integrity,spectrum_id_format_is_S_plus_six_digits,True,PASSED,Required exact format: S followed by six digits.
+metadata_integrity,first_spectrum_id_is_S000001,True,PASSED,First row must retain the deterministic first identifier.
+metadata_integrity,last_spectrum_id_is_S004341,True,PASSED,Last row must retain the deterministic last identifier.
+metadata_integrity,source_row_has_no_missing_values,True,PASSED,Every zero-based source row must be present.
+metadata_integrity,source_row_values_are_unique,True,PASSED,Each source_row must occur exactly once.
+metadata_integrity,source_row_is_integer_valued,True,PASSED,source_row must contain whole-number source indices.
+metadata_integrity,source_row_is_sequential_0_to_N_minus_1,True,PASSED,"source_row is zero-based and must equal 0, 1, ..., N-1 in row order."
+metadata_integrity,patient_id_is_integer_valued,True,PASSED,patient_id must contain whole-number values.
+metadata_integrity,analysis_day_is_integer_valued,True,PASSED,analysis_day must contain whole-number values.
+metadata_integrity,collection_depth_um_is_integer_valued,True,PASSED,collection_depth_um must contain whole-number values.
+metadata_integrity,skin_thickness_um_is_integer_valued,True,PASSED,skin_thickness_um must contain whole-number values.
+metadata_integrity,glucose_mmol_L_is_numeric,True,PASSED,glucose_mmol_L must be read as a numeric pandas column.
+metadata_integrity,timestamp_raw_is_numeric,True,PASSED,timestamp_raw must be read as a numeric pandas column.
+metadata_integrity,exact_duplicate_metadata_rows,0,INFORMATIONAL,Exact duplicate copies across all metadata columns; no rows are removed.
+metadata_integrity,duplicate_measurement_description_rows,0,INFORMATIONAL,Duplicate copies after excluding spectrum_id and source_row; repeated measurements may be legitimate.
+raman_axis,axis_length,940,INFORMATIONAL,Number of raw Raman-shift values.
+raman_axis,minimum_raman_shift,306,INFORMATIONAL,Minimum finite raw Raman shift.
+raman_axis,maximum_raman_shift,1798.410638297893,INFORMATIONAL,Maximum finite raw Raman shift.
+raman_axis,nan_count,0,INFORMATIONAL,NaN axis values are counted explicitly.
+raman_axis,inf_count,0,INFORMATIONAL,Positive and negative infinity axis values are counted explicitly.
+raman_axis,duplicate_axis_value_count,0,INFORMATIONAL,Exact duplicate copies among raw axis values; no rounding is applied.
+raman_axis,values_are_strictly_increasing,True,PASSED,"Every finite adjacent raw difference must be greater than 0, with no non-finite axis values."
+raman_axis,minimum_adjacent_spacing,1.5893617021275759,INFORMATIONAL,"Minimum finite value of np.diff(raman_axis), with no rounding."
+raman_axis,maximum_adjacent_spacing,1.5893617021276896,INFORMATIONAL,"Maximum finite value of np.diff(raman_axis), with no rounding."
+raman_axis,mean_adjacent_spacing,1.5893617021276816,INFORMATIONAL,"Mean finite value of np.diff(raman_axis), with no rounding."
+raman_axis,median_adjacent_spacing,1.5893617021276896,INFORMATIONAL,"Median finite value of np.diff(raman_axis), with no rounding."
+raman_axis,standard_deviation_adjacent_spacing,1.9931190972183553e-14,INFORMATIONAL,"Population standard deviation of finite adjacent spacings, with no rounding."
+raman_axis,maximum_absolute_deviation_from_median_spacing,1.1368683772161603e-13,INFORMATIONAL,Maximum absolute finite spacing deviation from the unrounded median spacing.
+raman_axis,spacing_is_uniform,True,PASSED,"np.allclose(np.diff(raman_axis), np.median(np.diff(raman_axis)), rtol=1e-10, atol=1e-10); no rounding is applied."

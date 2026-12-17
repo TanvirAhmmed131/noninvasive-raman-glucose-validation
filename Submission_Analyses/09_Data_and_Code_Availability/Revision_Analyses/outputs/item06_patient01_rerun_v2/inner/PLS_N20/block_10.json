@@ -1,0 +1,79 @@
+{
+  "failure_code": "",
+  "failure_message": "",
+  "held_out_block": 10,
+  "held_out_identity_hash": "927bcaf7f6dbf7067df4e9177aa81f31657f90d9e779e9254d1cbd8cec930b19",
+  "held_out_spectrum_count": 8,
+  "model_bound_state_hash": "3891205dc004e3bcb6a5a9a08ee31f97ebd7ab30214e6e58ca4e74ffcee73d40",
+  "model_config_id": "PLS_N20",
+  "n_components": 20,
+  "patient_id": 1,
+  "prediction_hash": "66610090aa663d72b03d6bf664684583b4c0e064e9d436c06d0bed5afb46afdc",
+  "prediction_rows": [
+    {
+      "analysis_day": 34,
+      "patient_id": 1,
+      "prediction_mmol_L": 9.002942951598754,
+      "source_row": 428,
+      "spectrum_id": "S000429"
+    },
+    {
+      "analysis_day": 34,
+      "patient_id": 1,
+      "prediction_mmol_L": 15.837677833977622,
+      "source_row": 429,
+      "spectrum_id": "S000430"
+    },
+    {
+      "analysis_day": 34,
+      "patient_id": 1,
+      "prediction_mmol_L": 5.941804528756928,
+      "source_row": 430,
+      "spectrum_id": "S000431"
+    },
+    {
+      "analysis_day": 34,
+      "patient_id": 1,
+      "prediction_mmol_L": 7.917980201068204,
+      "source_row": 431,
+      "spectrum_id": "S000432"
+    },
+    {
+      "analysis_day": 35,
+      "patient_id": 1,
+      "prediction_mmol_L": 11.047422198935283,
+      "source_row": 432,
+      "spectrum_id": "S000433"
+    },
+    {
+      "analysis_day": 35,
+      "patient_id": 1,
+      "prediction_mmol_L": 7.420552049599673,
+      "source_row": 433,
+      "spectrum_id": "S000434"
+    },
+    {
+      "analysis_day": 35,
+      "patient_id": 1,
+      "prediction_mmol_L": 13.540824434807364,
+      "source_row": 434,
+      "spectrum_id": "S000435"
+    },
+    {
+      "analysis_day": 35,
+      "patient_id": 1,
+      "prediction_mmol_L": 1.920699034543274,
+      "source_row": 435,
+      "spectrum_id": "S000436"
+    }
+  ],
+  "preprocessing_bound_state_hash": "070153934f5e42f49299c667fca70d3ba2d577027e0fd7488118c04e6c084114",
+  "record_sha256": "82a2bb2752e2161af39eec41c39b9fdf68c08900f6639ce67dd0f2c54af98cb8",
+  "reference_hash": "f49ec8ec32977e5d817291a4d2a6ef69443194c0c2c7d775152da4ce6193f646",
+  "schema_version": "1.0",
+  "status": "SUCCESS",
+  "sum_absolute_error": 31.974754164307654,
+  "sum_squared_error": 140.52557490556683,
+  "training_identity_hash": "239c24a0d266a00f015b402abea1ded04544d3cfb048cd72849de0eefb039723",
+  "training_spectrum_count": 89
+}

@@ -1,0 +1,40 @@
+{
+  "A": {
+    "patients": 35,
+    "procedure_lower": 11,
+    "comparator_lower": 17,
+    "equal": 7,
+    "median_difference": 0.0,
+    "min_difference": -0.6429876975941009,
+    "max_difference": 2.6716211144811957,
+    "pb_mae_procedure": 3.4515890927376183,
+    "pb_mae_comparator": 3.340158622068491,
+    "outside_fold1": {
+      "patients": 28,
+      "procedure_lower": 11,
+      "comparator_lower": 17
+    }
+  },
+  "B": {
+    "patients": 35,
+    "procedure_lower": 28,
+    "comparator_lower": 7,
+    "equal": 0,
+    "median_difference": -0.5947125430844986,
+    "min_difference": -2.427107269200789,
+    "max_difference": 0.43930877492452525,
+    "pb_mae_procedure": 2.322708839210933,
+    "pb_mae_comparator": 2.915318143357754
+  },
+  "C": {
+    "patients": 33,
+    "procedure_lower": 24,
+    "comparator_lower": 9,
+    "equal": 0,
+    "median_difference": -0.42472151987649964,
+    "min_difference": -2.9071995564388033,
+    "max_difference": 3.0692077746251,
+    "pb_mae_procedure": 2.5060477729346413,
+    "pb_mae_comparator": 2.980788469445182
+  }
+}

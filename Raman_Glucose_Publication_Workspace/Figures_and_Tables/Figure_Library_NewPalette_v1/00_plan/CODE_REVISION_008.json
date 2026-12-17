@@ -1,0 +1,7 @@
+{
+  "new_code_sha256": "cfd4b4aafe81277919c8b1cf4cf517b0e8a486ab3e91b8a46165d9b7d8cb1725",
+  "previous_code_sha256": "9267110667541f2eca576bd7396154713537e1620f05b13c3d676211e55e1d98",
+  "reason": "F07 manual equal-aspect square position and nonoverlapping colorbar/title after review; F09 dark outline added to amber legend handle as well as actual line. Cache configured before any Matplotlib import. No scientific value, membership or recipe changed.",
+  "scientific_recipe_changes": 0,
+  "version": "v008"
+}

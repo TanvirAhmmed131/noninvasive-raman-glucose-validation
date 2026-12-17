@@ -1,0 +1,175 @@
+{
+  "analysis_population": "FULL_35_PATIENT_PHASE_A_COHORT",
+  "cd_group_sensitivity": {
+    "descriptive_only": true,
+    "fixed_groups": [
+      "140-200",
+      "240-270",
+      "280-320",
+      "UNMAPPED"
+    ],
+    "inferential_group_test_performed": false,
+    "rows": [
+      {
+        "cd_group": "CD_140_200",
+        "inferential_test_performed": false,
+        "maximum_mae_mmol_L": 6.20544238268499,
+        "mean_mae_mmol_L": 3.45610709100184,
+        "median_mae_mmol_L": 3.2920729592832543,
+        "minimum_mae_mmol_L": 2.20669354461959,
+        "n_patients": 13
+      },
+      {
+        "cd_group": "CD_240_270",
+        "inferential_test_performed": false,
+        "maximum_mae_mmol_L": 5.000561784981802,
+        "mean_mae_mmol_L": 3.4994237723910953,
+        "median_mae_mmol_L": 3.2615979685430148,
+        "minimum_mae_mmol_L": 2.771542645640699,
+        "n_patients": 13
+      },
+      {
+        "cd_group": "CD_280_320",
+        "inferential_test_performed": false,
+        "maximum_mae_mmol_L": 6.109024278533685,
+        "mean_mae_mmol_L": 3.37596855796761,
+        "median_mae_mmol_L": 3.06348377937087,
+        "minimum_mae_mmol_L": 1.5597932968810444,
+        "n_patients": 9
+      },
+      {
+        "cd_group": "UNMAPPED",
+        "inferential_test_performed": false,
+        "maximum_mae_mmol_L": null,
+        "mean_mae_mmol_L": null,
+        "median_mae_mmol_L": null,
+        "minimum_mae_mmol_L": null,
+        "n_patients": 0
+      }
+    ],
+    "threshold_optimization_performed": false
+  },
+  "interpretation": {
+    "association_establishes_causation": false,
+    "cd_assignment_demonstrated_randomized": false,
+    "classification": "PARTIALLY PERFORMANCE-INFORMED",
+    "favorable_subset_would_add_selection_and_circularity_concerns": true,
+    "full_cohort_result_is_observational_and_potentially_confounded": true,
+    "null_association_does_not_prove_depth_irrelevant": true,
+    "observational_non_causal": true,
+    "patient_exclusion_performed": false,
+    "significant_association_is_diagnostic_not_interventional_proof": true,
+    "skin_thickness_acquisition_and_anatomical_factors_may_confound": true,
+    "source_15_patient_subset_used_as_primary": false,
+    "source_depth_qualification_partly_performance_informed": true
+  },
+  "leave_one_out_influence": {
+    "any_sign_reversal": true,
+    "calculations": 35,
+    "diagnostic_only": true,
+    "largest_absolute_change": 0.07748833660919138,
+    "maximum_leave_one_out_rho": 0.06730832380956105,
+    "minimum_leave_one_out_rho": -0.0808871818606302,
+    "nonestimable_calculations": 0,
+    "p_values_calculated": false,
+    "patient_exclusions_authorized": false
+  },
+  "operation_counters": {
+    "bootstrap_valid_replicates": 10000,
+    "leave_one_out_calculations": 35,
+    "permutations_executed": 400000,
+    "phase_d_statistics_calculated": true,
+    "secondary_tests_executed": 3
+  },
+  "primary": {
+    "alpha": 0.05,
+    "bootstrap_95_percent_ci": {
+      "attempted_draws": 10000,
+      "confidence_level": 0.95,
+      "interval_method": "PERCENTILE_LINEAR",
+      "redraw_uses_continuing_rng_stream": true,
+      "rejected_constant_variable_draws": 0,
+      "rho_ci_lower": -0.39724488528583346,
+      "rho_ci_upper": 0.37952082269208265,
+      "rng_separate_from_permutation_rng": true,
+      "seed": 20260804,
+      "unit": "PATIENT_PAIR",
+      "valid_replicates": 10000
+    },
+    "decision_rule": "p < 0.05",
+    "diagnostic_variable": "collection_depth_um",
+    "extreme_count": 95489,
+    "extreme_rule": "abs(rho_perm) >= abs(rho_obs)",
+    "monte_carlo_two_sided_p_value": 0.9548904510954891,
+    "n_patients": 35,
+    "outcome": "mae_mmol_L",
+    "p_value_type": "TWO_SIDED_MONTE_CARLO_PERMUTATION",
+    "permutations": 100000,
+    "plus_one_correction": true,
+    "seed": 20260804,
+    "spearman_rho": -0.010180012799630343
+  },
+  "rho_direction_interpretation": {
+    "causal_interpretation_authorized": false,
+    "negative": "Higher Critical Depth ranks accompany lower MAE ranks.",
+    "positive": "Higher Critical Depth ranks accompany higher MAE ranks."
+  },
+  "schema_version": "1.0",
+  "secondary": [
+    {
+      "bh_adjusted_q_value": 0.8090019099809002,
+      "bh_family_size": 3,
+      "bh_fdr_threshold": 0.05,
+      "diagnostic_variable": "skin_thickness_um",
+      "estimable": true,
+      "hypothesis_id": "SC_MAE",
+      "n_patients": 35,
+      "nominal_monte_carlo_p_value": 0.8090019099809002,
+      "nonestimable_cannot_be_significant": false,
+      "outcome": "mae_mmol_L",
+      "p_value_for_bh_only": 0.8090019099809002,
+      "permutation_seed": 20260805,
+      "permutations": 100000,
+      "spearman_rho": -0.04190023079783585
+    },
+    {
+      "bh_adjusted_q_value": 0.8090019099809002,
+      "bh_family_size": 3,
+      "bh_fdr_threshold": 0.05,
+      "diagnostic_variable": "collection_depth_um",
+      "estimable": true,
+      "hypothesis_id": "CD_RMSE",
+      "n_patients": 35,
+      "nominal_monte_carlo_p_value": 0.7900420995790042,
+      "nonestimable_cannot_be_significant": false,
+      "outcome": "rmse_mmol_L",
+      "p_value_for_bh_only": 0.7900420995790042,
+      "permutation_seed": 20260806,
+      "permutations": 100000,
+      "spearman_rho": 0.04679978106496727
+    },
+    {
+      "bh_adjusted_q_value": 0.8090019099809002,
+      "bh_family_size": 3,
+      "bh_fdr_threshold": 0.05,
+      "diagnostic_variable": "collection_depth_um",
+      "estimable": true,
+      "hypothesis_id": "CD_BIAS",
+      "n_patients": 35,
+      "nominal_monte_carlo_p_value": 0.3324066759332407,
+      "nonestimable_cannot_be_significant": false,
+      "outcome": "bias_mmol_L",
+      "p_value_for_bh_only": 0.3324066759332407,
+      "permutation_seed": 20260807,
+      "permutations": 100000,
+      "spearman_rho": -0.16768743306057762
+    }
+  ],
+  "software": {
+    "numpy": "2.2.6",
+    "python": "3.10.11",
+    "scipy": "1.15.3"
+  },
+  "statistical_unit": "PATIENT",
+  "status": "PASS"
+}

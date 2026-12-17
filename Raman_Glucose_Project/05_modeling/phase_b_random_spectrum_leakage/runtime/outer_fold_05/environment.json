@@ -1,0 +1,18 @@
+{
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "python_executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "python_version": "3.10.11",
+  "run_manifest_sha256": "7cd5fa67d89af33b6a051e35e0f854bfd696f3960f8106a19af4f74ceedbc6a9",
+  "scikit_learn": "1.7.2",
+  "scipy": "1.15.3",
+  "thread_environment": {
+    "BLIS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpool_limit": 1
+}

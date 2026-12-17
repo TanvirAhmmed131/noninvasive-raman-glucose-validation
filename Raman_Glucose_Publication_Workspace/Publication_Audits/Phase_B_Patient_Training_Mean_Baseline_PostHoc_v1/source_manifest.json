@@ -1,0 +1,826 @@
+{
+  "baseline_constants_calculated": 0,
+  "code_sha256": {
+    "run_baseline.py": "64e4797d424fc94e0df633077ca3d3098baa77c9850bacd1bf3296ff4a87bf5f",
+    "verify_baseline.py": "297690055cbabbc6799c1abe822aaf31375e64c755f8698f3036e02b8c4f41bc"
+  },
+  "consulted_historical_receipt_scopes": [
+    {
+      "consulted_members": [
+        "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json",
+        "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json",
+        "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_patient_metrics.csv"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_hashes.sha256",
+      "total_members": 4
+    },
+    {
+      "consulted_members": [
+        "phase_b_random_spectrum_validation_protocol.md",
+        "outer_spectrum_fold_manifest.csv"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "total_members": 3
+    },
+    {
+      "consulted_members": [
+        "01_raw_extracted/metadata.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/checkpoint_state.json",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_predictions_unreferenced.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/run_manifest.json"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_prediction_lock.sha256",
+      "total_members": 558
+    },
+    {
+      "consulted_members": [
+        "01_raw_extracted/metadata.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/checkpoint_state.json",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_predictions_unreferenced.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/run_manifest.json"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_prediction_lock.sha256",
+      "total_members": 558
+    },
+    {
+      "consulted_members": [
+        "01_raw_extracted/metadata.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/checkpoint_state.json",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_predictions_unreferenced.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/run_manifest.json"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_prediction_lock.sha256",
+      "total_members": 558
+    },
+    {
+      "consulted_members": [
+        "01_raw_extracted/metadata.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/checkpoint_state.json",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_predictions_unreferenced.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/run_manifest.json"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_prediction_lock.sha256",
+      "total_members": 558
+    },
+    {
+      "consulted_members": [
+        "01_raw_extracted/metadata.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/checkpoint_state.json",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_predictions_unreferenced.csv",
+        "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/run_manifest.json"
+      ],
+      "entire_historical_member_set_verified": false,
+      "receipt": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_prediction_lock.sha256",
+      "total_members": 558
+    }
+  ],
+  "created_at_utc": "2026-11-05T12:14:45.440081+00:00",
+  "cross_fitting_reference_boundary": "Every spectrum is development data in four folds; only its own prediction's full test fold is excluded.",
+  "environment": {
+    "bytecode_disabled": true,
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2"
+  },
+  "freeze_argv": [
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_B_Patient_Training_Mean_Baseline_PostHoc_v1\\run_baseline.py",
+    "--freeze",
+    "--authorized-run-sha256",
+    "64e4797d424fc94e0df633077ca3d3098baa77c9850bacd1bf3296ff4a87bf5f",
+    "--authorized-verifier-sha256",
+    "297690055cbabbc6799c1abe822aaf31375e64c755f8698f3036e02b8c4f41bc",
+    "--authorized-protocol-sha256",
+    "963c994d5209f52d894f4eaf5c555830d26456e4630e32ba51fe7ad2c152bae7"
+  ],
+  "historical_blinding_restored": false,
+  "output_directory": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_B_Patient_Training_Mean_Baseline_PostHoc_v1",
+  "performance_calculations": 0,
+  "post_hoc": true,
+  "protocol_sha256": "963c994d5209f52d894f4eaf5c555830d26456e4630e32ba51fe7ad2c152bae7",
+  "research_root_read_only": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project",
+  "scientific_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "scope_limit": "Targeted consulted member/ledger byte integrity; not entire historical locks, original inner selection or model retraining.",
+  "source_files": [
+    {
+      "expected_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "observed_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "observed_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "observed_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "observed_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "observed_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "observed_sha256": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_metrics_and_validation_optimism_gap.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "observed_sha256": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_patient_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ea1cabb090ad246c4888f779e7bb3b69a52c17354d5a6212fa8123acd40b4e87",
+      "observed_sha256": "ea1cabb090ad246c4888f779e7bb3b69a52c17354d5a6212fa8123acd40b4e87",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_audit.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5111ae122dcf3ccadbe6e8eb284ca7e152a4715f9f838a4bf16b73ce659d6fb2",
+      "observed_sha256": "5111ae122dcf3ccadbe6e8eb284ca7e152a4715f9f838a4bf16b73ce659d6fb2",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "536c250ddfbdc88b21f15fda5eaf3279f375fcd4fd27925812669c2ab5bed360",
+      "observed_sha256": "536c250ddfbdc88b21f15fda5eaf3279f375fcd4fd27925812669c2ab5bed360",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\FILE_COMPARISON.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "d2a5598b2ba60ad1c36ccd78e979d02d45c522f4410427f29a80602a1785daac",
+      "observed_sha256": "d2a5598b2ba60ad1c36ccd78e979d02d45c522f4410427f29a80602a1785daac",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\SHA256SUMS.txt",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "observed_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "observed_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "3b86ac1c69454630bf265f28a2b8d0177598e079d17302c6267925164b5668a0",
+      "observed_sha256": "3b86ac1c69454630bf265f28a2b8d0177598e079d17302c6267925164b5668a0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "56465290d4286febafff31d234a6e97803127a4ec0ca96983dcd59c9f9acc276",
+      "observed_sha256": "56465290d4286febafff31d234a6e97803127a4ec0ca96983dcd59c9f9acc276",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "792d85859b838a59a449af3c66f4d667cfb540db75dbaae39ef22087a9ff6ca7",
+      "observed_sha256": "792d85859b838a59a449af3c66f4d667cfb540db75dbaae39ef22087a9ff6ca7",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b6fa3c24ce547c2376033e3008e398fa8bfb77edbb62f7c6adfaa2edb9c23009",
+      "observed_sha256": "b6fa3c24ce547c2376033e3008e398fa8bfb77edbb62f7c6adfaa2edb9c23009",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e6e9d900cd251d3ea21ae89bc2b7ff5f32528803d66a70f517711b00f626d8bc",
+      "observed_sha256": "e6e9d900cd251d3ea21ae89bc2b7ff5f32528803d66a70f517711b00f626d8bc",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4d147ff0d999b4a3e4cc96e84293898240fbd1d482f2653f6a7efcb341568bd8",
+      "observed_sha256": "4d147ff0d999b4a3e4cc96e84293898240fbd1d482f2653f6a7efcb341568bd8",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e2ea25f66a6e5ab46ac10c18290d70bfc0a07ed4e5b887588f6474a031c446d6",
+      "observed_sha256": "e2ea25f66a6e5ab46ac10c18290d70bfc0a07ed4e5b887588f6474a031c446d6",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\27_run_phase_b_final_evaluation.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ca7806fd3ced7e56d3d9c8b938bc30ee25dc3a4e4cc4ec47c196cabb2f26fcc5",
+      "observed_sha256": "ca7806fd3ced7e56d3d9c8b938bc30ee25dc3a4e4cc4ec47c196cabb2f26fcc5",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\checkpoint_state.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6bced13600e25c21a956cb7b3d6cf5875f40e562f12eee1143d39170a363e5cf",
+      "observed_sha256": "6bced13600e25c21a956cb7b3d6cf5875f40e562f12eee1143d39170a363e5cf",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6126cec368aa8cc897dcba430e24530350688d236488abc1ad28c3877974646e",
+      "observed_sha256": "6126cec368aa8cc897dcba430e24530350688d236488abc1ad28c3877974646e",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c94deb48913d2570cd6773156d07a64f257a007c1a41ded9466eadd73b366d83",
+      "observed_sha256": "c94deb48913d2570cd6773156d07a64f257a007c1a41ded9466eadd73b366d83",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\checkpoint_state.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b66f2fd945ec5849aa7ca38a779f34791519ce6aba96c0a1e3f35e42b80ad01a",
+      "observed_sha256": "b66f2fd945ec5849aa7ca38a779f34791519ce6aba96c0a1e3f35e42b80ad01a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "34b072fcc82e2cfaaac303cc17317ca4b12fa1b53279fea55408c91e892930ee",
+      "observed_sha256": "34b072fcc82e2cfaaac303cc17317ca4b12fa1b53279fea55408c91e892930ee",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6452ea953f151e5dfd4a7472035d96639b0f7d8d9b1fef003b761715674dd714",
+      "observed_sha256": "6452ea953f151e5dfd4a7472035d96639b0f7d8d9b1fef003b761715674dd714",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\checkpoint_state.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "516e8d85c0ecceb3fb2712192be921737e81a0b659547c828baacb73c978d7d5",
+      "observed_sha256": "516e8d85c0ecceb3fb2712192be921737e81a0b659547c828baacb73c978d7d5",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "2f4f46dd2050dfaba17c7025317378a23c5d8dd7157f90b881fba250bb5bde76",
+      "observed_sha256": "2f4f46dd2050dfaba17c7025317378a23c5d8dd7157f90b881fba250bb5bde76",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "dd5ce1c020aaa4f803300d96fcfe27279067d9736b0ef1e307d7007043c5b46a",
+      "observed_sha256": "dd5ce1c020aaa4f803300d96fcfe27279067d9736b0ef1e307d7007043c5b46a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\checkpoint_state.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "a90738c757b404cb7851306ff0ff4f2a4842960747a1a9c6af943a645800a035",
+      "observed_sha256": "a90738c757b404cb7851306ff0ff4f2a4842960747a1a9c6af943a645800a035",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9c8b9e90b0364c36eff8d47d52b35f3f20df8ee12c7ed651842e7546731274c0",
+      "observed_sha256": "9c8b9e90b0364c36eff8d47d52b35f3f20df8ee12c7ed651842e7546731274c0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ca9dbd02ea68581ec5cd4fdbf14e6d5c78c891a5ce483f5047612fda76ec5817",
+      "observed_sha256": "ca9dbd02ea68581ec5cd4fdbf14e6d5c78c891a5ce483f5047612fda76ec5817",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\checkpoint_state.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "941c81268d5ad358669f79e986fd79a581c086b937a94eb052938b6d8d40006e",
+      "observed_sha256": "941c81268d5ad358669f79e986fd79a581c086b937a94eb052938b6d8d40006e",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "7cd5fa67d89af33b6a051e35e0f854bfd696f3960f8106a19af4f74ceedbc6a9",
+      "observed_sha256": "7cd5fa67d89af33b6a051e35e0f854bfd696f3960f8106a19af4f74ceedbc6a9",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\run_manifest.json",
+      "status": "PASS"
+    }
+  ],
+  "source_to_governing_ledger_bindings": [
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "recorded_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_metrics_and_validation_optimism_gap.json",
+      "recorded_sha256": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_patient_metrics.csv",
+      "recorded_sha256": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_audit.json",
+      "recorded_sha256": "ea1cabb090ad246c4888f779e7bb3b69a52c17354d5a6212fa8123acd40b4e87",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_hashes.sha256",
+      "recorded_sha256": "5111ae122dcf3ccadbe6e8eb284ca7e152a4715f9f838a4bf16b73ce659d6fb2",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin or previously verified comparison-receipt digest",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\FILE_COMPARISON.json",
+      "recorded_sha256": "536c250ddfbdc88b21f15fda5eaf3279f375fcd4fd27925812669c2ab5bed360",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin or previously verified comparison-receipt digest",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\SHA256SUMS.txt",
+      "recorded_sha256": "d2a5598b2ba60ad1c36ccd78e979d02d45c522f4410427f29a80602a1785daac",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin or previously verified comparison-receipt digest",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt",
+      "recorded_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "Explicit user pin or previously verified comparison-receipt digest",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "recorded_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\SHA256SUMS.txt::FILE_COMPARISON.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\FILE_COMPARISON.json",
+      "recorded_sha256": "536c250ddfbdc88b21f15fda5eaf3279f375fcd4fd27925812669c2ab5bed360",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Workspace_Comparison_20261102T105257Z\\FILE_COMPARISON.json#/identical_files[relative_path=Paper_Source_Packages/Raman_Glucose_Paper_Source_v1_2026-11-02/PACKAGE_SHA256SUMS.txt]/sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt",
+      "recorded_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt::00_SCOPE/SOURCE_MANIFEST.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "recorded_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B1.01",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B1.02",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B1.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=A1.03",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "recorded_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=A1.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_protocol_hashes.sha256",
+      "recorded_sha256": "3b86ac1c69454630bf265f28a2b8d0177598e079d17302c6267925164b5668a0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B2.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_hashes.sha256",
+      "recorded_sha256": "5111ae122dcf3ccadbe6e8eb284ca7e152a4715f9f838a4bf16b73ce659d6fb2",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B01.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_prediction_lock.sha256",
+      "recorded_sha256": "56465290d4286febafff31d234a6e97803127a4ec0ca96983dcd59c9f9acc276",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B02.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_prediction_lock.sha256",
+      "recorded_sha256": "792d85859b838a59a449af3c66f4d667cfb540db75dbaae39ef22087a9ff6ca7",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B03.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_prediction_lock.sha256",
+      "recorded_sha256": "b6fa3c24ce547c2376033e3008e398fa8bfb77edbb62f7c6adfaa2edb9c23009",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B04.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_prediction_lock.sha256",
+      "recorded_sha256": "e6e9d900cd251d3ea21ae89bc2b7ff5f32528803d66a70f517711b00f626d8bc",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=B05.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_prediction_lock.sha256",
+      "recorded_sha256": "4d147ff0d999b4a3e4cc96e84293898240fbd1d482f2653f6a7efcb341568bd8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_hashes.sha256::05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_evaluation_audit.json",
+      "recorded_sha256": "ea1cabb090ad246c4888f779e7bb3b69a52c17354d5a6212fa8123acd40b4e87",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_hashes.sha256::05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_metrics_and_validation_optimism_gap.json",
+      "recorded_sha256": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_hashes.sha256::05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_patient_metrics.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_patient_metrics.csv",
+      "recorded_sha256": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256::phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256::outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/metadata_sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/outer_manifest_sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/protocol_sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "recorded_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/protocol_sidecar_sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_protocol_hashes.sha256",
+      "recorded_sha256": "3b86ac1c69454630bf265f28a2b8d0177598e079d17302c6267925164b5668a0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/script_27_sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\27_run_phase_b_final_evaluation.py",
+      "recorded_sha256": "e2ea25f66a6e5ab46ac10c18290d70bfc0a07ed4e5b887588f6474a031c446d6",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "02_audit/phase_b_final_evaluation_protocol_hashes.sha256::02_audit/phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_b_final_evaluation_and_validation_optimism_gap_protocol.md",
+      "recorded_sha256": "dc97734374a34678781ba2512865daea322faaa44288863cd7f0cbc192200b40",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/output_hashes/phase_b_final_metrics_and_validation_optimism_gap.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_final_metrics_and_validation_optimism_gap.json",
+      "recorded_sha256": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/output_hashes/phase_b_patient_metrics.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\final_evaluation\\results\\phase_b_patient_metrics.csv",
+      "recorded_sha256": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/fold_lock_sha256/1",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_prediction_lock.sha256",
+      "recorded_sha256": "56465290d4286febafff31d234a6e97803127a4ec0ca96983dcd59c9f9acc276",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/checkpoint_state.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\checkpoint_state.json",
+      "recorded_sha256": "ca7806fd3ced7e56d3d9c8b938bc30ee25dc3a4e4cc4ec47c196cabb2f26fcc5",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\outer_predictions_unreferenced.csv",
+      "recorded_sha256": "6bced13600e25c21a956cb7b3d6cf5875f40e562f12eee1143d39170a363e5cf",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/run_manifest.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_01\\run_manifest.json",
+      "recorded_sha256": "6126cec368aa8cc897dcba430e24530350688d236488abc1ad28c3877974646e",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/fold_lock_sha256/2",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_prediction_lock.sha256",
+      "recorded_sha256": "792d85859b838a59a449af3c66f4d667cfb540db75dbaae39ef22087a9ff6ca7",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/checkpoint_state.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\checkpoint_state.json",
+      "recorded_sha256": "c94deb48913d2570cd6773156d07a64f257a007c1a41ded9466eadd73b366d83",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\outer_predictions_unreferenced.csv",
+      "recorded_sha256": "b66f2fd945ec5849aa7ca38a779f34791519ce6aba96c0a1e3f35e42b80ad01a",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/run_manifest.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_02\\run_manifest.json",
+      "recorded_sha256": "34b072fcc82e2cfaaac303cc17317ca4b12fa1b53279fea55408c91e892930ee",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/fold_lock_sha256/3",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_prediction_lock.sha256",
+      "recorded_sha256": "b6fa3c24ce547c2376033e3008e398fa8bfb77edbb62f7c6adfaa2edb9c23009",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/checkpoint_state.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\checkpoint_state.json",
+      "recorded_sha256": "6452ea953f151e5dfd4a7472035d96639b0f7d8d9b1fef003b761715674dd714",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\outer_predictions_unreferenced.csv",
+      "recorded_sha256": "516e8d85c0ecceb3fb2712192be921737e81a0b659547c828baacb73c978d7d5",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/run_manifest.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_03\\run_manifest.json",
+      "recorded_sha256": "2f4f46dd2050dfaba17c7025317378a23c5d8dd7157f90b881fba250bb5bde76",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/fold_lock_sha256/4",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_prediction_lock.sha256",
+      "recorded_sha256": "e6e9d900cd251d3ea21ae89bc2b7ff5f32528803d66a70f517711b00f626d8bc",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/checkpoint_state.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\checkpoint_state.json",
+      "recorded_sha256": "dd5ce1c020aaa4f803300d96fcfe27279067d9736b0ef1e307d7007043c5b46a",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\outer_predictions_unreferenced.csv",
+      "recorded_sha256": "a90738c757b404cb7851306ff0ff4f2a4842960747a1a9c6af943a645800a035",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/run_manifest.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_04\\run_manifest.json",
+      "recorded_sha256": "9c8b9e90b0364c36eff8d47d52b35f3f20df8ee12c7ed651842e7546731274c0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json#/governing_hashes/fold_lock_sha256/5",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_prediction_lock.sha256",
+      "recorded_sha256": "4d147ff0d999b4a3e4cc96e84293898240fbd1d482f2653f6a7efcb341568bd8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\outer_spectrum_fold_manifest.csv",
+      "recorded_sha256": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_split_hashes.sha256",
+      "recorded_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\phase_b_random_spectrum_validation_protocol.md",
+      "recorded_sha256": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/checkpoint_state.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\checkpoint_state.json",
+      "recorded_sha256": "ca9dbd02ea68581ec5cd4fdbf14e6d5c78c891a5ce483f5047612fda76ec5817",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\outer_predictions_unreferenced.csv",
+      "recorded_sha256": "941c81268d5ad358669f79e986fd79a581c086b937a94eb052938b6d8d40006e",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_prediction_lock.sha256::05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/run_manifest.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_b_random_spectrum_leakage\\runtime\\outer_fold_05\\run_manifest.json",
+      "recorded_sha256": "7cd5fa67d89af33b6a051e35e0f854bfd696f3960f8106a19af4f74ceedbc6a9",
+      "status": "PASS"
+    }
+  ],
+  "stages": [
+    "--freeze",
+    "--analyze with separate --prelock verifier",
+    "separate --final verifier"
+  ],
+  "status": "SOURCES_FROZEN_BEFORE_NEW_CONSTANTS_OR_PERFORMANCE"
+}

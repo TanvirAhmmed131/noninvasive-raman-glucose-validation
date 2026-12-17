@@ -1,0 +1,9 @@
+# EXT-PD pre-run execution record
+
+authorization: APPROVED_FOR_EXECUTION
+run_id: v1
+protocol_revision: Independent readers and verified publication revision
+protocol_sha256: 4d05464a69cd730011b11b0e0c0ad7fd11127633bcf08220ea19ebef42360d00
+runner_sha256: 89e25d1341a2549cd03f969e044076f50fa3f4a712ba872f88fc13f8e696324c
+verifier_sha256: d3867e09823e9d460cd01b0e4a5625eb8c4cfc421b6c6b3925f0f587ad617c6f
+prior_runs_and_changes: No production comparator runs. Protocol and scripts revised and synthetic tests completed before execution.

@@ -1,0 +1,29 @@
+{
+  "EXT_SL_label": "Intentional participant-stratified spectrum-level same-participant leakage stress test. Not a valid estimate of unseen-participant generalization.",
+  "operations": {
+    "bootstrap_replicates": 0,
+    "inner_predictions": 763840,
+    "inner_selection_metrics": 3300,
+    "inner_validation_target_values": 763840,
+    "model_fits": 13350,
+    "outer_evaluation_target_values": 0,
+    "outer_performance_evaluations": 0,
+    "outer_predictions": 9960,
+    "preprocessing_fits": 13350,
+    "publication_conversions": 0,
+    "raw_spectra_parsed": 353,
+    "reference_mapping_values": 0,
+    "training_target_values": 2326240
+  },
+  "outer_test_performance_calculated": false,
+  "restrictions": [
+    "No Phase C replication claim.",
+    "No longitudinal or repeated-day validation claim.",
+    "No claim of within-person glucose tracking.",
+    "No claim that participant identity effects have been isolated from session effects.",
+    "No interpretation of spectrum-level performance as evidence of unseen-participant clinical validity.",
+    "Evaluation-regime contrasts are not causal estimates of patient overlap alone.",
+    "Cross-participant source ownership conflicts remain unresolved."
+  ],
+  "status": "PASS"
+}

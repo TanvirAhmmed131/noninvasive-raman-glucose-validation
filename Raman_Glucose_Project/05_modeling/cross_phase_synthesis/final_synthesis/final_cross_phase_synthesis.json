@@ -1,0 +1,414 @@
+{
+  "allowed_scientific_interpretation": [
+    "Phase A represents participant-disjoint unseen-patient generalization.",
+    "Phase B is an intentional same-patient spectrum-level leakage stress test.",
+    "Phase C is a patient-specific temporal benchmark after historical calibration.",
+    "The common-33 values are descriptive sensitivity results only.",
+    "Phase D is an observational diagnostic analysis and is not causal evidence."
+  ],
+  "artifact_type": "FINAL_CROSS_PHASE_FROZEN_RESULT_SYNTHESIS",
+  "common33_descriptive": {
+    "analysis_label": "DESCRIPTIVE SENSITIVITY ANALYSIS ONLY",
+    "common_cohort": {
+      "excluded_patients": [
+        18,
+        29
+      ],
+      "patient_count": 33,
+      "patient_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "phase_a_full_cohort_count": 35,
+      "phase_b_full_cohort_count": 35,
+      "phase_c_frozen_cohort_count": 33
+    },
+    "phase_a_common33": {
+      "mean_patient_bias_mmol_L": -0.48136088881228345,
+      "patient_balanced_mae_mmol_L": 3.4540751404694596,
+      "patient_balanced_rmse_mmol_L": 4.438040316564667,
+      "patient_count": 33,
+      "source": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv",
+      "value_origin": "COMMON_33_REAGGREGATION_FROM_FROZEN_PATIENT_METRICS"
+    },
+    "phase_b_common33": {
+      "mean_patient_bias_mmol_L": -0.03092044968343337,
+      "patient_balanced_mae_mmol_L": 2.2908862220683446,
+      "patient_balanced_rmse_mmol_L": 3.0084452196696656,
+      "patient_count": 33,
+      "scientific_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+      "source": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_patient_metrics.csv",
+      "value_origin": "COMMON_33_REAGGREGATION_FROM_FROZEN_PATIENT_METRICS"
+    },
+    "source": "05_modeling/cross_phase_synthesis/common33_descriptive/common33_descriptive_metrics.json",
+    "value_origin": "FROZEN_COMMON33_VALUES_COPIED_NOT_REAGGREGATED"
+  },
+  "created_at_utc": "2026-08-28T01:27:37.474747Z",
+  "governance": {
+    "all_source_lock_bindings_verified_before_result_parsing": true,
+    "authority_sha256": {
+      "02_audit/cross_phase_comparison_protocol.md": "124b8cd8f06b11686073e5f67bce5ee3466863ee3fa6c187fa3a4c9730b737bf",
+      "02_audit/cross_phase_comparison_protocol_hashes.sha256": "5e4818d0762c10f504221dd0d1dd852d45286a254c0f79497837984d8433b310",
+      "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "02_audit/phase_d_statistical_analysis_protocol.md": "082ddabe013d86de3d5a93d972a6ab75095992ff0c0feb09ad9d9c2a1f2176f3",
+      "02_audit/phase_d_statistical_analysis_protocol.sha256": "f7f8e6d7412bef13bcf8d025669fee82ca63c8697cb378104462107643495022",
+      "05_modeling/cross_phase_synthesis/common33_descriptive/common33_descriptive_lock.sha256": "8f4771ccb44071f8b48a4a88bea9193bf496ee1581752de1696774a65f55a1d9",
+      "05_modeling/cross_phase_synthesis/common33_descriptive/common33_descriptive_metrics.json": "22c30bfb3394ea2e08438486ebd110b3ed36819b6a019cdaa5b96abcad787504",
+      "05_modeling/cross_phase_synthesis/common33_descriptive/common33_descriptive_report.md": "314a237dfd0a2ae7bed193375e3ff596f26906207ab751bca66dd330cd52d95b",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json": "485a442ad76ec88280587132ccac7c51e4aea99d633cf210974727fe82c6b562",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_audit.json": "ea1cabb090ad246c4888f779e7bb3b69a52c17354d5a6212fa8123acd40b4e87",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_evaluation_hashes.sha256": "5111ae122dcf3ccadbe6e8eb284ca7e152a4715f9f838a4bf16b73ce659d6fb2",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_paired_bootstrap_replicates.csv": "8fcd4adfa4c0f399b8ef00f2fd03c53071a32695db1e70f4c9fd936adf2a66f3",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_patient_metrics.csv": "e9f3b628eca6c55270fa021706df25298279542fa529e016c9f03ce6af450abc",
+      "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256": "acfb84fdedda92263f20ede095348687d5322b2a0435a3984dc79b034bae1476",
+      "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_metrics.json": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_patient_metrics.csv": "e43e4732638ac3f2e2398f9989084e03fd68cb9f2dc4bfdac57397f753401617",
+      "06_diagnostics/phase_d/phase_d_execution_preflight.json": "2f68c195c25ecf347da480c526b67a66527d95d80f1ca0df515ff18b0d00098a",
+      "06_diagnostics/phase_d/results/phase_d_analysis_results.json": "a014920b30f42d9d51e30299843f86a8f9c1404a4396a84c591fcbdc7f7abb14",
+      "06_diagnostics/phase_d/results/phase_d_cd_group_summary.csv": "3d988127e2ca98a372b55019848919b0de3fc766256619a340040c9bdad884ac",
+      "06_diagnostics/phase_d/results/phase_d_execution_audit.json": "5536b32f5b59884631d95d5b40f845804ca4d71feb1b8f0449eed85c6cadb631",
+      "06_diagnostics/phase_d/results/phase_d_leave_one_out_influence.csv": "f95c4fe5c92f2e35192863344d03d5190c01e55ff27e26c7c5a569f04d57e7cf",
+      "06_diagnostics/phase_d/results/phase_d_patient_analysis_table.csv": "fc97726ccc86165b108eda341187c8976aa41bf1a5b168eb1ad8b66f55bb3f94",
+      "06_diagnostics/phase_d/results/phase_d_results_hashes.sha256": "e7e9572ee808a7c34cf4877855e03b029e11151d2cd65ce86c26f7f50932e522",
+      "06_diagnostics/phase_d/results/phase_d_secondary_results.csv": "6e88259768aacebbfe58bf627532cb87da57a1029e3b21adc5c0ae71e3859fc8",
+      "08_code/28_run_phase_d_diagnostic.py": "5ee3c2d876a83e9ab7ffeaf8e0ad0fb906bdc7d41a49910ca470893421f76274",
+      "08_code/35_run_phase_c_final_evaluation.py": "4bc5f6a5290d1d4b6101c2956683de3be4cdf286b13ce761cffc2df4ed4cceab",
+      "08_code/36_freeze_cross_phase_comparison_protocol.py": "98784455707ccc545d6aed278807ed4bd854753eada5bf1cc6f9a524bc451ef2",
+      "08_code/37_run_cross_phase_common33_descriptive.py": "d285210388c88f7a4a05c2eae8df6f031bb654d6b9b2284134a17317fc4ad2b8"
+    },
+    "phase_c_lock_member_files_traversed": false,
+    "preparse_authority_snapshot_sha256": "d1448b79a7cf1f354ffbb50ba625be6bff58e28d473eaae6672bfa69a24c9647",
+    "script_38_sha256": "ff7527f477f60384aa634c56714e15517cc886a86ea9f2f03dc7ee5822f0065f",
+    "source_sha256": {
+      "05_modeling/cross_phase_synthesis/common33_descriptive/common33_descriptive_metrics.json": "22c30bfb3394ea2e08438486ebd110b3ed36819b6a019cdaa5b96abcad787504",
+      "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+      "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_metrics.json": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "06_diagnostics/phase_d/results/phase_d_analysis_results.json": "a014920b30f42d9d51e30299843f86a8f9c1404a4396a84c591fcbdc7f7abb14"
+    }
+  },
+  "interpretation_restrictions": [
+    "The validation regimes are not identical prediction tasks and are not exchangeable.",
+    "No inferential A-C or B-C comparison is authorized or calculated.",
+    "Lower Phase C error must not be interpreted as unseen-patient superiority.",
+    "The Phase D null result does not prove that collection depth is irrelevant.",
+    "No clinical-readiness, causal-mechanism, or universal-superiority claim is authorized."
+  ],
+  "operation_counters": {
+    "bootstrap_operations_executed": 0,
+    "correlation_operations_executed": 0,
+    "cross_phase_differences_calculated": 0,
+    "existing_project_files_written": 0,
+    "governance_lock_or_audit_artifacts_parsed": 8,
+    "governed_result_artifacts_parsed": 5,
+    "metadata_files_accessed": 0,
+    "model_operations_executed": 0,
+    "new_confidence_intervals_calculated": 0,
+    "new_inferential_statistics_calculated": 0,
+    "new_metrics_calculated": 0,
+    "new_p_values_calculated": 0,
+    "new_statistics_calculated": 0,
+    "permutation_operations_executed": 0,
+    "prediction_files_accessed": 0,
+    "preprocessing_operations_executed": 0,
+    "reference_files_accessed": 0,
+    "validation_optimism_gap_recomputed": 0
+  },
+  "output_package": {
+    "directory": "05_modeling/cross_phase_synthesis/final_synthesis",
+    "files": [
+      "final_cross_phase_synthesis.json",
+      "final_cross_phase_synthesis_report.md",
+      "final_cross_phase_synthesis_lock.sha256"
+    ],
+    "lock_written_last": true
+  },
+  "phase_a": {
+    "cohort": {
+      "patient_count": 35,
+      "spectrum_count": 4341
+    },
+    "frozen_headline_metrics": {
+      "mean_patient_bias": {
+        "ci_95_percentile_mmol_L": {
+          "lower": -1.2367031504291106,
+          "upper": 0.2571283016580346
+        },
+        "point_estimate_mmol_L": -0.4821647190065892
+      },
+      "pb_mae": {
+        "ci_95_percentile_mmol_L": {
+          "lower": 3.1342941877389054,
+          "upper": 3.791128818196817
+        },
+        "point_estimate_mmol_L": 3.4515890927376183
+      },
+      "pb_rmse": {
+        "ci_95_percentile_mmol_L": {
+          "lower": 4.000545773352847,
+          "upper": 4.860323004764722
+        },
+        "definition": "sqrt(mean of patient MSE values); not mean patient RMSE",
+        "point_estimate_mmol_L": 4.430578182248001
+      },
+      "pooled_mae_mmol_L": 3.4393373676431707,
+      "pooled_rmse_mmol_L": 4.406461936392549
+    },
+    "frozen_uncertainty_provenance": {
+      "bootstrap_design": {
+        "fold_processing_order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "interval_method": "95% nonparametric percentile bootstrap",
+        "invalid_replicate_rule": "STOP without discard or redraw",
+        "patients_sampled_per_fold_with_replacement": 7,
+        "quantile_rule": "numpy.quantile(values, [0.025, 0.975], method='linear')",
+        "resampling_unit": "patient",
+        "shared_patient_draws_for_all_three_metrics": true,
+        "stratification": "within each frozen outer fold",
+        "total_patient_occurrences_per_replicate": 35,
+        "uncertainty_interpretation": "patient-sampling uncertainty conditional on frozen folds, selected outer-fold models, and locked predictions; not full pipeline-retraining uncertainty",
+        "within_fold_patient_order": "ascending numeric patient_id"
+      },
+      "bootstrap_replicate_count": 10000,
+      "bootstrap_seed": 20260804
+    },
+    "source": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json",
+    "validation_regime": "True participant-disjoint / unseen-patient evaluation.",
+    "value_origin": "FROZEN_PHASE_A_HEADLINE_VALUES_COPIED_NOT_RECALCULATED"
+  },
+  "phase_b": {
+    "cohort": {
+      "patient_count": 35,
+      "spectrum_count": 4341
+    },
+    "frozen_headline_metrics": {
+      "mean_patient_bias": {
+        "ci_95_percentile_mmol_L": {
+          "lower": -0.1413270054905143,
+          "upper": 0.13090773980993817
+        },
+        "point_estimate_mmol_L": -0.011426415060929661
+      },
+      "pb_mae": {
+        "ci_95_percentile_mmol_L": {
+          "lower": 2.190009105376268,
+          "upper": 2.464800221701025
+        },
+        "point_estimate_mmol_L": 2.322708839210933
+      },
+      "pb_rmse": {
+        "ci_95_percentile_mmol_L": {
+          "lower": 2.8663985328789083,
+          "upper": 3.2224005688611945
+        },
+        "definition": "sqrt(mean of patient MSE values); not mean patient RMSE",
+        "point_estimate_mmol_L": 3.0410882870698015
+      },
+      "pooled_mae_mmol_L": 2.3109535303564113,
+      "pooled_rmse_mmol_L": 3.0216213054177685
+    },
+    "frozen_uncertainty_provenance": {
+      "invalid_replicates_discarded_or_redrawn": false,
+      "paired_phase_a_phase_b_draws": true,
+      "quantile_method": "linear",
+      "replicates": 10000,
+      "seed": 20260804,
+      "unit": "PATIENT"
+    },
+    "source": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json",
+    "validation_regime": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+    "value_origin": "FROZEN_PHASE_B_HEADLINE_VALUES_COPIED_NOT_RECALCULATED"
+  },
+  "phase_c": {
+    "cohort": {
+      "eligible_patient_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "identity_coverage": "666/666",
+      "ineligible_patient_ids": [
+        18,
+        29
+      ],
+      "patient_count": 33
+    },
+    "frozen_point_estimates": {
+      "mean_patient_bias": {
+        "definition": "mean(Bias_p), where Bias_p=mean(prediction-reference)",
+        "point_estimate_mmol_L": 0.024433608802243233
+      },
+      "patient_balanced_mae": {
+        "definition": "mean(MAE_p)",
+        "point_estimate_mmol_L": 2.5060477729346413
+      },
+      "patient_balanced_rmse": {
+        "definition": "sqrt(mean(MSE_p)); not mean(RMSE_p)",
+        "definition_code": "SQRT_MEAN_PATIENT_MSE",
+        "point_estimate_mmol_L": 3.4286989736043036
+      }
+    },
+    "source": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_metrics.json",
+    "validation_regime": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+    "value_origin": "FROZEN_PHASE_C_POINT_ESTIMATES_COPIED_NOT_RECALCULATED"
+  },
+  "phase_d": {
+    "analysis_population": "FULL_35_PATIENT_PHASE_A_COHORT",
+    "frozen_primary_diagnostic_result": {
+      "alpha": 0.05,
+      "bootstrap_95_percent_ci": {
+        "attempted_draws": 10000,
+        "confidence_level": 0.95,
+        "interval_method": "PERCENTILE_LINEAR",
+        "redraw_uses_continuing_rng_stream": true,
+        "rejected_constant_variable_draws": 0,
+        "rho_ci_lower": -0.39724488528583346,
+        "rho_ci_upper": 0.37952082269208265,
+        "rng_separate_from_permutation_rng": true,
+        "seed": 20260804,
+        "unit": "PATIENT_PAIR",
+        "valid_replicates": 10000
+      },
+      "decision_rule": "p < 0.05",
+      "diagnostic_variable": "collection_depth_um",
+      "extreme_count": 95489,
+      "extreme_rule": "abs(rho_perm) >= abs(rho_obs)",
+      "monte_carlo_two_sided_p_value": 0.9548904510954891,
+      "n_patients": 35,
+      "outcome": "mae_mmol_L",
+      "p_value_type": "TWO_SIDED_MONTE_CARLO_PERMUTATION",
+      "permutations": 100000,
+      "plus_one_correction": true,
+      "seed": 20260804,
+      "spearman_rho": -0.010180012799630343
+    },
+    "scientific_label": "Observational, diagnostic, non-causal.",
+    "source": "06_diagnostics/phase_d/results/phase_d_analysis_results.json",
+    "source_interpretation": {
+      "association_establishes_causation": false,
+      "cd_assignment_demonstrated_randomized": false,
+      "classification": "PARTIALLY PERFORMANCE-INFORMED",
+      "favorable_subset_would_add_selection_and_circularity_concerns": true,
+      "full_cohort_result_is_observational_and_potentially_confounded": true,
+      "null_association_does_not_prove_depth_irrelevant": true,
+      "observational_non_causal": true,
+      "patient_exclusion_performed": false,
+      "significant_association_is_diagnostic_not_interventional_proof": true,
+      "skin_thickness_acquisition_and_anatomical_factors_may_confound": true,
+      "source_15_patient_subset_used_as_primary": false,
+      "source_depth_qualification_partly_performance_informed": true
+    },
+    "statistical_unit": "PATIENT",
+    "value_origin": "FROZEN_PHASE_D_PRIMARY_RESULT_COPIED_NOT_REANALYZED"
+  },
+  "preserved_phase_a_minus_phase_b_validation_optimism_gap": {
+    "frozen_validation_optimism_gap": {
+      "gap_mae": {
+        "paired_ci_95_percentile_mmol_L": {
+          "lower": 0.8514306094836461,
+          "upper": 1.4335569662823646
+        },
+        "point_estimate_mmol_L": 1.128880253526685
+      },
+      "gap_rmse": {
+        "paired_ci_95_percentile_mmol_L": {
+          "lower": 1.0316225836381392,
+          "upper": 1.764106488117472
+        },
+        "point_estimate_mmol_L": 1.3894898951781998
+      },
+      "sign": "PHASE_A_MINUS_PHASE_B"
+    },
+    "source": "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json",
+    "value_origin": "FROZEN_PHASE_A_MINUS_PHASE_B_GAP_COPIED_NOT_RECOMPUTED"
+  },
+  "safety_markers": {
+    "bootstrap_executed": false,
+    "correlation_executed": false,
+    "metadata_accessed": false,
+    "models_or_preprocessing_executed": false,
+    "new_a_c_or_b_c_differences_calculated": false,
+    "new_confidence_intervals_calculated": false,
+    "new_inferential_statistics_calculated": false,
+    "new_metrics_calculated": false,
+    "new_p_values_calculated": false,
+    "new_statistics_calculated": false,
+    "permutation_executed": false,
+    "predictions_accessed": false,
+    "references_accessed": false,
+    "validation_optimism_gap_recomputed": false
+  },
+  "schema_version": "1.0",
+  "scientific_purpose": "Synthesize already-frozen Phase A, Phase B, Common-33, Phase C, and Phase D results without recalculation or new inference.",
+  "source_only_synthesis": true,
+  "status": "PASS"
+}

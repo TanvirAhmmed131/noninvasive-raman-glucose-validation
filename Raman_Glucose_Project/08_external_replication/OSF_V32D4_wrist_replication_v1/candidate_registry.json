@@ -1,0 +1,278 @@
+{
+  "candidates": [
+    {
+      "alpha": 1000.0,
+      "family": "Ridge",
+      "id": "P0_RIDGE_1000.0",
+      "prep": "P0"
+    },
+    {
+      "alpha": 100.0,
+      "family": "Ridge",
+      "id": "P0_RIDGE_100.0",
+      "prep": "P0"
+    },
+    {
+      "alpha": 10.0,
+      "family": "Ridge",
+      "id": "P0_RIDGE_10.0",
+      "prep": "P0"
+    },
+    {
+      "alpha": 1.0,
+      "family": "Ridge",
+      "id": "P0_RIDGE_1.0",
+      "prep": "P0"
+    },
+    {
+      "alpha": 0.1,
+      "family": "Ridge",
+      "id": "P0_RIDGE_0.1",
+      "prep": "P0"
+    },
+    {
+      "alpha": 0.01,
+      "family": "Ridge",
+      "id": "P0_RIDGE_0.01",
+      "prep": "P0"
+    },
+    {
+      "alpha": 0.001,
+      "family": "Ridge",
+      "id": "P0_RIDGE_0.001",
+      "prep": "P0"
+    },
+    {
+      "family": "PLS",
+      "id": "P0_PLS_1",
+      "n_components": 1,
+      "prep": "P0"
+    },
+    {
+      "family": "PLS",
+      "id": "P0_PLS_2",
+      "n_components": 2,
+      "prep": "P0"
+    },
+    {
+      "family": "PLS",
+      "id": "P0_PLS_4",
+      "n_components": 4,
+      "prep": "P0"
+    },
+    {
+      "family": "PLS",
+      "id": "P0_PLS_6",
+      "n_components": 6,
+      "prep": "P0"
+    },
+    {
+      "alpha": 1000.0,
+      "family": "Ridge",
+      "id": "P1_RIDGE_1000.0",
+      "prep": "P1"
+    },
+    {
+      "alpha": 100.0,
+      "family": "Ridge",
+      "id": "P1_RIDGE_100.0",
+      "prep": "P1"
+    },
+    {
+      "alpha": 10.0,
+      "family": "Ridge",
+      "id": "P1_RIDGE_10.0",
+      "prep": "P1"
+    },
+    {
+      "alpha": 1.0,
+      "family": "Ridge",
+      "id": "P1_RIDGE_1.0",
+      "prep": "P1"
+    },
+    {
+      "alpha": 0.1,
+      "family": "Ridge",
+      "id": "P1_RIDGE_0.1",
+      "prep": "P1"
+    },
+    {
+      "alpha": 0.01,
+      "family": "Ridge",
+      "id": "P1_RIDGE_0.01",
+      "prep": "P1"
+    },
+    {
+      "alpha": 0.001,
+      "family": "Ridge",
+      "id": "P1_RIDGE_0.001",
+      "prep": "P1"
+    },
+    {
+      "family": "PLS",
+      "id": "P1_PLS_1",
+      "n_components": 1,
+      "prep": "P1"
+    },
+    {
+      "family": "PLS",
+      "id": "P1_PLS_2",
+      "n_components": 2,
+      "prep": "P1"
+    },
+    {
+      "family": "PLS",
+      "id": "P1_PLS_4",
+      "n_components": 4,
+      "prep": "P1"
+    },
+    {
+      "family": "PLS",
+      "id": "P1_PLS_6",
+      "n_components": 6,
+      "prep": "P1"
+    }
+  ],
+  "master_entropy": 20260908,
+  "numeric_threads": 1,
+  "schemas": {
+    "bootstrap_draws.csv": [
+      "replicate",
+      "draw_position",
+      "participant_id"
+    ],
+    "bootstrap_results.csv": [
+      "replicate",
+      "EXT_PD_PB_MAE",
+      "EXT_PD_PB_RMSE",
+      "EXT_SL_PB_MAE",
+      "EXT_SL_PB_RMSE",
+      "D_MAE",
+      "D_RMSE"
+    ],
+    "duplicate_manifest.csv": [
+      "group_id",
+      "spectrum_id",
+      "participant_id",
+      "site",
+      "acquisition",
+      "source_sha256",
+      "status",
+      "representative_id"
+    ],
+    "inner_selection_scores.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "candidate_id",
+      "inner_pb_mae_mg_dL",
+      "selected"
+    ],
+    "inner_split_manifest.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "inner_fold",
+      "spectrum_id",
+      "participant_id",
+      "role",
+      "rng_key"
+    ],
+    "outer_predictions_reference_free.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "spectrum_id",
+      "participant_id",
+      "candidate_id",
+      "prediction_mg_dL",
+      "preprocessing_state_sha256",
+      "model_state_sha256",
+      "split_lock_sha256"
+    ],
+    "outer_split_manifest.csv": [
+      "cohort",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "spectrum_id",
+      "participant_id",
+      "role",
+      "rng_key"
+    ],
+    "participant_manifest.csv": [
+      "participant_id",
+      "original_id",
+      "canonical_id",
+      "alias_rule",
+      "acquisition_date",
+      "main",
+      "provenance_exclusion",
+      "exclusion_reason"
+    ],
+    "patient_metrics.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "participant_id",
+      "retained_spectra",
+      "repetitions",
+      "MAE_p_mg_dL",
+      "MSE_p_mg_dL_squared",
+      "RMSE_p_mg_dL",
+      "Bias_p_mg_dL"
+    ],
+    "raman_axis.csv": [
+      "raw_position",
+      "raman_shift_cm_inverse",
+      "retained"
+    ],
+    "retained_spectra_manifest.csv": [
+      "spectrum_id",
+      "participant_id",
+      "site",
+      "acquisition",
+      "source_sha256",
+      "numeric_sha256",
+      "main",
+      "provenance_exclusion"
+    ],
+    "selected_candidates.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "candidate_id",
+      "training_spectra",
+      "training_participants",
+      "test_spectra",
+      "test_participants"
+    ],
+    "source_inventory.csv": [
+      "member_path",
+      "bytes",
+      "sha256",
+      "role",
+      "spectrum_id"
+    ],
+    "training_budget_manifest.csv": [
+      "cohort",
+      "budget",
+      "regime",
+      "repetition",
+      "outer_fold",
+      "spectrum_id",
+      "participant_id",
+      "role",
+      "rng_key"
+    ]
+  },
+  "state_encoding": "Frozen OSF V32D4 wrist protocol execution engine (source audit required).\n\nNo stage runs on import or without an explicit positional stage argument.\nStages: prepare, splits, fit_predict, evaluate. Invoke each only with separate\nuser authorization. No publication-unit conversion or cross-project access.\n\nEncoding contract: JSON sorted keys, UTF-8, two-space indent, finite numbers;\nCSV explicit schemas, LF, bool lowercase, float64 .17g, integer base ten;\nJSONL canonical compact JSON, one record per LF. All outputs end with LF.\nState hashes: SHA-256 of tagged, length-prefixed recursive encoding. Arrays\nare finite little-endian float64, C order, with explicit shape; integers retain\ninteger type. Estimator state includes every instance attribute and parameters.\nHash scopes are deliberately distinct from scientific coefficient analysis.\n"
+}

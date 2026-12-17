@@ -1,0 +1,7 @@
+{
+  "new_code_sha256": "a6ecdb6808d89dee5e58e829c705362bf7ea7283de1e6f175094dba3d0d2912b",
+  "previous_code_sha256": "84e89a4315fbdf93c0c75c3dbd4834f73ee6144431947e128ba48222f9cdbe00",
+  "reason": "F07 layout: wrap matrix title to avoid canvas clipping caused by square-panel positioning; include already-frozen within/between macro similarity annotations explicitly. No aggregation or new statistic; all previous attempts retained.",
+  "scientific_recipe_changes": 0,
+  "version": "v006"
+}

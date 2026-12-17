@@ -1,0 +1,49 @@
+test_id,test_name,pipeline_id,outer_fold,inner_fold,status,max_absolute_difference,expected_exception,observed_exception,details
+1,outer_test_change_does_not_change_shared_state,PP00_RAW_MC,1,1,PASS,,,,Perturbed local outer-test copy was never passed to fit.
+2,inner_validation_change_does_not_change_shared_state,PP00_RAW_MC,1,1,PASS,,,,Perturbed local inner-validation copy was never passed to fit.
+3,emsc_reference_training_provenance,PP00_RAW_MC,1,1,NOT_APPLICABLE_PASS,,,,No EMSC reference is fitted for this pipeline.
+4,feature_center_training_provenance,PP00_RAW_MC,1,1,PASS,,,,Center-vector provenance is the fitted training spectrum-ID hash.
+5,repeated_fit_identical_hashes,PP00_RAW_MC,1,1,PASS,,,,"Repeated ordered fitting compared reference, center, and complete shared-state hashes."
+6,training_order_invariance,PP00_RAW_MC,1,1,PASS,,,,Fit sorts rows deterministically by spectrum_id.
+7,repeat_transform_determinism,PP00_RAW_MC,1,1,PASS,0.0,,,Identical held-out input transformed twice.
+8,output_shape_is_n_by_940,PP00_RAW_MC,1,1,PASS,,,,Both training and inner-validation output shapes were checked.
+9,raman_variable_order_preserved,PP00_RAW_MC,1,1,PASS,,,,Axis hash and 940-column output were unchanged.
+10,training_patients_are_inner_train_only,PP00_RAW_MC,1,1,PASS,,,,Fitted patients were checked against inner-validation and outer-test patients.
+11,label_free_api_and_module,PP00_RAW_MC,1,1,PASS,,,,Signature and module source confirmed label-free; module does not import pandas or read metadata.csv.
+12,global_fit_rejected,PP00_RAW_MC,1,1,PASS,,PreprocessingContractError,PreprocessingContractError,All-35-patient fit was rejected without continuing.
+1,outer_test_change_does_not_change_shared_state,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed local outer-test copy was never passed to fit.
+2,inner_validation_change_does_not_change_shared_state,PP01_SG15P1_MC,1,1,PASS,,,,Perturbed local inner-validation copy was never passed to fit.
+3,emsc_reference_training_provenance,PP01_SG15P1_MC,1,1,NOT_APPLICABLE_PASS,,,,No EMSC reference is fitted for this pipeline.
+4,feature_center_training_provenance,PP01_SG15P1_MC,1,1,PASS,,,,Center-vector provenance is the fitted training spectrum-ID hash.
+5,repeated_fit_identical_hashes,PP01_SG15P1_MC,1,1,PASS,,,,"Repeated ordered fitting compared reference, center, and complete shared-state hashes."
+6,training_order_invariance,PP01_SG15P1_MC,1,1,PASS,,,,Fit sorts rows deterministically by spectrum_id.
+7,repeat_transform_determinism,PP01_SG15P1_MC,1,1,PASS,0.0,,,Identical held-out input transformed twice.
+8,output_shape_is_n_by_940,PP01_SG15P1_MC,1,1,PASS,,,,Both training and inner-validation output shapes were checked.
+9,raman_variable_order_preserved,PP01_SG15P1_MC,1,1,PASS,,,,Axis hash and 940-column output were unchanged.
+10,training_patients_are_inner_train_only,PP01_SG15P1_MC,1,1,PASS,,,,Fitted patients were checked against inner-validation and outer-test patients.
+11,label_free_api_and_module,PP01_SG15P1_MC,1,1,PASS,,,,Signature and module source confirmed label-free; module does not import pandas or read metadata.csv.
+12,global_fit_rejected,PP01_SG15P1_MC,1,1,PASS,,PreprocessingContractError,PreprocessingContractError,All-35-patient fit was rejected without continuing.
+1,outer_test_change_does_not_change_shared_state,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Perturbed local outer-test copy was never passed to fit.
+2,inner_validation_change_does_not_change_shared_state,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Perturbed local inner-validation copy was never passed to fit.
+3,emsc_reference_training_provenance,PP02_SG15P1_SNV_MC,1,1,NOT_APPLICABLE_PASS,,,,No EMSC reference is fitted for this pipeline.
+4,feature_center_training_provenance,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Center-vector provenance is the fitted training spectrum-ID hash.
+5,repeated_fit_identical_hashes,PP02_SG15P1_SNV_MC,1,1,PASS,,,,"Repeated ordered fitting compared reference, center, and complete shared-state hashes."
+6,training_order_invariance,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Fit sorts rows deterministically by spectrum_id.
+7,repeat_transform_determinism,PP02_SG15P1_SNV_MC,1,1,PASS,0.0,,,Identical held-out input transformed twice.
+8,output_shape_is_n_by_940,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Both training and inner-validation output shapes were checked.
+9,raman_variable_order_preserved,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Axis hash and 940-column output were unchanged.
+10,training_patients_are_inner_train_only,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Fitted patients were checked against inner-validation and outer-test patients.
+11,label_free_api_and_module,PP02_SG15P1_SNV_MC,1,1,PASS,,,,Signature and module source confirmed label-free; module does not import pandas or read metadata.csv.
+12,global_fit_rejected,PP02_SG15P1_SNV_MC,1,1,PASS,,PreprocessingContractError,PreprocessingContractError,All-35-patient fit was rejected without continuing.
+1,outer_test_change_does_not_change_shared_state,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Perturbed local outer-test copy was never passed to fit.
+2,inner_validation_change_does_not_change_shared_state,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Perturbed local inner-validation copy was never passed to fit.
+3,emsc_reference_training_provenance,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Reference provenance hash matches only the representative inner-training spectrum IDs.
+4,feature_center_training_provenance,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Center-vector provenance is the fitted training spectrum-ID hash.
+5,repeated_fit_identical_hashes,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,"Repeated ordered fitting compared reference, center, and complete shared-state hashes."
+6,training_order_invariance,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Fit sorts rows deterministically by spectrum_id.
+7,repeat_transform_determinism,PP03_SG15P1_EMSC6_MC,1,1,PASS,0.0,,,Identical held-out input transformed twice.
+8,output_shape_is_n_by_940,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Both training and inner-validation output shapes were checked.
+9,raman_variable_order_preserved,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Axis hash and 940-column output were unchanged.
+10,training_patients_are_inner_train_only,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Fitted patients were checked against inner-validation and outer-test patients.
+11,label_free_api_and_module,PP03_SG15P1_EMSC6_MC,1,1,PASS,,,,Signature and module source confirmed label-free; module does not import pandas or read metadata.csv.
+12,global_fit_rejected,PP03_SG15P1_EMSC6_MC,1,1,PASS,,PreprocessingContractError,PreprocessingContractError,All-35-patient fit was rejected without continuing.

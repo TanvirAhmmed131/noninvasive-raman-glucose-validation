@@ -1,0 +1,4 @@
+hypothesis_id,diagnostic_variable,outcome,n_patients,estimable,spearman_rho,permutation_seed,permutations,nominal_monte_carlo_p_value,p_value_for_bh_only,bh_adjusted_q_value,bh_family_size,bh_fdr_threshold,nonestimable_cannot_be_significant
+SC_MAE,skin_thickness_um,mae_mmol_L,35,True,-0.04190023079783585,20260805,100000,0.8090019099809002,0.8090019099809002,0.8090019099809002,3,0.05,False
+CD_RMSE,collection_depth_um,rmse_mmol_L,35,True,0.04679978106496727,20260806,100000,0.7900420995790042,0.7900420995790042,0.8090019099809002,3,0.05,False
+CD_BIAS,collection_depth_um,bias_mmol_L,35,True,-0.16768743306057762,20260807,100000,0.3324066759332407,0.3324066759332407,0.8090019099809002,3,0.05,False

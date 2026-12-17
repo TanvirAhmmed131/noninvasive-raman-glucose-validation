@@ -1,0 +1,58 @@
+{
+  "A": {
+    "n_patients": 35,
+    "n_patients_r_undefined": 7,
+    "undefined_r_patients": [
+      13,
+      15,
+      21,
+      24,
+      29,
+      33,
+      35
+    ],
+    "r_median": 0.028526222679142614,
+    "r_q1": -0.06943271074400192,
+    "r_q3": 0.17340315745267348,
+    "r_mean": 0.0767521705830145,
+    "r_min": -0.33053976626294107,
+    "r_max": 0.5815413205477868,
+    "n_r_positive": 16,
+    "n_r_defined": 28,
+    "pb_centered_mae": 2.8779715350096193,
+    "pb_constant_centered_mae": 2.885215531207418,
+    "n_patients_centered_mae_below_constant": 10
+  },
+  "B": {
+    "n_patients": 35,
+    "n_patients_r_undefined": 0,
+    "undefined_r_patients": [],
+    "r_median": 0.550768551569647,
+    "r_q1": 0.47643823994948425,
+    "r_q3": 0.6758225230667025,
+    "r_mean": 0.5729955367449504,
+    "r_min": 0.30691901039388403,
+    "r_max": 0.877178951409689,
+    "n_r_positive": 35,
+    "n_r_defined": 35,
+    "pb_centered_mae": 2.296446739933446,
+    "pb_constant_centered_mae": 2.885215531207418,
+    "n_patients_centered_mae_below_constant": 30
+  },
+  "C": {
+    "n_patients": 33,
+    "n_patients_r_undefined": 0,
+    "undefined_r_patients": [],
+    "r_median": 0.5730997339052102,
+    "r_q1": 0.3396224641339661,
+    "r_q3": 0.725607627370512,
+    "r_mean": 0.46805108523632644,
+    "r_min": -0.3450536689775555,
+    "r_max": 0.8960023447933112,
+    "n_r_positive": 27,
+    "n_r_defined": 33,
+    "pb_centered_mae": 2.3357045790099753,
+    "pb_constant_centered_mae": 2.8642350140966544,
+    "n_patients_centered_mae_below_constant": 24
+  }
+}

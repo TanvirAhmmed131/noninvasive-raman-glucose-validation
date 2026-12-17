@@ -1,0 +1,14 @@
+{
+  "atol_mg_dL": 1e-09,
+  "headlines_and_differences": "independent arithmetic and exact original value binding",
+  "participant_checks": "counts, MAE and square root of MSE",
+  "prediction_checks": "independent training arithmetic, exact identities and fold exclusion",
+  "predictions_per_rule": 1765,
+  "rtol": 0,
+  "splits": 25,
+  "status": "PASS",
+  "verified_score_sha256": {
+    "comparison_results.json": "a5849447daf476b3fabe7cc80d374b4f3e2f6efcf1a5e52ac99da618975bfddd",
+    "participant_metrics.csv": "f32427c4c4cb533444f05c7d8dfed78058a370a47b908305612bb33a17eae505"
+  }
+}

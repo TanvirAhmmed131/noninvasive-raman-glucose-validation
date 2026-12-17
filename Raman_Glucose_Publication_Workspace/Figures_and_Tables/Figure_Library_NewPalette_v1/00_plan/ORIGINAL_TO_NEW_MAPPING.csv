@@ -1,0 +1,17 @@
+candidate_id,original_to_new,new_kind,originals_modified
+F01,New evidence schematic (related to registered Figure1),New schematic,0
+F02,"New dataset/QC display, derived raw summary",New display + authorized summary,0
+F03,Registered Figure1 redesigned with later baselines,Redesign with later locked baselines,0
+F04,Registered Figure4,New-palette registered figure,0
+F05,New candidate-selection display,New stored-score display,0
+F06,Registered Figure2,Redesign of registered figure,0
+F07,Registered Figure3 expanded with identification matrix,Redesign + authorized identification matrix,0
+F08,Registered Figure5,New-palette registered figure,0
+F09,New temporal/baseline/sequence display,New stored-results display + authorized selection,0
+F10,Registered SupplementaryFigureS1; legacy basename figure_04,New-palette registered supplementary display,0
+F11,Registered SupplementaryFigureS2; legacy raw QC figure08,New-palette registered supplementary display,0
+F12,New schematic,New schematic only,0
+F13,New patient-error display,New paired-patient display,0
+F14,New display of stored bootstrap replicates,New display of frozen resamples,0
+F15,New diagnostic display,New stored-pair diagnostic display,0
+F16,New external participant-error display,New stored-participant display,0

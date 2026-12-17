@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-08-07T08:16:24Z",
+  "hashes": {
+    "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+    "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+    "02_audit/participant_disjoint_validation_hashes.sha256": "75d9798f92978524dcfa42e34965e475541b87c42b5bdec8bff61a96aa761a2a",
+    "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+    "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/inner_candidate_summary.csv": "33a0d561bf8294e5a1660b5327530ad81fb6269037d8edd5b2aec9645605da54",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/inner_failure_log.csv": "7f6c90e142e3bdbf14bb6a56345f90356d67fda96ec47524c341bc33a9f21e47",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/inner_fit_ledger.csv": "bc122682230505f7ae419163ca9499f74f26b849da28574d96aedbd0f77c9480",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/inner_patient_metrics.csv": "7effcb0655ffee2ba5ff3c30e932f86efaa88d1d00085aaf05b9d02110e22a8d",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv": "142b228c06ffbf8968b43034833e075b9184bf1dcd968c7d9eee36613532991a",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv": "9b147ed1895c0ba442380a493cefc9aa0a7a875170fd4dde0b8041262a47604d",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+    "08_code/20_run_nested_cv_phase_a.py": "b16d9412237f712de5646ec0d97651a29b537fdb9d8082f725b67aafbd82e94d",
+    "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+    "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+  },
+  "outer_fold_locks": {
+    "1": "25968ee9cf083c31759fbe0d672abdea35a7a6e0e755b4bd2f8544a63c525470",
+    "2": "8e30364c34ffeb5ebaf5300ca040a7869dcbc9bbb6f3fc4e131e10a7888e6588",
+    "3": "7efab09eb8e4fd91d2378d55a231fb072658def0d5c187cbd82416b447aed558",
+    "4": "e3593b4cef3170c0fa346dd6629298492523da7a97acb81e23c194cf60d11edf",
+    "5": "92d2bdf2893b9026dd9b98c2db3235bebb4ea8430e9e9683717bf1811033458b"
+  },
+  "outer_metrics_calculated": false,
+  "protocol_version": "1.0",
+  "reference_glucose_included": false
+}

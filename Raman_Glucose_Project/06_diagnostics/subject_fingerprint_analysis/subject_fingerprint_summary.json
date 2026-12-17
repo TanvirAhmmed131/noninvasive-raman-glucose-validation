@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "representation": "RAW",
+  "number_of_patients": 35,
+  "number_of_patient_days": 1065,
+  "patient_macro_mean_within_patient_similarity": 0.9978186101766445,
+  "patient_macro_mean_between_patient_similarity": 0.9399685772466739,
+  "patient_macro_mean_within_minus_between_similarity": 0.057850032929970596,
+  "patient_macro_top1_identification_accuracy": 0.8371270886249129,
+  "pooled_patient_day_top1_accuracy": 0.8403755868544601,
+  "random_chance_top1_accuracy": 0.02857142857142857,
+  "descriptive_only": true,
+  "inferential": false,
+  "causal_mechanism_proven": false
+}

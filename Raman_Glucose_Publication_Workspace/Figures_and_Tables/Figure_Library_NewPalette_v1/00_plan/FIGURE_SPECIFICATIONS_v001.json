@@ -1,0 +1,252 @@
+{
+  "batches": [
+    [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    [
+      "F04",
+      "F05",
+      "F06"
+    ],
+    [
+      "F07",
+      "F08",
+      "F09"
+    ],
+    [
+      "F10",
+      "F11",
+      "F12"
+    ],
+    [
+      "F13",
+      "F14",
+      "F15"
+    ],
+    [
+      "F16"
+    ]
+  ],
+  "palette": {
+    "Mean / reference": "#FFC94D",
+    "Phase A / EXT-PD": "#121358",
+    "Phase B / EXT-SL": "#D51C39",
+    "Phase C": "#276F27"
+  },
+  "specifications": {
+    "F01": {
+      "caption": "Evidence structure of the Raman glucose project. The original public human dataset supports three distinct evaluation questions: participant-disjoint Phase A, intentional spectrum-level overlap in Phase B, and personal temporal calibration in Phase C. Controlled overlap, spectral fingerprint and collection depth are supporting analyses, not causal decomposition. Later locked mean-baseline comparisons are explicitly separated from the original analyses. The independently sourced wrist dataset provides external methodological replication, not transfer of the original cohort's model. No sensor development or clinical validation is implied. Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization. Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+      "kind": "New schematic",
+      "recipe": "Programmatic evidence map; no numerical derivation; original versus later additions separated.",
+      "sources": [
+        "manuscript",
+        "a_head",
+        "b_head",
+        "c_head",
+        "leak_summary",
+        "fp_summary",
+        "d_summary",
+        "e_head",
+        "a_base_head",
+        "b_base_head",
+        "c_base_head"
+      ],
+      "title": "Study overview and evidence structure"
+    },
+    "F02": {
+      "caption": "Dataset and raw spectral context. A: arithmetic mean and one sample standard deviation (ddof=1) across all 4,341 raw spectra and all 940 Raman channels, with equal weight per spectrum. The band describes spectral variability, not a confidence interval, and does not represent 4,341 independent participants. B-C: stored spectrum and observed-day counts for all 35 patients. D: stored glucose minima/maxima, interquartile ranges and medians; no summary is re-estimated. Raw intensities are neither normalized, smoothed, offset nor baseline-corrected. Existing QC found no nonfinite, exact duplicate, all-zero or zero-variance raw spectra; all observations were retained. No biochemical or glucose-band assignment is made.",
+      "kind": "New display + authorized summary",
+      "recipe": "All 4341 x 940 raw values; arithmetic spectrum-weighted mean and sample SD ddof=1 along rows; existing patient counts, days and glucose summaries copied. No transformation/filter/offset.",
+      "sources": [
+        "metadata",
+        "spectra",
+        "axis",
+        "patient_summary",
+        "clinical",
+        "raw_manifest",
+        "audit"
+      ],
+      "title": "Dataset, raw spectra and QC context"
+    },
+    "F03": {
+      "caption": "Stored headline errors and locked simple comparators within each evaluation task. A: Phase A versus its outer-development global training-mean comparator. B: Phase B versus patient-specific means from each outer-development partition. C: Phase C versus each patient's calibration-only mean. Circles/squares/triangles identify the respective selected procedures; outlined amber diamonds identify their own mean comparators. Printed differences are copied procedure-minus-comparator values (mmol/L), not recomputed. Separate task panels must not be interpreted as causal cross-task comparisons. These are post-hoc descriptive comparisons made after the original outcomes were known. Each procedure is compared only with its own defined comparator. No new confidence intervals or significance tests are calculated; the display does not support a causal ranking of tasks. Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization. A spectrum is development data in four folds and test data in one. Per-prediction test-fold exclusion was enforced; global outcome blinding was neither present nor claimed. Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+      "kind": "Redesign with later locked baselines",
+      "recipe": "Copy model, comparator and procedure-minus-comparator PB-MAE/PB-RMSE from baseline_comparison.json. No difference arithmetic; no new uncertainty.",
+      "sources": [
+        "a_base_head",
+        "b_base_head",
+        "c_base_head",
+        "a_head",
+        "b_head",
+        "c_head"
+      ],
+      "title": "Within-task headline errors and mean baselines"
+    },
+    "F04": {
+      "caption": "All 4,341 frozen outer-test predictions per procedure plotted against their stored glucose references. A: participant-disjoint unseen-patient Phase A. B: intentional spectrum-level same-patient Phase B. Coordinates are preserved exactly by identity-only joins; no observation is omitted, jittered, averaged or clipped. Both square panels use the same frozen -10 to 35 mmol/L limits, 5 mmol/L ticks and equal x/y scale. The outlined amber diagonal is y=x, not a fitted regression. The comparison concerns complete selected procedures, not an isolated causal identity effect. Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization. A spectrum is development data in four folds and test data in one. Per-prediction test-fold exclusion was enforced; global outcome blinding was neither present nor claimed.",
+      "kind": "New-palette registered figure",
+      "recipe": "Exact join on spectrum_id/source_row/patient_id to stored glucose; all 4341 pairs each. Frozen axes [-10,35], ticks 5, equal scales/square panels; identity line only. No jitter, clipping, aggregation, regression or new statistic.",
+      "sources": [
+        "metadata",
+        "a_predictions",
+        "b_predictions1",
+        "b_predictions2",
+        "b_predictions3",
+        "b_predictions4",
+        "b_predictions5",
+        "parity_rule",
+        "parity_authority"
+      ],
+      "title": "Predicted versus reference glucose"
+    },
+    "F05": {
+      "caption": "Stored inner-selection PB-MAE scores for all 129 eligible preprocessing-model candidate identities across five outer folds, ordered by the frozen joint registry. Pipeline/model-family blocks are identified, and the full candidate-index mapping accompanies the figure. Invalid or missing scores are shown explicitly with grey cells and crosses, never as zero. Navy-white intensity encodes the stored score on a common scale, not an across-fold average. Phase A averages 28 development-patient MAE records, each held out once across four inner folds. Phase B averages 140 patient-fold MAE records (35 repeated patients x four inner folds), not 140 independent patients. Inner PB-RMSE, although not plotted, is sqrt(mean of corresponding patient or patient-fold MSE records). The original recorded aggregation is unchanged. These scores estimate different tasks and are not interchangeable. This post-hoc description of selection behavior is not a causal explanation of failure. Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+      "kind": "New stored-score display",
+      "recipe": "129 selectable candidate identities in joint-registry selection_order x five folds per design; stored valid inner PB-MAE only; invalid/missing distinct hatch/X. Common display color limits, no across-fold averaging or ranking recomputation.",
+      "sources": [
+        "a_inner",
+        "b_inner1",
+        "b_inner2",
+        "b_inner3",
+        "b_inner4",
+        "b_inner5",
+        "joint_registry",
+        "model_registry"
+      ],
+      "title": "Model-selection patterns under different validation designs"
+    },
+    "F06": {
+      "caption": "Controlled patient-overlap sensitivity for the frozen probe model. Thin neutral traces retain all ten repeat-specific PB-MAE and PB-RMSE series. Prominent navy traces and shaded bands reproduce the stored across-repeat means and one SD; repeat SD is descriptive variability, not a confidence interval. Severity k=0..7 changes the prescribed same-patient exposure while the probe/test set remains fixed and training-set size is controlled; sample overlap=0 and same-day overlap=0. Endpoints are labelled directly without collision. This experiment changes training composition and uses a previously selected fixed candidate; it does not isolate a universal causal overlap effect. Its descriptive changes are not the frozen Phase A-minus-Phase B Validation Optimism Gap.",
+      "kind": "Redesign of registered figure",
+      "recipe": "Copy all 10 repeats and eight stored across-repeat summaries for PB-MAE/PB-RMSE. Display stored mean +/- stored SD; no reaggregation. k0..7 fixed probe, constant training-size design preserved.",
+      "sources": [
+        "leak_across",
+        "leak_repeat",
+        "leak_summary"
+      ],
+      "title": "Controlled patient-overlap severity"
+    },
+    "F07": {
+      "caption": "Descriptive patient-specific spectral structure. A: stored within-patient and between-patient mean similarities for all 35 patients. B: identification matrix aggregated from the 1,065 stored patient-day predictions, with true patient on rows and predicted patient on columns, fixed IDs 1-35. Cell shading shows row-normalized percentages; exact integer counts and percentages are supplied separately. One vote is assigned to each patient-day, irrespective of spectrum count. This weighting differs from the copied patient-macro top-1 headline accuracy. The matrix does not recompute templates, similarities, PCA or identification predictions. Patient-specific structure is descriptive support, not proof of a glucose shortcut or of biological/device origin.",
+      "kind": "Redesign + authorized identification matrix",
+      "recipe": "Copy stored similarities/accuracies; new integer 35x35 matrix, one vote per patient-day row, true rows/predicted columns, IDs1..35; row percentages=100*count/rowtotal. No similarity/template/PCA/ID recomputation.",
+      "sources": [
+        "fp_summary",
+        "fp_patient",
+        "fp_day"
+      ],
+      "title": "Patient-specific spectral fingerprint"
+    },
+    "F08": {
+      "caption": "Independent methodological replication using raw in-vivo OSF V32D4 wrist spectra. Paired markers show frozen EXT-PD and EXT-SL PB-MAE/PB-RMSE in the primary analysis (45 participants, 353 spectra), matched-training-count sensitivity, and provenance-exclusion sensitivity (37 participants, 290 spectra). Grey connectors are display geometry, not trajectories or uncertainty bars. D annotations and primary conditional 95% intervals are copied frozen values; sensitivity rows remain descriptive. mmol/L is publication-only harmonization by mg/dL / 18.0; canonical mg/dL values and exact source fields remain in the plotting table. Conditional participant-bootstrap intervals are based on frozen repeated-CV predictions, do not capture full training/tuning/new-cohort variability, and have no established nominal population coverage. EXT-PD is participant-disjoint unseen-participant evaluation. EXT-SL is an intentional participant-stratified spectrum-level same-participant leakage stress test, not a valid estimate of unseen-participant generalization. Contrasts compare complete evaluation procedures including tuning, not a causal effect of overlap alone. Same-participant effects may include identity and same-session similarity. This is independent external methodological replication, not model transfer or Phase C replication. No repeated-day, longitudinal, within-person tracking, clinical or cross-dataset inferential claim is made.",
+      "kind": "New-palette registered figure",
+      "recipe": "Copy frozen harmonized PB-MAE/PB-RMSE and D contrasts for primary, matched-training and provenance-exclusion rows; original mg/dL retained in tables. Copy primary conditional D intervals only. No recalculation.",
+      "sources": [
+        "e_head",
+        "e_harmonized",
+        "e_table"
+      ],
+      "title": "Independent external methodological replication"
+    },
+    "F09": {
+      "caption": "Phase C temporal calibration task. A: the first 25 observed days form calibration, intervening observed days remain unused, and the last five observed days form final validation; these are not necessarily consecutive calendar days. B: all 33 eligible patients' stored model and calibration-mean baseline MAEs, in fixed patient-ID order (patients 18 and 29 are ineligible). C-E: stored final-validation observations for three patients chosen by the prespecified display rule: ascending stored Phase C MAE, ties by numeric patient ID, one-based ranks 9, 17 and 25. Their IDs/ranks are printed and recorded. This is outcome-based post-hoc illustration, not prospective selection. Reference and prediction markers occur only at discrete observed indices; vertical separators mark analysis-day boundaries and no continuous glucose trace or interpolation is implied. The horizontal amber line is the locked calibration mean. These are post-hoc descriptive comparisons made after the original outcomes were known. Each procedure is compared only with its own defined comparator. No new confidence intervals or significance tests are calculated; the display does not support a causal ranking of tasks. Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation. No new tracking metric, correlation, patient-win count or clinical claim is made.",
+      "kind": "New stored-results display + authorized selection",
+      "recipe": "33 eligible patients excludes18,29; first25 observed calibration days/middleunused/final5validation. Pair all stored patient MAEs. Sort stored model MAE ascending then numericID, select one-based ranks9,17,25; sequences ordered analysis_day/source_row; boundaries perday; baseline constant copied. Optional all33 overview same values.",
+      "sources": [
+        "c_split",
+        "c_summary",
+        "c_patient",
+        "c_predictions",
+        "c_base_head",
+        "c_base_patient",
+        "c_base_pred"
+      ],
+      "title": "Phase C temporal design and observation sequences"
+    },
+    "F10": {
+      "caption": "Descriptive concordance of the two PLS-selected outer folds, not five-fold coefficient stability. Separate panels show the stored absolute coefficient at each Raman position, normalized within its own fold by that fold's maximum absolute coefficient. Both use SG(15,1), sixth-order EMSC and feature mean centering; fold 4 selected six PLS components and fold 5 selected two. Their EMSC references, centers, development cohorts and transformed feature spaces differ. Normalized curves permit positional description, not direct comparison of raw coefficient amplitudes or raw-intensity effects. Signed-coefficient Pearson and absolute-coefficient Spearman annotations are copied from the frozen summary, not recalculated. Consensus material remains exploratory and accompanies the data record. No coefficient reconstruction, latent analysis, biochemical attribution, glucose-band label or biomarker claim is made.",
+      "kind": "New-palette registered supplementary display",
+      "recipe": "Copy stored normalized absolute coefficients to separate fold4/5 panels; max-normalization already stored; copy concordance summary numbers. No new normalization/coefficients/agreement; same positional axis.",
+      "sources": [
+        "pls4",
+        "pls5",
+        "pls_consensus",
+        "pls_summary",
+        "pls_protocol",
+        "pls_amendment",
+        "axis"
+      ],
+      "title": "Selected PLS coefficient concordance"
+    },
+    "F11": {
+      "caption": "The ten raw spectra selected by the existing frozen QC rule, preserved without reselection: S000400, S001580, S003022, S003380, S000111, S001700, S002906, S002538, S003687 and S004049 (source rows 399, 1579, 3021, 3379, 110, 1699, 2905, 2537, 3686 and 4048). Spectrum, patient and source-row identities were reconciled against the manifest and metadata. Each small multiple shows all 940 channels in their original absolute intensity scale, with no offset, smoothing, baseline removal or normalization; panel y ranges may differ and are labelled. The historical selection used fixed positions among sorted patient IDs and within-patient timestamp-nearest-median examples; it was not a selection of favorable glucose predictions. No band assignment or clinical interpretation is made.",
+      "kind": "New-palette registered supplementary display",
+      "recipe": "Exactly ten frozen spectrum IDs/source rows, verify metadata and raw-QC selection, copy all940rawchannelvalues perrow; small multiples no offsets/smoothing/normalization.",
+      "sources": [
+        "spectra",
+        "axis",
+        "metadata",
+        "raw_manifest"
+      ],
+      "title": "Frozen representative raw Raman spectra"
+    },
+    "F12": {
+      "caption": "Schematic of the four frozen Phase A/B preprocessing pathways, not numerical evidence of preprocessing performance. All 940 released variables are retained. SG uses window 15, polynomial order 1, derivative 0, delta 1.0 and interpolation mode. SNV uses each individual spectrum's sample SD (ddof=1); EMSC uses a sixth-order polynomial basis and a reference derived only from the current training partition. EMSC reference, feature center and any model-specific standardizer are fitted on training data only and then held fixed for validation/test application. Per-spectrum SNV or EMSC application does not update shared fitted state. PP00 and PP01 do not include SNV/EMSC; PP02 and PP03 add the respective operations before mean centering. All transformed arrays in the implementation report were ephemeral; none is recreated or illustrated here.",
+      "kind": "New schematic only",
+      "recipe": "PP00raw->MC;PP01SG->MC;PP02SG->SNV->MC;PP03SG->EMSC6->MC; fit EMSC ref/center/model-specificscaler ontraining only, freeze/applyheldout; no processedcurves or arrays.",
+      "sources": [
+        "preproc",
+        "preproc_config",
+        "preproc_registry",
+        "preproc_report",
+        "model_registry"
+      ],
+      "title": "Preprocessing pathways and train-only fitting"
+    },
+    "F13": {
+      "caption": "All 35 patients' stored outer-test MAE and RMSE under the two complete selected evaluation procedures, shown in fixed numeric patient-ID order. Navy circles denote participant-disjoint Phase A and red squares denote intentional spectrum-level Phase B; light connectors pair the same identity without implying trajectories or uncertainty. These are not isolated causal effects of identity exposure: the procedures have distinct validation and tuning contexts. No patient-win count, new difference summary, subgroup test or inference is calculated. Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+      "kind": "New paired-patient display",
+      "recipe": "All35IDs ascending; copy stored perpatientMAE/RMSE; pairpoints only; no averages/differences/wincounts/inference.",
+      "sources": [
+        "a_patient",
+        "b_patient"
+      ],
+      "title": "Stored patient errors under Phase A and Phase B"
+    },
+    "F14": {
+      "caption": "Histograms of the existing 10,000 paired patient-bootstrap replicates of the Phase A-minus-Phase B Validation Optimism Gap. Each stored vector is displayed with 40 equal-width bins spanning its full range; the final bin includes the upper endpoint. New bin counts are display summaries only, independently verified to total 10,000 per panel. Solid and dashed vertical rules copy the original point estimates and paired 95% percentile CI boundaries from the combined frozen results. No bootstrap draw, confidence interval, density model or p-value is recalculated. These intervals condition on frozen folds, selected models and locked predictions; they do not measure full retraining/tuning uncertainty. The gap compares complete procedures, not a causal decomposition of patient identity.",
+      "kind": "New display of frozen resamples",
+      "recipe": "Two stored10000vectors;40equalwidthbins each fullrange via numpyhistogram; endpoint-inclusive lastbin; copy existingpoint/pairedCI; independent bisect countverify; no newbootstrap/CI/pvalue/density.",
+      "sources": [
+        "bootstrap",
+        "b_head"
+      ],
+      "title": "Stored Validation Optimism Gap bootstrap replicates"
+    },
+    "F15": {
+      "caption": "The 35 frozen patient-level collection-depth/Phase A MAE pairs. All patients remain included; coincident observations are retained without jitter. The annotation copies the existing primary Spearman coefficient, two-sided Monte Carlo permutation p-value and patient-bootstrap interval, without recomputation. No fitted trend, smoothing or new influence analysis is added. This is a partially performance-informed, observational and potentially confounded diagnostic; a near-null association does not prove collection depth irrelevant or establish an absence of a depth effect.",
+      "kind": "New stored-pair diagnostic display",
+      "recipe": "35stored depth/MAEpairs; annotate copiedprimaryrho/permutationp/bootstrapCI only; no newtrend/corr/influence.",
+      "sources": [
+        "d_patient",
+        "d_summary"
+      ],
+      "title": "Collection depth and Phase A patient error"
+    },
+    "F16": {
+      "caption": "Stored participant errors in the primary full-training external analysis (cohort=0, budget=0), paired by participant ID for EXT-PD (regime=0) and EXT-SL (regime=1). All 45 eligible main-cohort participants are shown in fixed numeric order. The source already contains the five-repetition participant errors; no repetition or sensitivity is averaged anew and no error is recomputed from predictions. Publication MAE/RMSE are divided by exactly 18.0 for mmol/L display; original unrounded mg/dL values remain traceable in the plotted data. This dataset has one glucose reference per participant and cannot establish within-person glucose tracking. EXT-PD is participant-disjoint unseen-participant evaluation. EXT-SL is an intentional participant-stratified spectrum-level same-participant leakage stress test, not a valid estimate of unseen-participant generalization. Contrasts compare complete evaluation procedures including tuning, not a causal effect of overlap alone. Same-participant effects may include identity and same-session similarity. This is independent external methodological replication, not model transfer or Phase C replication. No patient-win summary, cross-dataset difference or inferential comparison is calculated.",
+      "kind": "New stored-participant display",
+      "recipe": "Select cohort0budget0, pairregime0/1 byparticipant_id, verify45mainmanifestmembers; readstoredMAE/RMSE (already5repeataggregated), no newreaveraging; display/18.0 withoriginalmgdlretained.",
+      "sources": [
+        "e_patient",
+        "e_manifest",
+        "e_report",
+        "e_head",
+        "e_harmonized"
+      ],
+      "title": "External per-participant errors"
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "description": "Intervals for the procedure-minus-comparator differences.",
+  "seed_original_cohort": 20260804,
+  "external_draws": "stored bootstrap_draws.csv of the external evaluation (master seed 20260908)",
+  "replicates": 10000,
+  "quantile_method": "linear",
+  "difference_direction": "procedure minus comparator; negative = lower procedure error",
+  "Phase_A_minus_comparator": {
+    "PB_MAE": {
+      "procedure": 3.4515890927376183,
+      "comparator": 3.340158622068491,
+      "difference": 0.11143047066912715,
+      "ci95": [
+        -0.056286589791015036,
+        0.3095397512853952
+      ],
+      "share_of_replicates_below_zero": 0.1188,
+      "unit": "mmol/L"
+    },
+    "PB_RMSE": {
+      "procedure": 4.430578182248002,
+      "comparator": 4.2053998255778815,
+      "difference": 0.22517835667012065,
+      "ci95": [
+        0.03450600519917324,
+        0.4496924958898177
+      ],
+      "share_of_replicates_below_zero": 0.0068,
+      "unit": "mmol/L"
+    }
+  },
+  "Phase_B_minus_comparator": {
+    "PB_MAE": {
+      "procedure": 2.322708839210933,
+      "comparator": 2.915318143357754,
+      "difference": -0.592609304146821,
+      "ci95": [
+        -0.785068799277544,
+        -0.40799736885978505
+      ],
+      "share_of_replicates_below_zero": 1.0,
+      "unit": "mmol/L"
+    },
+    "PB_RMSE": {
+      "procedure": 3.0410882870698015,
+      "comparator": 3.7568807082030604,
+      "difference": -0.7157924211332589,
+      "ci95": [
+        -0.9362555114608722,
+        -0.501941353796149
+      ],
+      "share_of_replicates_below_zero": 1.0,
+      "unit": "mmol/L"
+    }
+  },
+  "Phase_C_minus_comparator": {
+    "PB_MAE": {
+      "procedure": 2.5060477729346413,
+      "comparator": 2.980788469445182,
+      "difference": -0.4747406965105405,
+      "ci95": [
+        -0.8392425459546563,
+        -0.10183596553303517
+      ],
+      "share_of_replicates_below_zero": 0.9935,
+      "unit": "mmol/L"
+    },
+    "PB_RMSE": {
+      "procedure": 3.428698973604303,
+      "comparator": 3.8589483850222552,
+      "difference": -0.43024941141795203,
+      "ci95": [
+        -0.9844945578385749,
+        0.1969152814705781
+      ],
+      "share_of_replicates_below_zero": 0.9144,
+      "unit": "mmol/L"
+    }
+  },
+  "Phase_C_intervals_item9": {
+    "PB_MAE": [
+      2.5060477729346413,
+      [
+        2.2321182264680983,
+        2.8146676978119283
+      ]
+    ],
+    "PB_RMSE": [
+      3.428698973604303,
+      [
+        2.975739308973392,
+        3.9615170634497625
+      ]
+    ],
+    "mean_patient_bias": [
+      0.024433608802243253,
+      [
+        -0.42988727217252276,
+        0.5372734864036488
+      ]
+    ],
+    "matches_stored_phase_c_final_metrics": true
+  },
+  "EXT_PD_minus_comparator_primary_spectrum_weighted": {
+    "PB_MAE": {
+      "procedure": 54.075502573771196,
+      "comparator": 57.98710345827967,
+      "difference": -3.9116008845084735,
+      "ci95": [
+        -9.655633808597257,
+        2.1387696238294915
+      ],
+      "share_of_replicates_below_zero": 0.9035,
+      "unit": "mg/dL",
+      "difference_mmol_L": -0.21731116025047076,
+      "ci95_mmol_L": [
+        -0.5364241004776253,
+        0.11882053465719397
+      ]
+    },
+    "PB_RMSE": {
+      "procedure": 70.80447449651439,
+      "comparator": 72.85928545872706,
+      "difference": -2.0548109622126702,
+      "ci95": [
+        -6.851202257341157,
+        3.507011317420176
+      ],
+      "share_of_replicates_below_zero": 0.7852,
+      "unit": "mg/dL",
+      "difference_mmol_L": -0.11415616456737057,
+      "ci95_mmol_L": [
+        -0.3806223476300643,
+        0.19483396207889866
+      ]
+    }
+  },
+  "EXT_PD_minus_comparator_sensitivity_participant_weighted": {
+    "PB_MAE": {
+      "procedure": 54.075502573771196,
+      "comparator": 58.225432098765424,
+      "difference": -4.149929524994228,
+      "ci95": [
+        -9.854029868303092,
+        1.77715235878016
+      ],
+      "share_of_replicates_below_zero": 0.9171,
+      "unit": "mg/dL",
+      "difference_mmol_L": -0.23055164027745711,
+      "ci95_mmol_L": [
+        -0.5474461037946162,
+        0.09873068659889778
+      ]
+    },
+    "PB_RMSE": {
+      "procedure": 70.80447449651439,
+      "comparator": 72.83371090672537,
+      "difference": -2.0292364102109843,
+      "ci95": [
+        -6.804770638402767,
+        3.3656766740680735
+      ],
+      "share_of_replicates_below_zero": 0.7902,
+      "unit": "mg/dL",
+      "difference_mmol_L": -0.11273535612283246,
+      "ci95_mmol_L": [
+        -0.37804281324459815,
+        0.1869820374482263
+      ]
+    }
+  },
+  "checks_passed": [
+    "all patient/participant MAE and MSE recomputed from locked predictions match the stored metrics",
+    "Phase A and Phase B replicates reproduce the stored paired-bootstrap replicates (same draws)",
+    "Phase C intervals reproduce the six stored Phase C interval endpoints to 1e-12 (no Phase C replicates were stored)",
+    "EXT-PD replicates reproduce the stored external bootstrap replicates (same draws)",
+    "Phase C patient 01 stored predictions equal the item-6 rerun predictions"
+  ]
+}

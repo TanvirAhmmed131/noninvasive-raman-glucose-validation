@@ -1,0 +1,62 @@
+{
+  "completed_figure_ids": [
+    "F01",
+    "F02",
+    "F03"
+  ],
+  "created_at": "2026-11-05T15:57:56.763960+00:00",
+  "frozen_bindings": {
+    "00_plan/CODE_REVISION_002.json": "53d1e161058131979dadfef00b419efa7d519eac7c6628428262d558d7ba95b4",
+    "00_plan/CODE_REVISION_003.json": "dd1598f74e6058c701c14ac2d0c541c26ca78e205e52da3ea56f68fc1c1f0143",
+    "00_plan/ENVIRONMENT_v001.json": "108b385449e37e13fbf3feb93950f56b4328fee1489f11e44dc351bc1ae96b52",
+    "00_plan/FIGURE_PROTOCOL_v001.md": "01b90094ec554649431628f5f2e2564953478a18e5a61b79f9fd985620b49db3",
+    "00_plan/FIGURE_SPECIFICATIONS_v001.json": "3a20bae01711b1514edc7fa25f87b1625d2556491f4e763181ba9a1853539d0c",
+    "00_plan/FREEZE_v001.json": "b77f97c7385524d168a9c42e2acc1b76361bb45e6e1d575da419c1608949ac19",
+    "00_plan/SOURCE_MANIFEST_v001.json": "b84bda64784542bae542cfe1643a66b87c135c6bc8fa90ad03d5fa6a00f6c605",
+    "04_code/figure_specs_v001.py": "d8ede891fab53f158798c50d8ebe3fdbff6b66a6b01991ebcfb204270651cab2",
+    "04_code/manage_library_v001.py": "8721f021d6aa07f033e558efdc2384104f420af0fc3111eb51cc4faedd262fb7",
+    "04_code/render_library_v001.py": "415bb9b96defeabe141410c038c4853ba6af5e59eb1d2a0cf0a5006b26c445c0",
+    "04_code/source_catalog_v001.py": "12c008eab2af3c42d6212d45f8a85c51dbae34e18443f7c343853c6421968a9d",
+    "04_code/verify_library_v001.py": "bd0810a394decedcdbef121e1d6e38714a5ca5d8c92c8657a29117f0df4b9d6a",
+    "RUN_IDENTITY.json": "90e0270ad138cd3d2d67d3cfd5af5a6a225ac361b09f79693cd8a88fdea59ccf"
+  },
+  "next_batch": [
+    "F04",
+    "F05",
+    "F06"
+  ],
+  "previous_checkpoint_sha256": "87c89bc8975e4f40faacb967c14143f219f20a243de6e2f3a0f5fb7747630919",
+  "run_id": "RG-FIGLIB-9e646125-b203-4f67-bb81-5ce1d80e1274",
+  "unresolved_issues": [],
+  "verified_final_files": {
+    "01_plot_data/F01/evidence_scope.csv": "6c2e2ffc63d3c654711880360b167d354f9ae910a035ae244ef530b463ab7c31",
+    "01_plot_data/F02/patient_counts.csv": "5d5424992b3c29d1e4988d73eb5964da840d28e9b577d11111fad9a7f3c3427c",
+    "01_plot_data/F02/raw_mean_sd.csv": "c38eab613eed2ff7505679a2b217d63714a5ebdd58b1e8547c8de1f3ee11a1c1",
+    "01_plot_data/F02/stored_glucose_summary.csv": "e152643aa06679c5ead52ca416a7fda81fd07a61cc58b03c56ef6d466137c21d",
+    "01_plot_data/F03/headline_and_own_baseline.csv": "062c9b4b7ed6c1867ba577b269df662eda2bbee5d733d47b64fbcdc96293f925",
+    "02_figures/F01/F01_study_overview_and_evidence_structure.pdf": "a38c5df5b046b09cd66965ab7508e594fdc9b029f33d1254d92e9fc248b75d1a",
+    "02_figures/F01/F01_study_overview_and_evidence_structure.png": "67a4eed00df17838d4e7f182ec17609825a76fb5ccee20bc8cd8f536b97f43e1",
+    "02_figures/F01/F01_study_overview_and_evidence_structure.svg": "15b68be18c8d8944b45f8cbeddb744697e30c37da4fd4fd09042c4890a296fdc",
+    "02_figures/F02/F02_dataset_raw_spectra_and_qc_context.pdf": "3647ab398fc800f9a2287314bff466aaf42c807daa27a5ef0f820861491c559e",
+    "02_figures/F02/F02_dataset_raw_spectra_and_qc_context.png": "f9a2d8feae802f9f54afdbdade77d9db7d47b358c66b258d75e2fe3bb7425c62",
+    "02_figures/F02/F02_dataset_raw_spectra_and_qc_context.svg": "96071bd0bd653ae82b814fcf1091e5d67fce0eafd56483b98a5dc2d38887ff81",
+    "02_figures/F03/F03_within_task_headline_errors_and_mean_baselines.pdf": "11b78e8b70067f35caf427d2a65b008f348eb5e1777b6a359cb3688ef432f5d4",
+    "02_figures/F03/F03_within_task_headline_errors_and_mean_baselines.png": "589fefa674bbb2a3deffe61302bd2c1addbf8d0a2b582de6b5ee6fc524663556",
+    "02_figures/F03/F03_within_task_headline_errors_and_mean_baselines.svg": "cb5b445d19a5a62445951f8a4ba24c0da246b577724958b198bd69b329b07ce4",
+    "03_captions/F01.md": "e9ea9e77aa38253355317271c9207ffe5a5d252f1a39b6b1123c6e93edb22be2",
+    "03_captions/F02.md": "16c29c0a4ddf6d3a29b6c86f9a0c45833572147df7e9b9651316000f5bbea8bd",
+    "03_captions/F03.md": "bdbcf361ef1432ea6605615a0a92c56bad911df60d391012c9910c9cbdc03857",
+    "05_review/F01/artist_snapshot.json": "b1156e89d31481d1d69f7848a48bc60344c0094c14f9bfadbd4a3a9e50349b8e",
+    "05_review/F01/figure_record.json": "68cb1f3f686008768fc65d22926f2346ae0d2a937300d44cfd20b1c71ac2f9c1",
+    "05_review/F01/independent_verification.json": "6c573de4434e8c9e938e9d0901186c8888c37cd0c15075c0df57f58147eaa358",
+    "05_review/F01/visual_qa.json": "131cb779103b8b9c7d29565e70683e57db76563e3abbc41c6b8f793bf4e6b2a9",
+    "05_review/F02/artist_snapshot.json": "996198c945f54945c847ad12ef2f93681bdeb52e957a731791d4fac6880e6dec",
+    "05_review/F02/figure_record.json": "7cc99035c3799ef5bcc2fc4a0ac0b47cf4b3fc47f294a050b950ee899bab9bfe",
+    "05_review/F02/independent_verification.json": "eb0d4dead2226f0e4a8a47b900f49cc980265d3718be6784bdbe8c83e32244be",
+    "05_review/F02/visual_qa.json": "a875ec6cc721b65327d5dbe34097f5423688217ce9d4196dd3b00dc2809f3b18",
+    "05_review/F03/artist_snapshot.json": "6a222eb23375a0e4302514de9324932302c27492bce245601b9676f559efc64c",
+    "05_review/F03/figure_record.json": "2c53d8e20c8fde59339d038482901f9c4915b499be6f6bf356838c09d5ba3eb8",
+    "05_review/F03/independent_verification.json": "d54d53e75dee4ad343b30ec6afe85d2cf369e9e4d38908c9f2659057b914e064",
+    "05_review/F03/visual_qa.json": "a875ec6cc721b65327d5dbe34097f5423688217ce9d4196dd3b00dc2809f3b18"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "new_code_path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Figures_and_Tables\\Figure_Library_NewPalette_v1\\04_code\\render_library_v002.py",
+  "new_code_sha256": "17ea392ea3268eee110ca5f5719f150c9bb5729920bd35bbaca5999e73e9df28",
+  "previous_code_sha256": "415bb9b96defeabe141410c038c4853ba6af5e59eb1d2a0cf0a5006b26c445c0",
+  "reason": "Layout QA excludes out-of-interval Matplotlib ticks that are not actually drawn; no data, recipe or real tick changed. F02/a001 retained unchanged.",
+  "scientific_recipe_changes": 0,
+  "version": "v002"
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 808,
+  "phase": "B",
+  "outer_fold": 1,
+  "selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+  "refit_attempts": [
+    {
+      "candidate": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "refit": "ok"
+    }
+  ]
+}

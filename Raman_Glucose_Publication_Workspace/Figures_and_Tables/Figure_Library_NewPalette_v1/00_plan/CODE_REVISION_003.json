@@ -1,0 +1,8 @@
+{
+  "independent_checker_sha256": "215ef925df66d88e6ce9d57b5d5e9989d0d4c58cf0001d58673ba0299c8c0ac8",
+  "new_code_sha256": "79495ce282e1f4560dc94d438cdae944c4cc555a76c7b9c8dbd5325151e520bd",
+  "previous_code_sha256": "17ea392ea3268eee110ca5f5719f150c9bb5729920bd35bbaca5999e73e9df28",
+  "reason": "Visual review: F03 title/legend collision and paired marker occlusion; move legend to bottom, categorical x offsets +/-0.08 only, no y change. F02 reduce ID label crowding to odd IDs; all35 bars/points retained. All previous attempts preserved.",
+  "scientific_recipe_changes": 0,
+  "version": "v003"
+}

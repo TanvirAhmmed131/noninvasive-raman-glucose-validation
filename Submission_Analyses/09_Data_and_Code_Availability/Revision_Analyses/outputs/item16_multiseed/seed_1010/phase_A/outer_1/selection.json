@@ -1,0 +1,12 @@
+{
+  "seed": 1010,
+  "phase": "A",
+  "outer_fold": 1,
+  "selected": "PP03_SG15P1_EMSC6_MC__SVR_C01_E02",
+  "refit_attempts": [
+    {
+      "candidate": "PP03_SG15P1_EMSC6_MC__SVR_C01_E02",
+      "refit": "ok"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "new_code_sha256": "84e89a4315fbdf93c0c75c3dbd4834f73ee6144431947e128ba48222f9cdbe00",
+  "previous_code_sha256": "19b3704ef6f4d886af94abb9ac4c758a4b3586fc55137539ceaf046f41a55e71",
+  "reason": "Batch2 visual/vector QA: remove repeated right heatmap row labels that overlapped left data; disable automatic rasterization of colorbar meshes; reserve right-side geometry for F06 endpoint labels; do not clip F04 marker edges while preserving exact frozen limits/coordinates. No data or scientific recipe changed. Prior attempts retained.",
+  "scientific_recipe_changes": 0,
+  "version": "v005"
+}

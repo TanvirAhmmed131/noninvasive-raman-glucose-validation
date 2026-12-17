@@ -1,0 +1,24 @@
+{
+  "run": "c6493a1d-41b9-42d1-8aeb-49a31fe2e8cd",
+  "destination": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Figures_and_Tables\\Figure_Library_NewPalette_v2",
+  "timestamp": "2026-11-06T02:50:57.709649+00:00",
+  "environment": {
+    "python": "3.10.11",
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "pypdf": "6.19.0",
+      "PyMuPDF": "1.28.2",
+      "Pillow": "12.1.1",
+      "numpy": "2.2.6"
+    },
+    "bytecode_disabled": true
+  },
+  "code": {
+    "bindings.py": "b63f5942873f2f4d870f5fe2d4c1f234ddcf74a50de8efd3e273d22e682199aa",
+    "captions_v001.py": "251518a5c16a39a52c5c156e35249e5b488649c1e2461f0c460be345ca337d57",
+    "pipeline_v001.py": "449a3a580ea9641362bce03fe0db194385697e0bf6a4553999830bbb2903f227",
+    "render_v001.py": "ae63c105535ef941ff7116a93bdf61d35798259b4e5370493c81353803e29b8a"
+  },
+  "source_bindings_sha256": "0cd5988d76f3fb287f6d2223ac8ed661db911efe6236e804bdd78e66c29751c9"
+}

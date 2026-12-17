@@ -1,0 +1,107 @@
+{
+  "failure_code": "",
+  "failure_message": "",
+  "held_out_block": 5,
+  "held_out_identity_hash": "ca0d3b3a69e99adfbc767fc9b4cff12772db064c6229a65a33b511183e819f1f",
+  "held_out_spectrum_count": 12,
+  "model_bound_state_hash": "26a277ac27f3824fcfdef9d6e13463632e4ebdc7c0b51cd756d2fa4940a9e672",
+  "model_config_id": "PLS_N15",
+  "n_components": 15,
+  "patient_id": 1,
+  "prediction_hash": "6d599a76cb042780329299a3d76735961dd6caa378338e0edaa6bf9953de9e6e",
+  "prediction_rows": [
+    {
+      "analysis_day": 17,
+      "patient_id": 1,
+      "prediction_mmol_L": 11.578337096070529,
+      "source_row": 384,
+      "spectrum_id": "S000385"
+    },
+    {
+      "analysis_day": 17,
+      "patient_id": 1,
+      "prediction_mmol_L": 14.548506241576941,
+      "source_row": 385,
+      "spectrum_id": "S000386"
+    },
+    {
+      "analysis_day": 17,
+      "patient_id": 1,
+      "prediction_mmol_L": 4.758311030441107,
+      "source_row": 386,
+      "spectrum_id": "S000387"
+    },
+    {
+      "analysis_day": 18,
+      "patient_id": 1,
+      "prediction_mmol_L": 8.993299687742633,
+      "source_row": 387,
+      "spectrum_id": "S000388"
+    },
+    {
+      "analysis_day": 18,
+      "patient_id": 1,
+      "prediction_mmol_L": 8.192717320949452,
+      "source_row": 388,
+      "spectrum_id": "S000389"
+    },
+    {
+      "analysis_day": 18,
+      "patient_id": 1,
+      "prediction_mmol_L": 8.431094961280891,
+      "source_row": 389,
+      "spectrum_id": "S000390"
+    },
+    {
+      "analysis_day": 18,
+      "patient_id": 1,
+      "prediction_mmol_L": 10.397667807631947,
+      "source_row": 390,
+      "spectrum_id": "S000391"
+    },
+    {
+      "analysis_day": 18,
+      "patient_id": 1,
+      "prediction_mmol_L": 15.291855859224333,
+      "source_row": 391,
+      "spectrum_id": "S000392"
+    },
+    {
+      "analysis_day": 20,
+      "patient_id": 1,
+      "prediction_mmol_L": 18.932831014671425,
+      "source_row": 392,
+      "spectrum_id": "S000393"
+    },
+    {
+      "analysis_day": 20,
+      "patient_id": 1,
+      "prediction_mmol_L": 9.68432047232009,
+      "source_row": 393,
+      "spectrum_id": "S000394"
+    },
+    {
+      "analysis_day": 20,
+      "patient_id": 1,
+      "prediction_mmol_L": 11.901990191764664,
+      "source_row": 394,
+      "spectrum_id": "S000395"
+    },
+    {
+      "analysis_day": 20,
+      "patient_id": 1,
+      "prediction_mmol_L": 15.351003912085746,
+      "source_row": 395,
+      "spectrum_id": "S000396"
+    }
+  ],
+  "preprocessing_bound_state_hash": "6917a454acd01a3ba408bc53047d490f949c3993f7f96bedc023a9e9f4de488b",
+  "record_sha256": "2e02d4034956ebcd44569f6df941d9f7c095562b9c25bbd8c52b6cb1a9712c4b",
+  "reference_hash": "8eeea7c54da40829b781256078d41981780786057ba8cd9a23c467e009640e01",
+  "schema_version": "1.0",
+  "status": "SUCCESS",
+  "sum_absolute_error": 22.831402067310876,
+  "sum_squared_error": 71.1633569759611,
+  "training_identity_hash": "37ae61a63f8ef9c0eb2c0de8d77c58d0e41ba64fb8070abdc615456c4a1c5c61",
+  "training_spectrum_count": 85
+}

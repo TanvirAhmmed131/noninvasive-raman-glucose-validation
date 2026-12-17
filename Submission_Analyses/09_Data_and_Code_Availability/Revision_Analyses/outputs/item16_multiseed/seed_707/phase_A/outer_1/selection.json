@@ -1,0 +1,12 @@
+{
+  "seed": 707,
+  "phase": "A",
+  "outer_fold": 1,
+  "selected": "PP00_RAW_MC__ENET_A02_L03",
+  "refit_attempts": [
+    {
+      "candidate": "PP00_RAW_MC__ENET_A02_L03",
+      "refit": "ok"
+    }
+  ]
+}

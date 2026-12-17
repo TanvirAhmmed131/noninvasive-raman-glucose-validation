@@ -1,0 +1,7 @@
+{
+  "new_code_sha256": "9267110667541f2eca576bd7396154713537e1620f05b13c3d676211e55e1d98",
+  "previous_code_sha256": "a6ecdb6808d89dee5e58e829c705362bf7ea7283de1e6f175094dba3d0d2912b",
+  "reason": "Batch3 visual-only: F07 label/legend spacing and fewer matrix tick labels (all35 rows/columns retained); F08 legend and footer spacing with 180mm x6in canvas; F09 integer-only observation ticks and outlined amber reference legend. Scientific values/recipes unchanged; all earlier attempts retained.",
+  "scientific_recipe_changes": 0,
+  "version": "v007"
+}

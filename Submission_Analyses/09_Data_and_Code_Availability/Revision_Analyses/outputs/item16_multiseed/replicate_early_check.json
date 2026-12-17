@@ -1,0 +1,531 @@
+{
+  "seed": 20260804,
+  "folds": {
+    "A1": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 105,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP00_RAW_MC__DUMMY_MEAN",
+      "stored_selected": "PP00_RAW_MC__DUMMY_MEAN",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "A2": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 103,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP01_SG15P1_MC__RIDGE_A0100",
+      "stored_selected": "PP01_SG15P1_MC__RIDGE_A0100",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "A3": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 104,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP01_SG15P1_MC__SVR_C01_E02",
+      "stored_selected": "PP01_SG15P1_MC__SVR_C01_E02",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "A4": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 103,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "stored_selected": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "A5": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 103,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "stored_selected": "PP03_SG15P1_EMSC6_MC__PLS_N02",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "B1": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 106,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "B2": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 105,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "B3": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 106,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "B4": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 106,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    },
+    "B5": {
+      "inner_partitions": {
+        "1": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "2": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "3": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        },
+        "4": {
+          "rows_only_one_side": 0,
+          "max_abs_diff": {
+            "mae": 0.0,
+            "mse": 0.0,
+            "bias": 0.0
+          },
+          "same_successful_candidates": true
+        }
+      },
+      "same_valid_candidates": true,
+      "n_valid": 105,
+      "summary_max_abs_diff": {
+        "pb_mae": 0.0,
+        "pb_rmse": 0.0
+      },
+      "full_ranking_identical": true,
+      "replicate_rank1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "stored_selected_position_replicate": 1,
+      "stored_selected_position_stored_metrics": 1,
+      "fold_pass": true
+    }
+  },
+  "worst_inner_abs_diff": {
+    "mae": 0.0,
+    "mse": 0.0,
+    "bias": 0.0
+  },
+  "ALL_PASS": true
+}

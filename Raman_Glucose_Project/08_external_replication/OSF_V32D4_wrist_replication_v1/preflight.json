@@ -1,0 +1,38 @@
+{
+  "crop": [
+    200,
+    1800
+  ],
+  "crop_features": 789,
+  "known_cross_participant_groups": 24,
+  "main_participants": 45,
+  "non_wrist_access_scope": "48 known conflicting raw records only; no other-site analysis",
+  "operations": {
+    "bootstrap_replicates": 0,
+    "inner_predictions": 0,
+    "inner_selection_metrics": 0,
+    "inner_validation_target_values": 0,
+    "model_fits": 0,
+    "outer_evaluation_target_values": 0,
+    "outer_performance_evaluations": 0,
+    "outer_predictions": 0,
+    "preprocessing_fits": 0,
+    "publication_conversions": 0,
+    "raw_spectra_parsed": 498,
+    "reference_mapping_values": 92,
+    "training_target_values": 0
+  },
+  "provenance_exclusion_participants": 37,
+  "raw_wrist_files": 450,
+  "restrictions": [
+    "No Phase C replication claim.",
+    "No longitudinal or repeated-day validation claim.",
+    "No claim of within-person glucose tracking.",
+    "No claim that participant identity effects have been isolated from session effects.",
+    "No interpretation of spectrum-level performance as evidence of unseen-participant clinical validity.",
+    "Evaluation-regime contrasts are not causal estimates of patient overlap alone.",
+    "Cross-participant source ownership conflicts remain unresolved."
+  ],
+  "retained_spectra": 353,
+  "status": "PASS"
+}

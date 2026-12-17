@@ -1,0 +1,3489 @@
+{
+  "audit_version": "1.0",
+  "bound_state_provenance": {
+    "model_membership_bound_state_present": true,
+    "preprocessing_feature_binding_required_by_model": true,
+    "preprocessing_membership_bound_state_present": true,
+    "raw_X_source_row_binding_required": true,
+    "sealed_target_binding_required_by_model": true
+  },
+  "check_summary": {
+    "failed": 0,
+    "passed": 36,
+    "total": 36
+  },
+  "checks": [
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 08_code/raman_preprocessing.py",
+      "details": "",
+      "expected": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "observed": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 08_code/raman_models.py",
+      "details": "",
+      "expected": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "observed": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 08_code/23_run_phase_b_random_spectrum_leakage.py",
+      "details": "",
+      "expected": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "observed": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json",
+      "details": "",
+      "expected": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "observed": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "details": "",
+      "expected": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "observed": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "observed": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/inner_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "observed": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/split_balance_report.md",
+      "details": "",
+      "expected": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "observed": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_split_audit.json",
+      "details": "",
+      "expected": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "observed": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "details": "",
+      "expected": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "observed": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/preprocessing_candidate_registry.csv",
+      "details": "",
+      "expected": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "observed": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/model_candidate_registry.csv",
+      "details": "",
+      "expected": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "observed": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/joint_preprocessing_model_registry.csv",
+      "details": "",
+      "expected": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "observed": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/model_implementation_hashes.sha256",
+      "details": "",
+      "expected": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "observed": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/joint_candidate_smoke_audit.csv",
+      "details": "",
+      "expected": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352",
+      "observed": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 02_audit/model_numerical_failure_log.csv",
+      "details": "",
+      "expected": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881",
+      "observed": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 01_raw_extracted/spectra.npy",
+      "details": "",
+      "expected": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "observed": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen provenance",
+      "check": "SHA-256 01_raw_extracted/raman_axis.npy",
+      "details": "",
+      "expected": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "observed": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "status": "PASS"
+    },
+    {
+      "category": "audit trail",
+      "check": "failed Phase B execution preflight preserved",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "blocker_codes": [
+          "PHASE_B_IMPLEMENTATION_CONTRACT_INCOMPATIBLE"
+        ],
+        "outer_test_glucose_loaded": false,
+        "readiness": "REVIEW_REQUIRED",
+        "sha256": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+        "status": "FAIL"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "registries",
+      "check": "frozen candidate registries remain 4 pipelines, 33 models, and 129 joint candidates",
+      "details": "",
+      "expected": {
+        "joint_candidates": 129,
+        "models": 33,
+        "pipelines": 4
+      },
+      "observed": {
+        "joint_candidates": 129,
+        "models": 33,
+        "pipelines": 4
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "membership",
+      "check": "outer-development contracts checked",
+      "details": "",
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS"
+    },
+    {
+      "category": "membership",
+      "check": "inner-training contracts checked",
+      "details": "",
+      "expected": 20,
+      "observed": 20,
+      "status": "PASS"
+    },
+    {
+      "category": "membership",
+      "check": "unauthorized spectrum and identity remapping rejected",
+      "details": "Includes missing, extra, same-count substitution, same-patient substitution, duplicate, fake patient, fake source row, inner-validation, and outer-test cases.",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "fit provenance bindings",
+      "check": "frozen axis, transformed features, and development targets are functionally sealed",
+      "details": "All canaries are synthetic; no production fit or real target load occurs.",
+      "expected": true,
+      "observed": {
+        "feature_binding": {
+          "changed_feature_rejection_code": "FEATURE_BINDING_MISMATCH",
+          "corrupted_state_rejection_code": "FEATURE_BINDING_INTEGRITY_MISMATCH",
+          "mispaired_feature_rejection_code": "FEATURE_BINDING_MISMATCH",
+          "nonminted_binding_rejection_code": "UNGOVERNED_FEATURE_BINDING",
+          "valid_binding_accepted": true,
+          "wrong_context_rejection_code": "FEATURE_BINDING_MISMATCH",
+          "wrong_membership_rejection_code": "FEATURE_BINDING_MISMATCH"
+        },
+        "free_standing_y_parameter_present": false,
+        "numerical_fit_performed": false,
+        "production_fit_parameters": [
+          "self",
+          "X_train",
+          "spectrum_ids",
+          "source_rows",
+          "patient_ids",
+          "feature_binding",
+          "target_binding"
+        ],
+        "real_targets_loaded": false,
+        "status": "PASS",
+        "target_binding": {
+          "nonminted_binding_rejection_code": "UNGOVERNED_TARGET_BINDING",
+          "outer_test_injection_rejection_code": "TARGET_BINDING_MISMATCH",
+          "received_order_preserved": true,
+          "reordered_value_identity_rejection_code": "TARGET_BINDING_INTEGRITY_MISMATCH",
+          "valid_binding_accepted": true,
+          "wrong_context_rejection_code": "TARGET_BINDING_MISMATCH",
+          "wrong_membership_rejection_code": "TARGET_BINDING_MISMATCH",
+          "wrong_origin_rejection_code": "TARGET_BINDING_MISMATCH",
+          "wrong_source_hash_rejection_code": "TARGET_BINDING_MISMATCH"
+        },
+        "wrong_raman_axis_rejection_code": "RAMAN_AXIS_IDENTITY_MISMATCH"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "preprocessing equivalence",
+      "check": "transform implementation is inherited unchanged",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "preprocessing equivalence",
+      "check": "production adapter and validator harness use the same numerical fit helper",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "preprocessing equivalence",
+      "check": "all four pipelines checked at both legal Phase A fit stages",
+      "details": "",
+      "expected": {
+        "comparisons": 8,
+        "pipelines": 4,
+        "stages": 2
+      },
+      "observed": {
+        "comparisons": 8,
+        "pipelines": 4,
+        "stages": 2
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "model equivalence",
+      "check": "partition-independent model methods inherited unchanged",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "_X": true,
+        "_estimator": true,
+        "_fit_with_warning_capture": true,
+        "_patient_ids": true,
+        "_spectrum_ids": true,
+        "_state_attributes": true,
+        "_validate_estimator_state": true,
+        "predict": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "model equivalence",
+      "check": "production adapter and validator harness use the same numerical fit helper",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "model equivalence",
+      "check": "all 33 frozen configurations have outcome and numerical parity",
+      "details": "",
+      "expected": 33,
+      "observed": 33,
+      "status": "PASS"
+    },
+    {
+      "category": "model equivalence",
+      "check": "ConvergenceWarning failure policy preserved",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "adapter_forced_warning_outcome": [
+          "ModelConvergenceError",
+          "MODEL_CONVERGENCE_WARNING"
+        ],
+        "existing_joint_smoke_convergence_failures": 24,
+        "existing_joint_smoke_failure_identity_set_matches": true,
+        "frozen_forced_warning_outcome": [
+          "ModelConvergenceError",
+          "MODEL_CONVERGENCE_WARNING"
+        ],
+        "inherited_warning_capture": true,
+        "known_failures_preserved_by_unchanged_policy": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "development-only target boundary and outer-test isolation",
+      "details": "Only synthetic target canaries were parsed; real metadata glucose was not read.",
+      "expected": true,
+      "observed": {
+        "duplicate_target_identity_rejected": true,
+        "missing_authorized_target_rejected": true,
+        "model_membership_checked_before_estimator_construction": true,
+        "model_membership_checked_before_target_binding": true,
+        "model_target_access_is_hash_gated_and_loader_bound": true,
+        "patient_only_authorization_api_absent": true,
+        "prediction_api_requires_no_reference_target": true,
+        "preprocessing_adapter_has_no_target_or_metadata_access": true,
+        "preprocessing_membership_checked_before_prior_operations": true,
+        "production_adapters_derive_membership_internally": true,
+        "real_metadata_glucose_materialized": false,
+        "real_outer_test_glucose_loaded": false,
+        "remapped_patient_rejected": true,
+        "same_patient_nonnumeric_outer_test_skipped": true,
+        "same_patient_numeric_outer_test_skipped": true,
+        "tampered_manifest_rejected_before_target_parsing": true,
+        "target_binding_checked_before_estimator_construction": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "state provenance",
+      "check": "exact membership and feature identity are sealed beside legacy numerical state",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "model_membership_bound_state_present": true,
+        "preprocessing_feature_binding_required_by_model": true,
+        "preprocessing_membership_bound_state_present": true,
+        "raw_X_source_row_binding_required": true,
+        "sealed_target_binding_required_by_model": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "execution controls",
+      "check": "numerical compatibility tests constrained to one thread",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "effective_threadpools": [
+          {
+            "architecture": "Haswell",
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libscipy_openblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.29"
+          },
+          {
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "vcomp",
+            "user_api": "openmp",
+            "version": null
+          },
+          {
+            "architecture": "Haswell",
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libscipy_openblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.28"
+          }
+        ],
+        "environment": {
+          "BLIS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1"
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "check": "Phase A modules and frozen Phase B artifacts unchanged",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "compatibility source provenance",
+      "check": "amendment, adapters, and validator unchanged from pre-import snapshot",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "after_tests": {
+          "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+          "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+          "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+          "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+        },
+        "before_tests": {
+          "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+          "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+          "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+          "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+        },
+        "initial": {
+          "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+          "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+          "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+          "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+        }
+      },
+      "status": "PASS"
+    }
+  ],
+  "compatibility_artifact_hashes": {
+    "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+    "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+    "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+    "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+  },
+  "compatibility_problem": {
+    "blocker": "PHASE_B_IMPLEMENTATION_CONTRACT_INCOMPATIBLE",
+    "change_authorized": "Replace only partition-membership validation with exact frozen spectrum membership.",
+    "frozen_phase_a_contract": {
+      "INNER_TRAIN_unique_patients": 21,
+      "OUTER_DEVELOPMENT_REFIT_unique_patients": 28
+    },
+    "numerical_operations_changed": false,
+    "phase_b_structural_patient_count": 35
+  },
+  "created_at_utc": "2026-08-10T05:19:50Z",
+  "fit_provenance_binding_tests": {
+    "feature_binding": {
+      "changed_feature_rejection_code": "FEATURE_BINDING_MISMATCH",
+      "corrupted_state_rejection_code": "FEATURE_BINDING_INTEGRITY_MISMATCH",
+      "mispaired_feature_rejection_code": "FEATURE_BINDING_MISMATCH",
+      "nonminted_binding_rejection_code": "UNGOVERNED_FEATURE_BINDING",
+      "valid_binding_accepted": true,
+      "wrong_context_rejection_code": "FEATURE_BINDING_MISMATCH",
+      "wrong_membership_rejection_code": "FEATURE_BINDING_MISMATCH"
+    },
+    "free_standing_y_parameter_present": false,
+    "numerical_fit_performed": false,
+    "production_fit_parameters": [
+      "self",
+      "X_train",
+      "spectrum_ids",
+      "source_rows",
+      "patient_ids",
+      "feature_binding",
+      "target_binding"
+    ],
+    "real_targets_loaded": false,
+    "status": "PASS",
+    "target_binding": {
+      "nonminted_binding_rejection_code": "UNGOVERNED_TARGET_BINDING",
+      "outer_test_injection_rejection_code": "TARGET_BINDING_MISMATCH",
+      "received_order_preserved": true,
+      "reordered_value_identity_rejection_code": "TARGET_BINDING_INTEGRITY_MISMATCH",
+      "valid_binding_accepted": true,
+      "wrong_context_rejection_code": "TARGET_BINDING_MISMATCH",
+      "wrong_membership_rejection_code": "TARGET_BINDING_MISMATCH",
+      "wrong_origin_rejection_code": "TARGET_BINDING_MISMATCH",
+      "wrong_source_hash_rejection_code": "TARGET_BINDING_MISMATCH"
+    },
+    "wrong_raman_axis_rejection_code": "RAMAN_AXIS_IDENTITY_MISMATCH"
+  },
+  "frozen_provenance": {
+    "after": {
+      "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "02_audit/joint_candidate_smoke_audit.csv": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352",
+      "02_audit/joint_preprocessing_model_registry.csv": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "02_audit/model_numerical_failure_log.csv": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881",
+      "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "05_modeling/phase_b_random_spectrum_leakage/inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_audit.json": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "05_modeling/phase_b_random_spectrum_leakage/split_balance_report.md": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "08_code/23_run_phase_b_random_spectrum_leakage.py": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+    },
+    "before": {
+      "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "02_audit/joint_candidate_smoke_audit.csv": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352",
+      "02_audit/joint_preprocessing_model_registry.csv": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "02_audit/model_numerical_failure_log.csv": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881",
+      "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "05_modeling/phase_b_random_spectrum_leakage/inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_audit.json": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "05_modeling/phase_b_random_spectrum_leakage/split_balance_report.md": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "08_code/23_run_phase_b_random_spectrum_leakage.py": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+    },
+    "failed_execution_preflight": {
+      "blocker_codes": [
+        "PHASE_B_IMPLEMENTATION_CONTRACT_INCOMPATIBLE"
+      ],
+      "outer_test_glucose_loaded": false,
+      "readiness": "REVIEW_REQUIRED",
+      "sha256": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "status": "FAIL"
+    },
+    "phase_a_module_modified": {
+      "model": false,
+      "preprocessing": false
+    },
+    "unchanged": true
+  },
+  "membership_contract": {
+    "authorization_rule": "Exact set equality; patient count is diagnostic only.",
+    "identity_hash_convention": "SHA-256 of lexically sorted, newline-joined spectrum_id|source_row|patient_id records with no trailing newline.",
+    "identity_key": [
+      "spectrum_id",
+      "source_row",
+      "patient_id"
+    ],
+    "inner_contracts": [
+      {
+        "authorized_identity_hash": "b49f605d08d3cd62988ec2a38a78cc4064978c3876bf0f61bf730c3214380d52",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 1,
+        "model_context_accepted": true,
+        "outer_fold": 1,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "d7d25c1c2326ce824ea36af51571dcbbbd301219bc2b5a1f0053ea4606bc1d83",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 2,
+        "model_context_accepted": true,
+        "outer_fold": 1,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "18506773a0c9898b4c37b7e398f579457fa3ab79a19d5e4567cc180c09a8c4c8",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 3,
+        "model_context_accepted": true,
+        "outer_fold": 1,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "97ff6eef47db2b831c9fc0bf9f19b90523d550d41263ddbee9a21aeecc7c2a8c",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 4,
+        "model_context_accepted": true,
+        "outer_fold": 1,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "d720cde9da45a2aa0e8cef3c83861f41d5d6e558fd51716ccc1e1298057f55c2",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 1,
+        "model_context_accepted": true,
+        "outer_fold": 2,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "db349036948ed5c02de156e8ee9dbd8117c43604f399e8f081baf0da5b6b216e",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 2,
+        "model_context_accepted": true,
+        "outer_fold": 2,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "9aafe6928bfa051c6c0e1f5fd04ab7d9d63b6707d8c6914c55d2ddfb6b3bc242",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 3,
+        "model_context_accepted": true,
+        "outer_fold": 2,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "77b15a685a316f63bb108e56c6d5ff3121e5b9f51a2dee5d209a6ff6d6fb2357",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 4,
+        "model_context_accepted": true,
+        "outer_fold": 2,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "accb705cdb4c36dcb66794abec00ac59f5492aebd7c5b368eab206cd87ebd58a",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 1,
+        "model_context_accepted": true,
+        "outer_fold": 3,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "2b37bd27f560dc25f16c5989cfcde21e92a281f8199f6659d8829d7c20fc070d",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 2,
+        "model_context_accepted": true,
+        "outer_fold": 3,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "944f64e893cecc303056d44fecdc5f880ddfecc60a4c460c8c9725edf6867f60",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 3,
+        "model_context_accepted": true,
+        "outer_fold": 3,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "7307d6e08ca20ac29aa85581e7c414e669e8c103f0ee595c1388bb77a9364dd9",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 4,
+        "model_context_accepted": true,
+        "outer_fold": 3,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "8cd714a7be5e9353a9375a1db1ee0aee6ab1a6badb54fac811a86cde9bcc5b38",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 1,
+        "model_context_accepted": true,
+        "outer_fold": 4,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "0a9fd85ec6561d91eab124635ab64536dcdea354254c52e82f8c07688c993f5e",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 2,
+        "model_context_accepted": true,
+        "outer_fold": 4,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "80298ccb447b493816ff65100ac40fa9217b40b0b9da023e31c81de601355b1e",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 3,
+        "model_context_accepted": true,
+        "outer_fold": 4,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "ce6b8584f187c4f8e412b4a7b8e4f96cbb7e51c6dd8e58f65643bdc4972246b9",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 4,
+        "model_context_accepted": true,
+        "outer_fold": 4,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "6774ab3d06bbf4e097b28d72afd913abe352d6b0408a52cfcc9a1b6f1702a14c",
+        "authorized_patients": 35,
+        "authorized_spectra": 2604,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 1,
+        "model_context_accepted": true,
+        "outer_fold": 5,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "798e2bc283b36b0c5c7c6c8663f0ef728c10a99a58b91225be70c80db6f685f9",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 2,
+        "model_context_accepted": true,
+        "outer_fold": 5,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "af21c1a30be2a8852c97e5648df50e66bfb2ecd212db9ae0b88ea64fb8e44d9f",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 3,
+        "model_context_accepted": true,
+        "outer_fold": 5,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "ab84cef9649aca45d7409dbe22517d19be062f29d50d43a129c18f6a4dd8a490",
+        "authorized_patients": 35,
+        "authorized_spectra": 2605,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "inner_fold": 4,
+        "model_context_accepted": true,
+        "outer_fold": 5,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "outer_test_insertion": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      }
+    ],
+    "inner_training_contracts_checked": 20,
+    "outer_contracts": [
+      {
+        "authorized_identity_hash": "31d734dbffcf253575b513fe88757d6ac9bbc9c1f83550669766cf40f73d9ed2",
+        "authorized_patients": 35,
+        "authorized_spectra": 3472,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "model_context_accepted": true,
+        "outer_fold": 1,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "raw_feature_substitution_rejection_code": "FEATURE_IDENTITY_MISMATCH",
+          "raw_source_row_identity_match_accepted": true,
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "7b6f5f7187ed7a961ca8c5bbc9a31d61f0ed07067e69e8614ea82a5ce29ee917",
+        "authorized_patients": 35,
+        "authorized_spectra": 3473,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "model_context_accepted": true,
+        "outer_fold": 2,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "213ebaa85e18a0573e8584628d1af876783d63940f5fc3ccc8b7debbd28882ba",
+        "authorized_patients": 35,
+        "authorized_spectra": 3473,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "model_context_accepted": true,
+        "outer_fold": 3,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "627befa562d1318db12304212c5db50f58885ae9bd2351a7c79f09dede466d88",
+        "authorized_patients": 35,
+        "authorized_spectra": 3473,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "model_context_accepted": true,
+        "outer_fold": 4,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      },
+      {
+        "authorized_identity_hash": "afe9214c1ca086ad70ce0b0da12eb7db147739cc2b12c3bfebde0d1fb23709b2",
+        "authorized_patients": 35,
+        "authorized_spectra": 3473,
+        "contract_origin": "FROZEN_PHASE_B_MANIFESTS",
+        "model_context_accepted": true,
+        "outer_fold": 5,
+        "preprocessor_context_accepted": true,
+        "status": "PASS",
+        "tests": {
+          "exact_set_accepted": true,
+          "model_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "model_target_consumed_before_rejection": false,
+          "preprocessing_fit_path_rejection_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+          "rejection_cases": {
+            "duplicate": {
+              "expected_code": "DUPLICATE_SPECTRUM_IDENTITIES",
+              "observed_codes": {
+                "membership_contract": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "model_adapter": "DUPLICATE_SPECTRUM_IDENTITIES",
+                "preprocessing_adapter": "DUPLICATE_SPECTRUM_IDENTITIES"
+              },
+              "status": "PASS"
+            },
+            "extra": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_patient": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "fake_source_row": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "missing": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_count_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            },
+            "same_patient_substitution": {
+              "expected_code": "PHASE_B_MEMBERSHIP_MISMATCH",
+              "observed_codes": {
+                "membership_contract": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "model_adapter": "PHASE_B_MEMBERSHIP_MISMATCH",
+                "preprocessing_adapter": "PHASE_B_MEMBERSHIP_MISMATCH"
+              },
+              "status": "PASS"
+            }
+          },
+          "reversed_exact_set_accepted": true,
+          "status": "PASS"
+        }
+      }
+    ],
+    "outer_development_contracts_checked": 5,
+    "unauthorized_spectrum_rejection_passed": true
+  },
+  "numerical_equivalence": {
+    "convergence_warning_policy": {
+      "adapter_forced_warning_outcome": [
+        "ModelConvergenceError",
+        "MODEL_CONVERGENCE_WARNING"
+      ],
+      "existing_joint_smoke_convergence_failures": 24,
+      "existing_joint_smoke_failure_identity_set_matches": true,
+      "frozen_forced_warning_outcome": [
+        "ModelConvergenceError",
+        "MODEL_CONVERGENCE_WARNING"
+      ],
+      "inherited_warning_capture": true,
+      "known_failures_preserved_by_unchanged_policy": true
+    },
+    "known_model_failures_preserved": true,
+    "model_configuration_results": [
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "DUMMY_MEAN",
+        "model_family": "MEAN_ONLY",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N02",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N04",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N06",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N08",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N10",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N12",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N15",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "PLS_N20",
+        "model_family": "PLSR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A0001",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A0010",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A0100",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A1000",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A10000",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "RIDGE_A100000",
+        "model_family": "RIDGE",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A01_L01",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A01_L02",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A01_L03",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 1.6519789449419026e-19,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": false,
+        "model_config_id": "ENET_A02_L01",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A02_L02",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A02_L03",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A03_L01",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A03_L02",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A03_L03",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A04_L01",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A04_L02",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "ENET_A04_L03",
+        "model_family": "ELASTIC_NET",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C01_E01",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C01_E02",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C02_E01",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C02_E02",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C03_E01",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      },
+      {
+        "adapter_outcome": "SUCCESS",
+        "failure_code": "",
+        "fitted_state_max_absolute_difference": 0.0,
+        "frozen_outcome": "SUCCESS",
+        "legacy_state_hashes_equal": true,
+        "model_config_id": "SVR_C03_E02",
+        "model_family": "RBF_SVR",
+        "prediction_max_absolute_difference": 0.0,
+        "state_and_prediction_equivalent": true,
+        "status": "PASS"
+      }
+    ],
+    "model_configurations_checked": 33,
+    "preprocessing_pipelines_checked": 4,
+    "preprocessing_stage_pipeline_comparisons": [
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "INNER_TRAIN",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP00_RAW_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 21,
+        "training_spectra": 42,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "INNER_TRAIN",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP01_SG15P1_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 21,
+        "training_spectra": 42,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "INNER_TRAIN",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP02_SG15P1_SNV_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 21,
+        "training_spectra": 42,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "INNER_TRAIN",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP03_SG15P1_EMSC6_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 21,
+        "training_spectra": 42,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "OUTER_DEVELOPMENT_REFIT",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP00_RAW_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 28,
+        "training_spectra": 56,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "OUTER_DEVELOPMENT_REFIT",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP01_SG15P1_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 28,
+        "training_spectra": 56,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "OUTER_DEVELOPMENT_REFIT",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP02_SG15P1_SNV_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 28,
+        "training_spectra": 56,
+        "transformed_output_max_absolute_difference": 0.0
+      },
+      {
+        "center_vector_max_absolute_difference": 0.0,
+        "emsc_reference_max_absolute_difference": 0.0,
+        "fit_stage": "OUTER_DEVELOPMENT_REFIT",
+        "fitted_state_unchanged_by_transform": true,
+        "pipeline_id": "PP03_SG15P1_EMSC6_MC",
+        "row_order_invariant": true,
+        "status": "PASS",
+        "training_patients": 28,
+        "training_spectra": 56,
+        "transformed_output_max_absolute_difference": 0.0
+      }
+    ]
+  },
+  "required_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "scope": {
+    "outer_test_glucose_loaded": false,
+    "phase_b_candidate_selection_performed": false,
+    "phase_b_execution_engine_updated": false,
+    "phase_b_outer_folds_run": false,
+    "phase_b_performance_calculated": false,
+    "prediction_or_transformed_arrays_saved": false,
+    "predictions_generated_only_for_synthetic_numerical_equivalence": true,
+    "purpose": "Resolve only the Phase A 21/28-patient implementation-contract incompatibility for Phase B through separately governed exact-spectrum adapters.",
+    "real_phase_b_raw_rows_read_for_identity_canary": 1,
+    "real_phase_b_spectra_fitted": false,
+    "real_phase_b_spectra_used_for_numerical_equivalence": false,
+    "synthetic_model_fits_for_compatibility_only": true,
+    "validation_optimism_gap_calculated": false
+  },
+  "sidecar": {
+    "audit_self_hash": "Recorded externally in the sidecar after final audit serialization.",
+    "members": [
+      "02_audit/phase_b_implementation_contract_amendment_01.md",
+      "08_code/phase_b_preprocessing_adapter.py",
+      "08_code/phase_b_model_adapter.py",
+      "08_code/24_validate_phase_b_compatibility.py",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_implementation_compatibility_audit.json"
+    ],
+    "path": "02_audit/phase_b_implementation_compatibility_hashes.sha256",
+    "path_convention": "Project-root-relative POSIX paths"
+  },
+  "software_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "status": "PASS",
+  "target_provenance_tests": {
+    "duplicate_target_identity_rejected": true,
+    "missing_authorized_target_rejected": true,
+    "model_membership_checked_before_estimator_construction": true,
+    "model_membership_checked_before_target_binding": true,
+    "model_target_access_is_hash_gated_and_loader_bound": true,
+    "patient_only_authorization_api_absent": true,
+    "prediction_api_requires_no_reference_target": true,
+    "preprocessing_adapter_has_no_target_or_metadata_access": true,
+    "preprocessing_membership_checked_before_prior_operations": true,
+    "production_adapters_derive_membership_internally": true,
+    "real_metadata_glucose_materialized": false,
+    "real_outer_test_glucose_loaded": false,
+    "remapped_patient_rejected": true,
+    "same_patient_nonnumeric_outer_test_skipped": true,
+    "same_patient_numeric_outer_test_skipped": true,
+    "sealed_target_binding_enforced": true,
+    "tampered_manifest_rejected_before_target_parsing": true,
+    "target_binding_checked_before_estimator_construction": true
+  },
+  "thread_policy": {
+    "candidate_concurrency": false,
+    "effective_threadpools": [
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.29"
+      },
+      {
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.28"
+      }
+    ],
+    "environment": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "multiprocessing": false,
+    "threadpool_limit": 1
+  },
+  "tolerances": {
+    "absolute": 1e-12,
+    "comparison": "numpy.allclose(equal_nan=False) for predictions and numerical fitted state, plus exact nonnumerical provenance and scaler-parameter hashes; legacy estimator-state hashes are recorded as informational diagnostics",
+    "relative": 1e-12
+  }
+}

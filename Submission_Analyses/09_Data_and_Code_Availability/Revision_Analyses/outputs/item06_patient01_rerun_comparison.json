@@ -1,0 +1,23 @@
+{
+  "stored_rows": 20,
+  "rerun_rows": 20,
+  "rows_matched_on_identity": 20,
+  "selection_stored": {
+    "selected_model_config_id": "PLS_N15",
+    "selected_n_components": 15,
+    "selected_oof_mae": 2.3134867013289733,
+    "selected_oof_rmse": 2.999774789347766
+  },
+  "selection_rerun": {
+    "selected_model_config_id": "PLS_N15",
+    "selected_n_components": 15,
+    "selected_oof_mae": 2.3134867013289733,
+    "selected_oof_rmse": 2.999774789347766
+  },
+  "same_selected_configuration": true,
+  "max_abs_prediction_difference_mmol_L": 0.0,
+  "mean_abs_prediction_difference_mmol_L": 0.0,
+  "predictions_identical_within_1e-12": true,
+  "engine_sha256_stored": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+  "engine_sha256_rerun": "868e85848897dba1b18887fa34c73dabe4eac58290989b9a61ac859543f5dad8"
+}

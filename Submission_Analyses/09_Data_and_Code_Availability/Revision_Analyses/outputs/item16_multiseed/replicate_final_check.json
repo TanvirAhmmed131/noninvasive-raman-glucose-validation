@@ -1,0 +1,81 @@
+{
+  "phase_A": {
+    "selected_replicate": {
+      "1": "PP00_RAW_MC__DUMMY_MEAN",
+      "2": "PP01_SG15P1_MC__RIDGE_A0100",
+      "3": "PP01_SG15P1_MC__SVR_C01_E02",
+      "4": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "5": "PP03_SG15P1_EMSC6_MC__PLS_N02"
+    },
+    "selected_stored": {
+      "1": "PP00_RAW_MC__DUMMY_MEAN",
+      "2": "PP01_SG15P1_MC__RIDGE_A0100",
+      "3": "PP01_SG15P1_MC__SVR_C01_E02",
+      "4": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "5": "PP03_SG15P1_EMSC6_MC__PLS_N02"
+    },
+    "selection_json": {
+      "1": "PP00_RAW_MC__DUMMY_MEAN",
+      "2": "PP01_SG15P1_MC__RIDGE_A0100",
+      "3": "PP01_SG15P1_MC__SVR_C01_E02",
+      "4": "PP03_SG15P1_EMSC6_MC__PLS_N06",
+      "5": "PP03_SG15P1_EMSC6_MC__PLS_N02"
+    },
+    "selection_matches": true,
+    "first_refit_succeeded_each_fold": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true
+    },
+    "same_spectra_and_folds": true,
+    "max_abs_prediction_diff": 3.552713678800501e-15,
+    "pb_mae_replicate": 3.4515890927376183,
+    "pb_mae_stored": 3.4515890927376183,
+    "pb_rmse_replicate": 4.430578182248002,
+    "pb_rmse_stored": 4.430578182248002,
+    "phase_pass": true
+  },
+  "phase_B": {
+    "selected_replicate": {
+      "1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "2": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "3": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "4": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "5": "PP02_SG15P1_SNV_MC__RIDGE_A0001"
+    },
+    "selected_stored": {
+      "1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "2": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "3": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "4": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "5": "PP02_SG15P1_SNV_MC__RIDGE_A0001"
+    },
+    "selection_json": {
+      "1": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "2": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "3": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "4": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+      "5": "PP02_SG15P1_SNV_MC__RIDGE_A0001"
+    },
+    "selection_matches": true,
+    "first_refit_succeeded_each_fold": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true
+    },
+    "same_spectra_and_folds": true,
+    "max_abs_prediction_diff": 0.0,
+    "pb_mae_replicate": 2.322708839210933,
+    "pb_mae_stored": 2.322708839210933,
+    "pb_rmse_replicate": 3.0410882870698015,
+    "pb_rmse_stored": 3.0410882870698015,
+    "phase_pass": true
+  },
+  "gap_pb_mae_replicate": 1.128880253526685,
+  "gap_pb_mae_stored": 1.128880253526685,
+  "ALL_PASS": true
+}

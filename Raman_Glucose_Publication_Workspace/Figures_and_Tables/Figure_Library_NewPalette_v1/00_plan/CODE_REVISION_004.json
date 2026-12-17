@@ -1,0 +1,8 @@
+{
+  "independent_checker_sha256": "2d678d78b390e874c1e916c763bbc9c678342f576ce5dce1f7da0f1420db277e",
+  "new_code_sha256": "19b3704ef6f4d886af94abb9ac4c758a4b3586fc55137539ceaf046f41a55e71",
+  "previous_code_sha256": "79495ce282e1f4560dc94d438cdae944c4cc555a76c7b9c8dbd5325151e520bd",
+  "reason": "F05 source schema: selection_order is tie-policy text, not an integer. Candidate display indices now use authenticated registry physical row order restricted to selectable=True. All129 IDs and stored scores unchanged; no candidate reranking, selection or scientific calculation. Clarifies initial display-order wording only.",
+  "scientific_recipe_changes": 0,
+  "version": "v004"
+}

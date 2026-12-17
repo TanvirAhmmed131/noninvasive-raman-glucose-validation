@@ -1,0 +1,12 @@
+{
+  "seed": 303,
+  "phase": "A",
+  "outer_fold": 5,
+  "selected": "PP02_SG15P1_SNV_MC__PLS_N12",
+  "refit_attempts": [
+    {
+      "candidate": "PP02_SG15P1_SNV_MC__PLS_N12",
+      "refit": "ok"
+    }
+  ]
+}

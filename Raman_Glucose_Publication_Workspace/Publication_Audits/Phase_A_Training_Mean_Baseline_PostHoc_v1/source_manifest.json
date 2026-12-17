@@ -1,0 +1,408 @@
+{
+  "baseline_predictions_generated": 0,
+  "code_sha256": {
+    "run_baseline.py": "1c473052b417d2ab2484b88353dbaf911abde8cd4f7b7a4e17313ae182d1dec0",
+    "verify_baseline.py": "c791ddc1ac8a29016822d2356b5aff8a19c939e57466fe70596ac34a3404c90e"
+  },
+  "created_at_utc": "2026-11-05T07:50:27.321934+00:00",
+  "environment": {
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2"
+  },
+  "execution_contract": {
+    "analysis_source": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1\\run_baseline.py",
+    "freeze_argv": [
+      "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1\\run_baseline.py",
+      "--freeze",
+      "--authorized-source-sha256",
+      "1c473052b417d2ab2484b88353dbaf911abde8cd4f7b7a4e17313ae182d1dec0",
+      "--authorized-verifier-sha256",
+      "c791ddc1ac8a29016822d2356b5aff8a19c939e57466fe70596ac34a3404c90e",
+      "--authorized-protocol-sha256",
+      "47ffbbacc53e1fa37a8c01ce86ccc8860d18e72233ee777d3da5c0caf1ee8173"
+    ],
+    "independent_source": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1\\verify_baseline.py",
+    "independent_verifier_flag": "--verify",
+    "required_analysis_flag": "--analyze",
+    "required_external_authorities": [
+      "source",
+      "verifier",
+      "protocol",
+      "source_manifest"
+    ]
+  },
+  "existing_governing_ledger_bindings": [
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/01_raw_extracted/metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "relative_path": "01_raw_extracted/metadata.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "recorded_sha256": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "relative_path": "02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+      "recorded_sha256": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256::05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+      "recorded_sha256": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256::05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json",
+      "recorded_sha256": "d0688f8b60cd156aacb81193314df310e89145994871695cc0dd87d0fe804623",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256::05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json",
+      "recorded_sha256": "3803942ef3d55d5e7ebf2eee35f6fcbc7e64fe49db63687a84937e1092bc282d",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/participant_disjoint_validation_hashes.sha256",
+      "recorded_sha256": "75d9798f92978524dcfa42e34965e475541b87c42b5bdec8bff61a96aa761a2a",
+      "relative_path": "02_audit/participant_disjoint_validation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/02_audit/participant_disjoint_validation_hashes.sha256",
+      "recorded_sha256": "75d9798f92978524dcfa42e34965e475541b87c42b5bdec8bff61a96aa761a2a",
+      "relative_path": "02_audit/participant_disjoint_validation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/model_protocol_hashes.sha256",
+      "recorded_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "relative_path": "02_audit/model_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/02_audit/model_protocol_hashes.sha256",
+      "recorded_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "relative_path": "02_audit/model_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/model_implementation_hashes.sha256",
+      "recorded_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "relative_path": "02_audit/model_implementation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/02_audit/model_implementation_hashes.sha256",
+      "recorded_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "relative_path": "02_audit/model_implementation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/model_selection_protocol.md",
+      "recorded_sha256": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25",
+      "relative_path": "02_audit/model_selection_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/model_selection_config.json",
+      "recorded_sha256": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d",
+      "relative_path": "02_audit/model_selection_config.json",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/model_candidate_registry.csv",
+      "recorded_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "relative_path": "02_audit/model_candidate_registry.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/02_audit/participant_disjoint_validation_protocol.md",
+      "recorded_sha256": "89e87f178bfedcd7f7c5022b54ef8383e7854a72d3dee6a516fb189ec5458c07",
+      "relative_path": "02_audit/participant_disjoint_validation_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/source_hashes/08_code/raman_models.py",
+      "recorded_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "relative_path": "08_code/raman_models.py",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/08_code/raman_models.py",
+      "recorded_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "relative_path": "08_code/raman_models.py",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/08_code/20_run_nested_cv_phase_a.py",
+      "recorded_sha256": "b16d9412237f712de5646ec0d97651a29b537fdb9d8082f725b67aafbd82e94d",
+      "relative_path": "08_code/20_run_nested_cv_phase_a.py",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+      "recorded_sha256": "9b147ed1895c0ba442380a493cefc9aa0a7a875170fd4dde0b8041262a47604d",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256::05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+      "recorded_sha256": "9b147ed1895c0ba442380a493cefc9aa0a7a875170fd4dde0b8041262a47604d",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json#/hashes/05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+      "recorded_sha256": "142b228c06ffbf8968b43034833e075b9184bf1dcd968c7d9eee36613532991a",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256::05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+      "recorded_sha256": "142b228c06ffbf8968b43034833e075b9184bf1dcd968c7d9eee36613532991a",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "02_audit/participant_disjoint_validation_hashes.sha256::participant_disjoint_outer_fold_manifest.csv",
+      "recorded_sha256": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "relative_path": "02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json#/output_file_sha256/phase_a_headline_metrics.json",
+      "recorded_sha256": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json#/output_file_sha256/phase_a_patient_metrics.csv",
+      "recorded_sha256": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json#/output_file_sha256/phase_a_fold_metrics.csv",
+      "recorded_sha256": "4f826b504ef1f39862ddbe0a62f2a1f121801b63a055e5e39bb1a72917fc41d2",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_fold_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "02_audit/model_protocol_hashes.sha256::model_selection_config.json",
+      "recorded_sha256": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d",
+      "relative_path": "02_audit/model_selection_config.json",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "02_audit/model_protocol_hashes.sha256::model_selection_protocol.md",
+      "recorded_sha256": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25",
+      "relative_path": "02_audit/model_selection_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "02_audit/model_implementation_hashes.sha256::raman_models.py",
+      "recorded_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "relative_path": "08_code/raman_models.py",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json#/execution_script_hash",
+      "recorded_sha256": "b16d9412237f712de5646ec0d97651a29b537fdb9d8082f725b67aafbd82e94d",
+      "relative_path": "08_code/20_run_nested_cv_phase_a.py",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json#/governing_protocol_hashes/02_audit/phase_a_final_evaluation_protocol.md",
+      "recorded_sha256": "5ba1f8bd7e3341056062bb24cef2f490044487dac0282fa267e117861b8c3f18",
+      "relative_path": "02_audit/phase_a_final_evaluation_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "governing_locator": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json#/governing_protocol_hashes/02_audit/phase_a_final_evaluation_ci_amendment_01.md",
+      "recorded_sha256": "bd8a50e89730482f2ac380410317f534b8040a5b2d1972eca3d5dfba6c250fa2",
+      "relative_path": "02_audit/phase_a_final_evaluation_ci_amendment_01.md",
+      "status": "PASS"
+    }
+  ],
+  "ledger_snapshot_note": "Governing ledgers are also raw-byte pinned; final evaluation audit has no embedded self-hash.",
+  "output_directory": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_A_Training_Mean_Baseline_PostHoc_v1",
+  "performance_calculations": 0,
+  "post_hoc": true,
+  "prospective_preregistration": false,
+  "protocol_sha256": "47ffbbacc53e1fa37a8c01ce86ccc8860d18e72233ee777d3da5c0caf1ee8173",
+  "research_root_read_only": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project",
+  "source_files": [
+    {
+      "expected_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "observed_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "relative_path": "01_raw_extracted/metadata.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "observed_sha256": "6758d6a6fc3e4dbae2da588606a9a135ac80ba3a266accfd6ce195037f63347f",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\participant_disjoint_outer_fold_manifest.csv",
+      "relative_path": "02_audit/participant_disjoint_outer_fold_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+      "observed_sha256": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\outer_test_predictions_locked.csv",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "observed_sha256": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\final_evaluation\\phase_a_headline_metrics.json",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "observed_sha256": "5d2cfa4b0e687d97f95658fa5810bc4606aa5e8617fa9808a76e8f6780d1db48",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\final_evaluation\\phase_a_patient_metrics.csv",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_patient_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4f826b504ef1f39862ddbe0a62f2a1f121801b63a055e5e39bb1a72917fc41d2",
+      "observed_sha256": "4f826b504ef1f39862ddbe0a62f2a1f121801b63a055e5e39bb1a72917fc41d2",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\final_evaluation\\phase_a_fold_metrics.csv",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_fold_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "d0688f8b60cd156aacb81193314df310e89145994871695cc0dd87d0fe804623",
+      "observed_sha256": "d0688f8b60cd156aacb81193314df310e89145994871695cc0dd87d0fe804623",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\run_manifest.json",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/run_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "46fa37c16e4c40e7135606ca0188a212b3d962810db66d91a265065bde3c764d",
+      "observed_sha256": "46fa37c16e4c40e7135606ca0188a212b3d962810db66d91a265065bde3c764d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\phase_a_hashes.sha256",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/phase_a_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "3803942ef3d55d5e7ebf2eee35f6fcbc7e64fe49db63687a84937e1092bc282d",
+      "observed_sha256": "3803942ef3d55d5e7ebf2eee35f6fcbc7e64fe49db63687a84937e1092bc282d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\outer_prediction_lock_manifest.json",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_prediction_lock_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "485a442ad76ec88280587132ccac7c51e4aea99d633cf210974727fe82c6b562",
+      "observed_sha256": "485a442ad76ec88280587132ccac7c51e4aea99d633cf210974727fe82c6b562",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\final_evaluation\\phase_a_final_evaluation_audit.json",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_final_evaluation_audit.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "75d9798f92978524dcfa42e34965e475541b87c42b5bdec8bff61a96aa761a2a",
+      "observed_sha256": "75d9798f92978524dcfa42e34965e475541b87c42b5bdec8bff61a96aa761a2a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\participant_disjoint_validation_hashes.sha256",
+      "relative_path": "02_audit/participant_disjoint_validation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "observed_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_protocol_hashes.sha256",
+      "relative_path": "02_audit/model_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "observed_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_implementation_hashes.sha256",
+      "relative_path": "02_audit/model_implementation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25",
+      "observed_sha256": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_selection_protocol.md",
+      "relative_path": "02_audit/model_selection_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d",
+      "observed_sha256": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_selection_config.json",
+      "relative_path": "02_audit/model_selection_config.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "observed_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_candidate_registry.csv",
+      "relative_path": "02_audit/model_candidate_registry.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "89e87f178bfedcd7f7c5022b54ef8383e7854a72d3dee6a516fb189ec5458c07",
+      "observed_sha256": "89e87f178bfedcd7f7c5022b54ef8383e7854a72d3dee6a516fb189ec5458c07",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\participant_disjoint_validation_protocol.md",
+      "relative_path": "02_audit/participant_disjoint_validation_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5ba1f8bd7e3341056062bb24cef2f490044487dac0282fa267e117861b8c3f18",
+      "observed_sha256": "5ba1f8bd7e3341056062bb24cef2f490044487dac0282fa267e117861b8c3f18",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_a_final_evaluation_protocol.md",
+      "relative_path": "02_audit/phase_a_final_evaluation_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "bd8a50e89730482f2ac380410317f534b8040a5b2d1972eca3d5dfba6c250fa2",
+      "observed_sha256": "bd8a50e89730482f2ac380410317f534b8040a5b2d1972eca3d5dfba6c250fa2",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_a_final_evaluation_ci_amendment_01.md",
+      "relative_path": "02_audit/phase_a_final_evaluation_ci_amendment_01.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "observed_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\raman_models.py",
+      "relative_path": "08_code/raman_models.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b16d9412237f712de5646ec0d97651a29b537fdb9d8082f725b67aafbd82e94d",
+      "observed_sha256": "b16d9412237f712de5646ec0d97651a29b537fdb9d8082f725b67aafbd82e94d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\20_run_nested_cv_phase_a.py",
+      "relative_path": "08_code/20_run_nested_cv_phase_a.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9b147ed1895c0ba442380a493cefc9aa0a7a875170fd4dde0b8041262a47604d",
+      "observed_sha256": "9b147ed1895c0ba442380a493cefc9aa0a7a875170fd4dde0b8041262a47604d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\outer_selected_configurations.csv",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_selected_configurations.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "142b228c06ffbf8968b43034833e075b9184bf1dcd968c7d9eee36613532991a",
+      "observed_sha256": "142b228c06ffbf8968b43034833e075b9184bf1dcd968c7d9eee36613532991a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\participant_disjoint_nested_cv_phase_a\\outer_refit_audit.csv",
+      "relative_path": "05_modeling/participant_disjoint_nested_cv_phase_a/outer_refit_audit.csv",
+      "status": "PASS"
+    }
+  ],
+  "status": "SOURCES_AUTHENTICATED_BEFORE_BASELINE_CALCULATION"
+}

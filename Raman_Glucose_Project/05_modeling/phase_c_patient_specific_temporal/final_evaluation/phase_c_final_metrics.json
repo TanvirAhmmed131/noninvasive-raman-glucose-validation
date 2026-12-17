@@ -1,0 +1,198 @@
+{
+  "artifact_type": "PHASE_C_FINAL_EVALUATION_METRICS",
+  "bootstrap": {
+    "choice_calls_per_replicate": 1,
+    "draws_per_replicate": 33,
+    "invalid_replicates_discarded_or_redrawn": false,
+    "one_continuing_rng_stream": true,
+    "quantile_method": "linear",
+    "quantile_probabilities": [
+      0.025,
+      0.975
+    ],
+    "replacement": true,
+    "replicates": 10000,
+    "rng": "numpy.random.default_rng",
+    "seed": 20260804,
+    "shared_patient_draws_across_metrics": true,
+    "sorted_patient_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "unit": "PATIENT"
+  },
+  "cohort": {
+    "eligible_patient_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "final_validation_spectrum_count": 666,
+    "identity_contract": [
+      "spectrum_id",
+      "source_row",
+      "patient_id",
+      "analysis_day"
+    ],
+    "identity_coverage": "666/666",
+    "ineligible_patient_ids": [
+      18,
+      29
+    ],
+    "patient_count": 33
+  },
+  "created_at_utc": "2026-08-27T04:39:52.107762Z",
+  "data_access": {
+    "calibration_target_rows_materialized": 0,
+    "duplicate_identities": 0,
+    "extra_reference_identities": 0,
+    "join_type": "outer one-to-one on frozen composite identity",
+    "missing_reference_identities": 0,
+    "reference_values_finite": true,
+    "target_column": "glucose_mmol_L",
+    "target_rows_materialized": 666,
+    "target_source": "01_raw_extracted/metadata.csv",
+    "target_source_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd"
+  },
+  "descriptive_pooled_metrics": {
+    "confidence_intervals_authorized": false,
+    "pooled_mae_mmol_L": 2.5256951207888707,
+    "pooled_rmse_mmol_L": 3.430282998779188
+  },
+  "governance": {
+    "final_evaluation_lock_written_last": true,
+    "model_refit_retrain_preprocess_tune_select_operations": 0,
+    "patient_commit_manifest_sha256": "c3005d0a6f44000f4d3b07c66cd1da33239feb60204fb10f67ab7a51cae845ad",
+    "patient_runtime_byte_identical": true,
+    "patient_runtime_files_written": 0,
+    "phase_c_protocol_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+    "pre_target_phase_c_snapshot_sha256": "f54982e3649a232a2d78cd1706b48e7bc991b35d7f008a4d758f1f1b18b83f3b",
+    "pre_target_runtime_snapshot_sha256": "088ba1d3f10663361753e71511c86f67e338447bddf0036a8559851e29237a10",
+    "predictions_immutable": true,
+    "script_34_preflight_json_sha256": "16571198f79e7497376b172217d11148f121a275fa00ff9967655914e88067d3",
+    "script_34_preflight_markdown_sha256": "25ca09e297b0041bc6f6511e8722c2d9b0d281318898958377831b9565b8b2f4",
+    "script_34_sha256": "c8b1f5acc568f92a01abe7888adacf60ef73b7a6f8a26274c9d8b69693b28a94",
+    "script_35_sha256": "4bc5f6a5290d1d4b6101c2956683de3be4cdf286b13ce761cffc2df4ed4cceab",
+    "target_source_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd"
+  },
+  "operation_counters": {
+    "bootstrap_replicates_executed": 10000,
+    "headline_metrics_calculated": 3,
+    "model_fit_transform_select_operations": 0,
+    "patient_metric_records_calculated": 33,
+    "patient_runtime_files_written": 0,
+    "pooled_metrics_calculated": 2,
+    "target_rows_accessed": 666,
+    "unauthorized_metrics_calculated": 0
+  },
+  "output_package": {
+    "all_nonlock_output_hashes_recorded_in_lock": true,
+    "directory": "05_modeling/phase_c_patient_specific_temporal/final_evaluation",
+    "files": [
+      "phase_c_final_metrics.json",
+      "phase_c_patient_metrics.csv",
+      "phase_c_final_predictions_with_reference.csv",
+      "phase_c_final_evaluation_report.md",
+      "phase_c_final_evaluation_lock.sha256"
+    ]
+  },
+  "primary_metrics": {
+    "mean_patient_bias": {
+      "ci_95_percentile_mmol_L": {
+        "lower": -0.42988727217252276,
+        "upper": 0.5372734864036487
+      },
+      "definition": "mean(Bias_p), where Bias_p=mean(prediction-reference)",
+      "point_estimate_mmol_L": 0.024433608802243233
+    },
+    "patient_balanced_mae": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 2.2321182264680988,
+        "upper": 2.8146676978119283
+      },
+      "definition": "mean(MAE_p)",
+      "point_estimate_mmol_L": 2.5060477729346413
+    },
+    "patient_balanced_rmse": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 2.975739308973392,
+        "upper": 3.9615170634497625
+      },
+      "definition": "sqrt(mean(MSE_p)); not mean(RMSE_p)",
+      "definition_code": "SQRT_MEAN_PATIENT_MSE",
+      "point_estimate_mmol_L": 3.4286989736043036
+    }
+  },
+  "schema_version": "1.0",
+  "scientific_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+  "scope_exclusions": {
+    "additional_metrics_calculated": false,
+    "phase_a_comparison_calculated": false,
+    "phase_b_comparison_calculated": false,
+    "phase_c_optimism_gap_calculated": false,
+    "pooled_mean_bias_calculated": false,
+    "publication_figures_created": false
+  },
+  "status": "PASS"
+}

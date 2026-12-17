@@ -1,0 +1,12 @@
+operation,uses_training_X,uses_training_y,may_use_inner_validation_X,may_use_inner_validation_y,may_use_outer_test_X,may_use_outer_test_y,may_modify_selection,fit_scope,notes
+PREPROCESSOR_SHARED_FIT,True,False,False,False,False,False,False,current inner-training or outer-development training partition only,Fits shared preprocessing state using Raman X only.
+PREPROCESSOR_TRANSFORM,True,False,True,False,True,False,False,apply unchanged fitted preprocessing state,Inner-validation and outer-test X may be transformed but never update shared state.
+MODEL_STANDARD_SCALER_FIT,True,False,False,False,False,False,False,current model-training partition only,"Ridge, ElasticNet, and SVR scaler is training-fitted with copy=True, with_mean=False, with_std=True."
+MODEL_STANDARD_SCALER_TRANSFORM,True,False,True,False,True,False,False,apply unchanged training-fitted scaler,Held-out X may be scaled but cannot modify scaler state.
+ESTIMATOR_FIT,True,True,False,False,False,False,False,current model-training partition only,Fits estimator on training Raman X and original-unit glucose y; no target scaling.
+INNER_VALIDATION_PREDICT,False,False,True,False,False,False,False,inner validation after training-only fit,Inner-validation X may be predicted; y is not provided to estimator operations.
+INNER_SELECTION_METRIC,False,False,False,True,False,False,True,after all four inner out-of-fold predictions,Inner-validation y is used only to compute patient-balanced selection metrics.
+OUTER_DEVELOPMENT_REFIT,True,True,False,False,False,False,False,all 28 outer-development patients after candidate selection,"Refits selected preprocessing, scaler where applicable, and estimator."
+OUTER_TEST_PREDICT,False,False,False,False,True,False,False,after candidate selection and outer-development refit,Outer-test X may be transformed and predicted once using frozen selected state.
+OUTER_PREDICTION_LOCK,False,False,False,False,False,False,False,before outer-test y access,Selected configuration and outer-test predictions must be saved and hashed before metrics.
+OUTER_METRIC_CALCULATION,False,False,False,False,False,True,False,Phase B after prediction lock,Outer-test y is used only after predictions and selected configuration are locked; it cannot modify selection.

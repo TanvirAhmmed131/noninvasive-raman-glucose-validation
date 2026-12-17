@@ -1,0 +1,691 @@
+category,metric,value,status,notes
+input_validation,metadata_columns_exactly_match_specification,True,PASSED,Required column names and order.
+input_validation,total_rows_equal_4341,True,PASSED,Expected extracted dataset row count.
+input_validation,spectrum_id_is_unique,True,PASSED,Each spectrum identifier must be unique.
+input_validation,source_row_is_unique_and_sequential,True,PASSED,source_row must be unique and run from 0 to N-1.
+input_validation,patient_id_has_no_missing_values,True,PASSED,patient_id must be present for every row.
+input_validation,glucose_mmol_L_is_numeric_and_finite,True,PASSED,glucose_mmol_L must be numeric and finite.
+input_validation,collection_depth_um_is_numeric_and_finite,True,PASSED,collection_depth_um must be numeric and finite.
+input_validation,skin_thickness_um_is_numeric_and_finite,True,PASSED,skin_thickness_um must be numeric and finite.
+input_validation,clinical_metadata_fields_have_no_missing_values,True,PASSED,"Glucose, collection depth, and skin thickness must be complete."
+glucose_overall,count,4341,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,missing_count,0,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,non_finite_count,0,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,minimum,1.8,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,maximum,30,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,mean,9.6426834753979751,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,median,8.8333333333333339,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,standard_deviation,4.1590392811393535,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p01,3.2133333333333352,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p05,4.2333333333333325,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p10,5,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p25,6.5,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p50,8.8333333333333339,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p75,12.1,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p90,15.451851851851867,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p95,17.300000000000004,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,p99,21.843636363636392,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,interquartile_range,5.5999999999999996,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,unique_value_count,2790,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,variance,17.297607742060148,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_overall,coefficient_of_variation,0.43131554527850979,INFORMATIONAL,Descriptive glucose statistic only; no clinical interpretation.
+glucose_coverage,"[1.8, 3)_spectra_count",18,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[1.8, 3)_spectra_percentage",0.414651002073255,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[1.8, 3)_unique_patient_count",8,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[1.8, 3)_very_few_coverage",True,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[3, 4)_spectra_count",136,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[3, 4)_spectra_percentage",3.13291868233126,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[3, 4)_unique_patient_count",24,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[3, 4)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[4, 5)_spectra_count",277,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[4, 5)_spectra_percentage",6.3810181985717573,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[4, 5)_unique_patient_count",31,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[4, 5)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[5, 7)_spectra_count",902,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[5, 7)_spectra_percentage",20.778622437226446,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[5, 7)_unique_patient_count",34,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[5, 7)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[7, 10)_spectra_count",1277,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[7, 10)_spectra_percentage",29.417184980419258,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[7, 10)_unique_patient_count",35,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[7, 10)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[10, 15)_spectra_count",1237,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[10, 15)_spectra_percentage",28.495738309145359,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[10, 15)_unique_patient_count",35,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[10, 15)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[15, 20)_spectra_count",406,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[15, 20)_spectra_percentage",9.3526837134300855,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[15, 20)_unique_patient_count",32,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[15, 20)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[20, 25)_spectra_count",75,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[20, 25)_spectra_percentage",1.7277125086385625,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[20, 25)_unique_patient_count",21,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[20, 25)_very_few_coverage",False,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,"[25, 30]_spectra_count",13,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,"[25, 30]_spectra_percentage",0.2994701681640175,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,"[25, 30]_unique_patient_count",6,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,"[25, 30]_very_few_coverage",True,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_coverage,above 30_spectra_count,0,INFORMATIONAL,Descriptive numerical interval only; not a clinical category.
+glucose_coverage,above 30_spectra_percentage,0,INFORMATIONAL,Percentage of all spectra in this descriptive numerical interval.
+glucose_coverage,above 30_unique_patient_count,0,INFORMATIONAL,Unique patients represented in this descriptive numerical interval.
+glucose_coverage,above 30_very_few_coverage,True,PROVISIONAL,PROVISIONAL descriptive rule: fewer than 1% of all spectra; not a clinical or quality classification.
+glucose_patient,patient_with_smallest_glucose_range,3,INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,patient_with_largest_glucose_range,28,INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,minimum_patient_specific_glucose_range,8.9999999999999947,INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,maximum_patient_specific_glucose_range,26.400000000000002,INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,median_patient_specific_glucose_range,17.092569659442731,INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,patients_with_observed_range_less_than_2_mmol_L,[],INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+glucose_patient,patients_with_observed_range_exceeding_10_mmol_L,"[1,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35]",INFORMATIONAL,Descriptive patient-level range only; no clinical interpretation.
+collection_depth,count,4341,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,minimum,140,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,maximum,318,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,mean,237.91269292789679,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,median,250,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,standard_deviation,51.198250056994546,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,unique_value_count,20,INFORMATIONAL,Descriptive collection-depth statistic.
+collection_depth,unique_values,"[140,150,165,166,170,180,186,190,193,240,250,252,257,280,290,300,303,310,312,318]",INFORMATIONAL,Exact observed collection-depth values.
+collection_depth,depth_140_spectra_count,119,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_140_spectra_percentage,2.7413038470398527,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_140_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_150_spectra_count,119,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_150_spectra_percentage,2.7413038470398527,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_150_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_165_spectra_count,114,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_165_spectra_percentage,2.626123013130615,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_165_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_166_spectra_count,121,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_166_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_166_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_170_spectra_count,242,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_170_spectra_percentage,5.5747523612070946,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_170_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_180_spectra_count,366,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_180_spectra_percentage,8.4312370421561855,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_180_unique_patient_count,4,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_186_spectra_count,123,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_186_spectra_percentage,2.8334485141672427,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_186_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_190_spectra_count,126,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_190_spectra_percentage,2.902557014512785,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_190_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_193_spectra_count,78,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_193_spectra_percentage,1.796821008984105,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_193_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_240_spectra_count,115,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_240_spectra_percentage,2.6491591799124627,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_240_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_250_spectra_count,1398,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_250_spectra_percentage,32.204561161022802,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_250_unique_patient_count,9,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_252_spectra_count,115,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_252_spectra_percentage,2.6491591799124627,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_252_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_257_spectra_count,241,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_257_spectra_percentage,5.5517161944252473,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_257_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_280_spectra_count,118,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_280_spectra_percentage,2.718267680258005,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_280_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_290_spectra_count,108,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_290_spectra_percentage,2.48790601243953,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_290_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_300_spectra_count,121,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_300_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_300_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_303_spectra_count,236,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_303_spectra_percentage,5.4365353605160101,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_303_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_310_spectra_count,242,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_310_spectra_percentage,5.5747523612070946,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_310_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_312_spectra_count,121,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_312_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_312_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,depth_318_spectra_count,118,INFORMATIONAL,Spectra at this exact observed depth.
+collection_depth,depth_318_spectra_percentage,2.718267680258005,INFORMATIONAL,Percentage of all spectra at this exact observed depth.
+collection_depth,depth_318_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed depth.
+collection_depth,patients_with_one_unique_depth,35,INFORMATIONAL,Descriptive dataset property; depth is not assumed to be an experimental treatment.
+collection_depth,patients_with_more_than_one_unique_depth,0,INFORMATIONAL,Descriptive dataset property; depth is not assumed to be an experimental treatment.
+collection_depth,patient_day_groups_with_more_than_one_depth,0,INFORMATIONAL,Descriptive dataset property; depth is not assumed to be an experimental treatment.
+collection_depth,depth_is_globally_constant,False,INFORMATIONAL,Descriptive dataset property; depth is not assumed to be an experimental treatment.
+collection_depth,depth_is_constant_per_patient,True,INFORMATIONAL,Descriptive dataset property; depth is not assumed to be an experimental treatment.
+collection_depth,patient_1_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_1_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_1_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_1_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_1_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_1_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_2_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_3_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_4_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_5_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_minimum,252,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_maximum,252,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_6_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_minimum,312,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_maximum,312,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_7_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_minimum,310,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_maximum,310,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_8_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_minimum,303,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_maximum,303,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_9_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_minimum,300,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_maximum,300,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_10_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_minimum,310,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_maximum,310,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_11_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_minimum,303,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_maximum,303,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_12_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_minimum,290,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_maximum,290,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_13_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_minimum,257,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_maximum,257,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_14_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_15_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_16_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_minimum,280,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_maximum,280,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_17_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_18_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_minimum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_maximum,250,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_19_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_minimum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_maximum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_20_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_minimum,170,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_maximum,170,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_21_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_minimum,240,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_maximum,240,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_22_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_minimum,190,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_maximum,190,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_23_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_minimum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_maximum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_24_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_minimum,186,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_maximum,186,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_25_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_minimum,170,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_maximum,170,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_26_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_minimum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_maximum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_27_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_minimum,193,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_maximum,193,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_28_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_minimum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_maximum,180,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_29_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_minimum,318,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_maximum,318,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_30_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_minimum,140,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_maximum,140,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_31_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_minimum,165,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_maximum,165,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_32_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_minimum,257,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_maximum,257,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_33_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_minimum,166,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_maximum,166,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_34_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_unique_value_count,1,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_minimum,150,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_maximum,150,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+collection_depth,patient_35_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive depth property; variable values are not averaged.
+skin_thickness,count,4341,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,minimum,109,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,maximum,201,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,mean,153.91407509790372,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,median,161,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,standard_deviation,26.623665670515258,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,variance,708.81957373537273,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p01,109,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p05,111,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p25,132,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p50,161,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p75,170,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p95,198,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,p99,201,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,unique_value_count,29,INFORMATIONAL,Descriptive skin-thickness statistic.
+skin_thickness,unique_values,"[109,111,113,115,119,120,128,130,132,134,135,144,146,154,160,161,162,163,164,169,170,174,175,179,181,190,193,198,201]",INFORMATIONAL,Exact observed skin-thickness values.
+skin_thickness,thickness_109_spectra_count,108,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_109_spectra_percentage,2.48790601243953,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_109_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_111_spectra_count,115,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_111_spectra_percentage,2.6491591799124627,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_111_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_113_spectra_count,78,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_113_spectra_percentage,1.796821008984105,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_113_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_115_spectra_count,126,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_115_spectra_percentage,2.902557014512785,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_115_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_119_spectra_count,123,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_119_spectra_percentage,2.8334485141672427,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_119_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_120_spectra_count,234,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_120_spectra_percentage,5.3904630269523146,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_120_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_128_spectra_count,118,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_128_spectra_percentage,2.718267680258005,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_128_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_130_spectra_count,120,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_130_spectra_percentage,2.7643400138217,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_130_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_132_spectra_count,116,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_132_spectra_percentage,2.67219534669431,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_132_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_134_spectra_count,365,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_134_spectra_percentage,8.4082008753743374,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_134_unique_patient_count,3,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_135_spectra_count,118,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_135_spectra_percentage,2.718267680258005,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_135_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_144_spectra_count,121,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_144_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_144_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_146_spectra_count,123,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_146_spectra_percentage,2.8334485141672427,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_146_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_154_spectra_count,119,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_154_spectra_percentage,2.7413038470398527,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_154_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_160_spectra_count,114,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_160_spectra_percentage,2.626123013130615,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_160_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_161_spectra_count,220,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_161_spectra_percentage,5.06795669200645,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_161_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_162_spectra_count,121,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_162_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_162_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_163_spectra_count,122,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_163_spectra_percentage,2.810412347385395,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_163_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_164_spectra_count,239,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_164_spectra_percentage,5.5056438608615528,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_164_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_169_spectra_count,239,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_169_spectra_percentage,5.5056438608615528,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_169_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_170_spectra_count,221,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_170_spectra_percentage,5.0909928587882982,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_170_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_174_spectra_count,119,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_174_spectra_percentage,2.7413038470398527,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_174_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_175_spectra_count,121,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_175_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_175_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_179_spectra_count,115,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_179_spectra_percentage,2.6491591799124627,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_179_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_181_spectra_count,133,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_181_spectra_percentage,3.0638101819857178,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_181_unique_patient_count,2,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_190_spectra_count,122,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_190_spectra_percentage,2.810412347385395,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_190_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_193_spectra_count,121,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_193_spectra_percentage,2.7873761806035473,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_193_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_198_spectra_count,236,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_198_spectra_percentage,5.4365353605160101,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_198_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,thickness_201_spectra_count,114,INFORMATIONAL,Spectra at this exact observed skin thickness.
+skin_thickness,thickness_201_spectra_percentage,2.626123013130615,INFORMATIONAL,Percentage of all spectra at this exact observed skin thickness.
+skin_thickness,thickness_201_unique_patient_count,1,INFORMATIONAL,Unique patients at this exact observed skin thickness.
+skin_thickness,patients_with_one_unique_skin_thickness,35,INFORMATIONAL,Descriptive dataset property only.
+skin_thickness,patients_with_more_than_one_unique_skin_thickness,0,INFORMATIONAL,Descriptive dataset property only.
+skin_thickness,patient_day_groups_with_more_than_one_skin_thickness,0,INFORMATIONAL,Descriptive dataset property only.
+skin_thickness,skin_thickness_is_globally_constant,False,INFORMATIONAL,Descriptive dataset property only.
+skin_thickness,skin_thickness_is_constant_per_patient,True,INFORMATIONAL,Descriptive dataset property only.
+skin_thickness,patient_1_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_1_minimum,162,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_1_maximum,162,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_1_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_1_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_1_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_minimum,198,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_maximum,198,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_2_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_minimum,164,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_maximum,164,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_3_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_minimum,115,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_maximum,115,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_4_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_minimum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_maximum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_5_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_minimum,111,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_maximum,111,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_6_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_minimum,175,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_maximum,175,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_7_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_minimum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_maximum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_8_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_minimum,160,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_maximum,160,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_9_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_minimum,144,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_maximum,144,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_10_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_minimum,130,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_maximum,130,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_11_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_minimum,181,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_maximum,181,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_12_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_minimum,109,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_maximum,109,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_13_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_minimum,163,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_maximum,163,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_14_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_minimum,193,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_maximum,193,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_15_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_minimum,170,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_maximum,170,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_16_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_minimum,135,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_maximum,135,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_17_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_minimum,161,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_maximum,161,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_18_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_minimum,132,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_maximum,132,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_19_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_minimum,146,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_maximum,146,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_20_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_minimum,190,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_maximum,190,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_21_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_minimum,179,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_maximum,179,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_22_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_minimum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_maximum,134,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_23_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_minimum,128,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_maximum,128,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_24_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_minimum,119,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_maximum,119,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_25_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_minimum,120,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_maximum,120,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_26_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_minimum,120,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_maximum,120,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_27_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_minimum,113,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_maximum,113,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_28_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_minimum,181,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_maximum,181,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_29_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_minimum,169,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_maximum,169,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_30_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_minimum,164,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_maximum,164,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_31_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_minimum,201,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_maximum,201,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_32_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_minimum,154,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_maximum,154,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_33_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_minimum,169,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_maximum,169,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_34_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_unique_value_count,1,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_minimum,174,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_maximum,174,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_constant_within_patient,True,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_changes_across_analysis_days,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+skin_thickness,patient_35_changes_within_same_patient_day,False,INFORMATIONAL,Patient-level descriptive skin-thickness property; variable values are not averaged.
+depth_skin_relationship,patients_included_with_constant_depth_and_skin_values,35,INFORMATIONAL,"DESCRIPTIVE only; no significance test, causal interpretation, or protocol inference."
+depth_skin_relationship,patients_excluded_due_to_non_constant_depth_or_skin,0,INFORMATIONAL,"DESCRIPTIVE only; no significance test, causal interpretation, or protocol inference."
+depth_skin_relationship,pearson_correlation_descriptive_only,-0.049126170588878477,INFORMATIONAL,"DESCRIPTIVE only; no significance test, causal interpretation, or protocol inference."
+depth_skin_relationship,spearman_correlation_descriptive_only,-0.12095543313465945,INFORMATIONAL,"DESCRIPTIVE only; no significance test, causal interpretation, or protocol inference."
+cross_check,patient_ids_match_patient_summary,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,spectra_counts_per_patient_match_patient_summary,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,unique_analysis_day_counts_match_patient_summary,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,total_spectra_across_patient_clinical_summary_equals_4341,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,collection_depth_spectra_counts_sum_to_4341,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,skin_thickness_spectra_counts_sum_to_4341,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,every_metadata_row_is_represented_exactly_once_in_summaries,True,PASSED,Cross-check against metadata and existing Step 5 summaries.
+cross_check,measurement_summary_spectra_count_matches_metadata_rows,True,PASSED,Cross-check against metadata and existing Step 5 summaries.

@@ -1,0 +1,52 @@
+{
+  "bootstrap_design": {
+    "fold_processing_order": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "interval_method": "95% nonparametric percentile bootstrap",
+    "invalid_replicate_rule": "STOP without discard or redraw",
+    "patients_sampled_per_fold_with_replacement": 7,
+    "quantile_rule": "numpy.quantile(values, [0.025, 0.975], method='linear')",
+    "resampling_unit": "patient",
+    "shared_patient_draws_for_all_three_metrics": true,
+    "stratification": "within each frozen outer fold",
+    "total_patient_occurrences_per_replicate": 35,
+    "uncertainty_interpretation": "patient-sampling uncertainty conditional on frozen folds, selected outer-fold models, and locked predictions; not full pipeline-retraining uncertainty",
+    "within_fold_patient_order": "ascending numeric patient_id"
+  },
+  "bootstrap_replicate_count": 10000,
+  "bootstrap_seed": 20260804,
+  "mean_patient_bias": {
+    "ci_95_percentile_mmol_L": {
+      "lower": -1.2367031504291106,
+      "upper": 0.2571283016580346
+    },
+    "point_estimate_mmol_L": -0.4821647190065892
+  },
+  "n_patients": 35,
+  "n_spectra": 4341,
+  "numpy_version": "2.2.6",
+  "pb_mae": {
+    "ci_95_percentile_mmol_L": {
+      "lower": 3.1342941877389054,
+      "upper": 3.791128818196817
+    },
+    "point_estimate_mmol_L": 3.4515890927376183
+  },
+  "pb_rmse": {
+    "ci_95_percentile_mmol_L": {
+      "lower": 4.000545773352847,
+      "upper": 4.860323004764722
+    },
+    "definition": "sqrt(mean of patient MSE values); not mean patient RMSE",
+    "point_estimate_mmol_L": 4.430578182248001
+  },
+  "pooled_mae_mmol_L": 3.4393373676431707,
+  "pooled_rmse_mmol_L": 4.406461936392549,
+  "python_version": "3.10.11",
+  "residual_convention": "prediction_glucose_mmol_L - glucose_mmol_L"
+}

@@ -1,0 +1,44 @@
+{
+  "analysis_keys": {
+    "budget": 0,
+    "cohort": 0,
+    "regime": 0
+  },
+  "design": "post hoc descriptive",
+  "difference_direction": "original EXT-PD minus comparator",
+  "original_binding": {
+    "keys": {
+      "PB_MAE": "/point_estimates/0:0:0/PB_MAE",
+      "PB_RMSE": "/point_estimates/0:0:0/PB_RMSE"
+    },
+    "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_external_replication\\OSF_V32D4_wrist_replication_v1\\headline_metrics.json",
+    "sha256": "4013ba8419703da6a692f8f6e259ad694d6eefcf76e73c3e3fe78c65275aeac6"
+  },
+  "rules": {
+    "primary_spectrum_weighted": {
+      "PB_MAE": {
+        "comparator_mg_dL": 57.987103458279684,
+        "original_mg_dL": 54.075502573771196,
+        "original_minus_comparator_mg_dL": -3.9116008845084878
+      },
+      "PB_RMSE": {
+        "comparator_mg_dL": 72.85928545872707,
+        "original_mg_dL": 70.80447449651439,
+        "original_minus_comparator_mg_dL": -2.0548109622126844
+      }
+    },
+    "sensitivity_participant_weighted": {
+      "PB_MAE": {
+        "comparator_mg_dL": 58.225432098765424,
+        "original_mg_dL": 54.075502573771196,
+        "original_minus_comparator_mg_dL": -4.149929524994228
+      },
+      "PB_RMSE": {
+        "comparator_mg_dL": 72.83371090672537,
+        "original_mg_dL": 70.80447449651439,
+        "original_minus_comparator_mg_dL": -2.0292364102109843
+      }
+    }
+  },
+  "units": "mg/dL"
+}

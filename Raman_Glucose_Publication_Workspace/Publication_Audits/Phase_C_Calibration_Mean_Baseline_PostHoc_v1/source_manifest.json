@@ -1,0 +1,1308 @@
+{
+  "authorization_attachment": "C:\\Users\\admin\\.codex\\attachments\\b3feae3b-8350-4aef-8f82-9c15b88bb06d\\Pasted text.txt",
+  "baseline_constants_calculated": 0,
+  "created_at_utc": "2026-11-05T11:35:02.977870+00:00",
+  "eligible_patient_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "environment": {
+    "bytecode_disabled": true,
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2"
+  },
+  "execution_stages": [
+    "run_baseline.py --freeze",
+    "run_baseline.py --analyze (invokes separate --prelock verifier before lock)",
+    "verify_baseline.py --final"
+  ],
+  "expected_role_counts": {
+    "calibration": 3279,
+    "ineligible_insufficient_days": 231,
+    "unassigned_middle": 165,
+    "validation": 666
+  },
+  "freeze_argv": [
+    "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_C_Calibration_Mean_Baseline_PostHoc_v1\\run_baseline.py",
+    "--freeze",
+    "--authorized-run-sha256",
+    "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04",
+    "--authorized-verifier-sha256",
+    "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4",
+    "--authorized-protocol-sha256",
+    "65c63caccf2da370f9ecbbbaa36232303b4b947a6b9ceda717c22abcbc228647"
+  ],
+  "ineligible_patient_ids": [
+    18,
+    29
+  ],
+  "integrity_scope": "Targeted authority/ledger/member byte integrity and this new calculation; not independent rerunning or biological validation of original models.",
+  "output_directory": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_C_Calibration_Mean_Baseline_PostHoc_v1",
+  "performance_calculations": 0,
+  "post_hoc": true,
+  "prospective_preregistration": false,
+  "protocol_sha256": "65c63caccf2da370f9ecbbbaa36232303b4b947a6b9ceda717c22abcbc228647",
+  "research_root_read_only": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project",
+  "scientific_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+  "source_code_sha256": {
+    "run_baseline.py": "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04",
+    "verify_baseline.py": "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4"
+  },
+  "source_files": [
+    {
+      "expected_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "observed_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+      "observed_sha256": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_split_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+      "observed_sha256": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_patient_summary.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "observed_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_patient_specific_temporal_modeling_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+      "observed_sha256": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_inner_day_block_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "observed_sha256": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_metrics.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e43e4732638ac3f2e2398f9989084e03fd68cb9f2dc4bfdac57397f753401617",
+      "observed_sha256": "e43e4732638ac3f2e2398f9989084e03fd68cb9f2dc4bfdac57397f753401617",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_patient_metrics.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "8b3d8114761ad6fa0727acabf3bb514476dd9257a869e8c430415ee98024db3e",
+      "observed_sha256": "8b3d8114761ad6fa0727acabf3bb514476dd9257a869e8c430415ee98024db3e",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_predictions_with_reference.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "acfb84fdedda92263f20ede095348687d5322b2a0435a3984dc79b034bae1476",
+      "observed_sha256": "acfb84fdedda92263f20ede095348687d5322b2a0435a3984dc79b034bae1476",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_evaluation_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+      "observed_sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_temporal_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "observed_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "observed_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "0cde2e1665135f2fb2ce47cbb0a0c69d411a6bbbcb6bb8a102b290619818da36",
+      "observed_sha256": "0cde2e1665135f2fb2ce47cbb0a0c69d411a6bbbcb6bb8a102b290619818da36",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_evaluation_report.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "16571198f79e7497376b172217d11148f121a275fa00ff9967655914e88067d3",
+      "observed_sha256": "16571198f79e7497376b172217d11148f121a275fa00ff9967655914e88067d3",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_final_evaluation_preflight.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "25ca09e297b0041bc6f6511e8722c2d9b0d281318898958377831b9565b8b2f4",
+      "observed_sha256": "25ca09e297b0041bc6f6511e8722c2d9b0d281318898958377831b9565b8b2f4",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_final_evaluation_preflight.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c3005d0a6f44000f4d3b07c66cd1da33239feb60204fb10f67ab7a51cae845ad",
+      "observed_sha256": "c3005d0a6f44000f4d3b07c66cd1da33239feb60204fb10f67ab7a51cae845ad",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_patient_commit_manifest.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "0d82cfcf73a9a091502b97d5f2984d9aa8499e60bcf94486e603f27019a92ef7",
+      "observed_sha256": "0d82cfcf73a9a091502b97d5f2984d9aa8499e60bcf94486e603f27019a92ef7",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_01\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "1f578ad79eff20c00cb09b01df6f931a052207545a517183838a6a5bed31ce67",
+      "observed_sha256": "1f578ad79eff20c00cb09b01df6f931a052207545a517183838a6a5bed31ce67",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_01\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "cc071a472778c776271e91346676f249a8b30d3fc2914fddead1ef31db6c1861",
+      "observed_sha256": "cc071a472778c776271e91346676f249a8b30d3fc2914fddead1ef31db6c1861",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_02\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "0d052dc51e99854a97484483667ed661c2df7943efd7a87ad69f25f0732353a0",
+      "observed_sha256": "0d052dc51e99854a97484483667ed661c2df7943efd7a87ad69f25f0732353a0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_02\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "2df5d64e298c2fb19d0a49799ef5df068b4a77bcaf97c50790601780c998dba3",
+      "observed_sha256": "2df5d64e298c2fb19d0a49799ef5df068b4a77bcaf97c50790601780c998dba3",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_03\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "8eac6eeaf5f0c4f7215e288c4767eeedab872a364a4990e3f185642f1dc296f5",
+      "observed_sha256": "8eac6eeaf5f0c4f7215e288c4767eeedab872a364a4990e3f185642f1dc296f5",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_03\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9fe19b3f4fbcb77836dbd30a0c7753aeee044a72c5b23d3acdac22a759e96339",
+      "observed_sha256": "9fe19b3f4fbcb77836dbd30a0c7753aeee044a72c5b23d3acdac22a759e96339",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_04\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "78f9aafe11638c50e8a64941bacb6ab0ec262f67a60e8536125d846c10a72d14",
+      "observed_sha256": "78f9aafe11638c50e8a64941bacb6ab0ec262f67a60e8536125d846c10a72d14",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_04\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "96bbe4c80cd34fa392027499aa3a7525cbff0d7c2a8f78eebe20eca9a099a9bd",
+      "observed_sha256": "96bbe4c80cd34fa392027499aa3a7525cbff0d7c2a8f78eebe20eca9a099a9bd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_05\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "472f58f64a88afc5040b0058db68f0ad48c311231d1332552950ba3940e58a81",
+      "observed_sha256": "472f58f64a88afc5040b0058db68f0ad48c311231d1332552950ba3940e58a81",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_05\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c2ab06d03218db8f0c324c38169555b666f9cd604d125319a767c4da5d7035f9",
+      "observed_sha256": "c2ab06d03218db8f0c324c38169555b666f9cd604d125319a767c4da5d7035f9",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_06\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6d180d2d31e798093f73b38ea74ee4e416f6276334860d5f23b22f22b0b0d5ea",
+      "observed_sha256": "6d180d2d31e798093f73b38ea74ee4e416f6276334860d5f23b22f22b0b0d5ea",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_06\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "f4183cef8950e3b3fdbd93957de1bcf2ae5e1400988d6e99962877d1d5feb15f",
+      "observed_sha256": "f4183cef8950e3b3fdbd93957de1bcf2ae5e1400988d6e99962877d1d5feb15f",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_07\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ee9423f9666ce3aa715835daf8d940c16430593d0e33e766371fb17764afd303",
+      "observed_sha256": "ee9423f9666ce3aa715835daf8d940c16430593d0e33e766371fb17764afd303",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_07\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "150e494dd98a5a72387ce7c9a9e9f8dd0c1f182c2023f151473d28fec9f112c2",
+      "observed_sha256": "150e494dd98a5a72387ce7c9a9e9f8dd0c1f182c2023f151473d28fec9f112c2",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_08\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b46137692efca731c16c2bf4b7aeffb30eef3d06957a97b48709bfce8d1c1bdb",
+      "observed_sha256": "b46137692efca731c16c2bf4b7aeffb30eef3d06957a97b48709bfce8d1c1bdb",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_08\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "442ea781969f760430951b07d6b1769c23aa48dc1b51d7e4aa7e0f4b66c00752",
+      "observed_sha256": "442ea781969f760430951b07d6b1769c23aa48dc1b51d7e4aa7e0f4b66c00752",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_09\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "bf7d408931cb8d97e01fcc4b73025a47d3a208c505d4f2bfab97ff2571c51661",
+      "observed_sha256": "bf7d408931cb8d97e01fcc4b73025a47d3a208c505d4f2bfab97ff2571c51661",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_09\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "70b5342b7b7466c3b913b96fcee25dacef687e827ec07fee4fdebbf0879e6bde",
+      "observed_sha256": "70b5342b7b7466c3b913b96fcee25dacef687e827ec07fee4fdebbf0879e6bde",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_10\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b47302743ac72408b5e44a6aa9b6b4b5962e3359ff4b739ef4846214617e17b0",
+      "observed_sha256": "b47302743ac72408b5e44a6aa9b6b4b5962e3359ff4b739ef4846214617e17b0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_10\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6caa7b2407d875fb5c7ef3348a25b954ddf3f0f73c12d4afc7b9efbe08ac3a65",
+      "observed_sha256": "6caa7b2407d875fb5c7ef3348a25b954ddf3f0f73c12d4afc7b9efbe08ac3a65",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_11\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "abb0f6eb8d7df4ae028d8434c5a6d491d8e56e2efb2aa83eeca40a1ce0303ef9",
+      "observed_sha256": "abb0f6eb8d7df4ae028d8434c5a6d491d8e56e2efb2aa83eeca40a1ce0303ef9",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_11\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "8bbee048ec46d081da2cd46ed9ba672535729b66a9178180640578e8ed6cb172",
+      "observed_sha256": "8bbee048ec46d081da2cd46ed9ba672535729b66a9178180640578e8ed6cb172",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_12\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "677c738e38afcfdb3716157372369cbc5066bd26db98f6cd0fe788c49f850a0a",
+      "observed_sha256": "677c738e38afcfdb3716157372369cbc5066bd26db98f6cd0fe788c49f850a0a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_12\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "d456dc4ee4f21f8bf996ebca3eabdd635588794cc87bca3745a14c7aaf1dc463",
+      "observed_sha256": "d456dc4ee4f21f8bf996ebca3eabdd635588794cc87bca3745a14c7aaf1dc463",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_13\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "fb6d12d3b98f5122123223b2528e737bd729ae41e642a50ace6b6ff8fd066e27",
+      "observed_sha256": "fb6d12d3b98f5122123223b2528e737bd729ae41e642a50ace6b6ff8fd066e27",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_13\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9f69cc44efb4eb74c6119151971a98e787b9c5a1050b0e07f723978d5a6e1be1",
+      "observed_sha256": "9f69cc44efb4eb74c6119151971a98e787b9c5a1050b0e07f723978d5a6e1be1",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_14\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "798afbc91cf2b9b9e55f5c25c36d70ae504d1c56c41fb06bcb3a5f3b003c8632",
+      "observed_sha256": "798afbc91cf2b9b9e55f5c25c36d70ae504d1c56c41fb06bcb3a5f3b003c8632",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_14\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "589da4caf18c5f74ede0f4682fe6d6edfa5093cee82ea43ac635df9a0ac16197",
+      "observed_sha256": "589da4caf18c5f74ede0f4682fe6d6edfa5093cee82ea43ac635df9a0ac16197",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_15\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c89c3a7a4667ed2e52c46bd4715367c62079685f4551ae7056b502e8dc21026f",
+      "observed_sha256": "c89c3a7a4667ed2e52c46bd4715367c62079685f4551ae7056b502e8dc21026f",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_15\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "a5a7cdea177e015b1ea030bf67481639e0bae8623d2e32988e8eb6e44f067dc7",
+      "observed_sha256": "a5a7cdea177e015b1ea030bf67481639e0bae8623d2e32988e8eb6e44f067dc7",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_16\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "562112707dddc55cb138b3b993c43f597484f17b9469a52c73ebe75ce9a1c951",
+      "observed_sha256": "562112707dddc55cb138b3b993c43f597484f17b9469a52c73ebe75ce9a1c951",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_16\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "d3ab1568556b9ac455eeb9ff6a14e9c6f8a6f55912875a9fd5a6d396168feb2c",
+      "observed_sha256": "d3ab1568556b9ac455eeb9ff6a14e9c6f8a6f55912875a9fd5a6d396168feb2c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_17\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5137023f21f509d9905269315bdfaef47ff831b184d78b516c764dfca87de22d",
+      "observed_sha256": "5137023f21f509d9905269315bdfaef47ff831b184d78b516c764dfca87de22d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_17\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "78353b822e275fc6a0014bcf1dd9e57653a2648c0b529d23460c6a0ef0dbbe10",
+      "observed_sha256": "78353b822e275fc6a0014bcf1dd9e57653a2648c0b529d23460c6a0ef0dbbe10",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_19\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "785a236fdec234e8f03d8c94fde07d87d04009193f76a191b8ec4239f4450c80",
+      "observed_sha256": "785a236fdec234e8f03d8c94fde07d87d04009193f76a191b8ec4239f4450c80",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_19\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "82ae28e262deee4c209b239b7d3c8a05777b385cba89bb950fef9dc06d434c88",
+      "observed_sha256": "82ae28e262deee4c209b239b7d3c8a05777b385cba89bb950fef9dc06d434c88",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_20\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "89b70740b2b148c83e834eaedd30fa4c1e40b5e1cb385c0d1c099bcbca6e1a51",
+      "observed_sha256": "89b70740b2b148c83e834eaedd30fa4c1e40b5e1cb385c0d1c099bcbca6e1a51",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_20\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9d8c583e9b5e0dd6c910eae3bcdc0603aff59721d8cb93fe0de20febc298a258",
+      "observed_sha256": "9d8c583e9b5e0dd6c910eae3bcdc0603aff59721d8cb93fe0de20febc298a258",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_21\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "83623a62d82caa399bcad6ff6b363fbb49cdfe15f924be69eb4e7a3fbf90da7d",
+      "observed_sha256": "83623a62d82caa399bcad6ff6b363fbb49cdfe15f924be69eb4e7a3fbf90da7d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_21\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "25e8373050f870d953cf25270d50d5f4970c7165b8ce07dda842e0845da8427f",
+      "observed_sha256": "25e8373050f870d953cf25270d50d5f4970c7165b8ce07dda842e0845da8427f",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_22\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ed742a52ecc1bc8ceb6dca38f0714234a475df1ef68dc199c38f232987c696ff",
+      "observed_sha256": "ed742a52ecc1bc8ceb6dca38f0714234a475df1ef68dc199c38f232987c696ff",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_22\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9375f2cd303af617fdbb9c78e2bc3a3464f52f0ec69f7fcbea63f84418998b4a",
+      "observed_sha256": "9375f2cd303af617fdbb9c78e2bc3a3464f52f0ec69f7fcbea63f84418998b4a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_23\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e365f2fa53b2a1b2e0a7130b69014f92db8f8dfeab76f3f42bf9625e024b8e06",
+      "observed_sha256": "e365f2fa53b2a1b2e0a7130b69014f92db8f8dfeab76f3f42bf9625e024b8e06",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_23\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "b383782c0104ccaf7dc88fa97e4297b63a9fc27a40e29a3f34969eb424be977b",
+      "observed_sha256": "b383782c0104ccaf7dc88fa97e4297b63a9fc27a40e29a3f34969eb424be977b",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_24\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "3084bb076f2c9ce9337de3fa5203192184610ce7789806ab298ce61345bf6706",
+      "observed_sha256": "3084bb076f2c9ce9337de3fa5203192184610ce7789806ab298ce61345bf6706",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_24\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6574dfd6db39df60a691f02374019c450d3b62573866f63a6e9da343c3167f04",
+      "observed_sha256": "6574dfd6db39df60a691f02374019c450d3b62573866f63a6e9da343c3167f04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_25\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5490b030b2e8f49390c4553537cf4887528c926859286f5497c5f334be992b4a",
+      "observed_sha256": "5490b030b2e8f49390c4553537cf4887528c926859286f5497c5f334be992b4a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_25\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "82f654f3adbe5a5b19bd014f15543fd2602fd0d4c38e88a28b1bf971c3158300",
+      "observed_sha256": "82f654f3adbe5a5b19bd014f15543fd2602fd0d4c38e88a28b1bf971c3158300",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_26\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "310231db027ac05e78d26ea67dbef44d93e4e7b60d0f4f251df872235d96b600",
+      "observed_sha256": "310231db027ac05e78d26ea67dbef44d93e4e7b60d0f4f251df872235d96b600",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_26\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "2b890163937c931a664ed2ac0a2ab9e256e3c0dbdb79d33aadd4b1110fe6bcfa",
+      "observed_sha256": "2b890163937c931a664ed2ac0a2ab9e256e3c0dbdb79d33aadd4b1110fe6bcfa",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_27\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "ecc64dd78a661cc7ffe161a8b29f58de5b88c644aac84eb50f64d80e42e79c0d",
+      "observed_sha256": "ecc64dd78a661cc7ffe161a8b29f58de5b88c644aac84eb50f64d80e42e79c0d",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_27\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "3fcb68a228e65634147b44638575a981a48e4f49e387477b600b245a736fc60c",
+      "observed_sha256": "3fcb68a228e65634147b44638575a981a48e4f49e387477b600b245a736fc60c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_28\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4be494da8a1cf07d6001c477532314743d25ef877455e5a866caff1bcf4d4e04",
+      "observed_sha256": "4be494da8a1cf07d6001c477532314743d25ef877455e5a866caff1bcf4d4e04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_28\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "617d0e8964b9e9391c4eac3d6e8e095bf54403a758179320e067c13678aac118",
+      "observed_sha256": "617d0e8964b9e9391c4eac3d6e8e095bf54403a758179320e067c13678aac118",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_30\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "e50d58f4151a73bfe34f3d80c91cde3099b11f5919fb4ea78647f3382dd3880c",
+      "observed_sha256": "e50d58f4151a73bfe34f3d80c91cde3099b11f5919fb4ea78647f3382dd3880c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_30\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "a35ad99316a5c21600b06d6ed35adeae552d43b2b0bf35a59cc580a72ae58e82",
+      "observed_sha256": "a35ad99316a5c21600b06d6ed35adeae552d43b2b0bf35a59cc580a72ae58e82",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_31\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "0584eb82c6b0d3a16bc52e659a7244cd1e662541752ede075c794527f0ea395a",
+      "observed_sha256": "0584eb82c6b0d3a16bc52e659a7244cd1e662541752ede075c794527f0ea395a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_31\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "fc6b0a542ec4aba1d65369c2c728382ce68ed8047603c73ffbac2c6a8f104d41",
+      "observed_sha256": "fc6b0a542ec4aba1d65369c2c728382ce68ed8047603c73ffbac2c6a8f104d41",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_32\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "10377866abd7b3f3e33b96451b329c3e0726c463cc466ecce281e1d0dd267710",
+      "observed_sha256": "10377866abd7b3f3e33b96451b329c3e0726c463cc466ecce281e1d0dd267710",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_32\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "23db81bedcecc52e08d444b3a75a399ec0ef11362ec5dcc71421aca18830cdfe",
+      "observed_sha256": "23db81bedcecc52e08d444b3a75a399ec0ef11362ec5dcc71421aca18830cdfe",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_33\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "58db632fcdbfdcf48fba0fac27ad26b6479c71bff844de59aec0b6d1ac9e004a",
+      "observed_sha256": "58db632fcdbfdcf48fba0fac27ad26b6479c71bff844de59aec0b6d1ac9e004a",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_33\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "9b2fcffc0245e42d7215ce06ab44607b8db6ed5383be043ec33fdf40055cbad9",
+      "observed_sha256": "9b2fcffc0245e42d7215ce06ab44607b8db6ed5383be043ec33fdf40055cbad9",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_34\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "46df8f4abf2724c8c699fb766a02350f9c12bc91a4edd0cda551154903b3ed1c",
+      "observed_sha256": "46df8f4abf2724c8c699fb766a02350f9c12bc91a4edd0cda551154903b3ed1c",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_34\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "72b7bf6fdfb3c3959ba69586edbfc74495b5a1e1f2b4c341286ec92fa20014e5",
+      "observed_sha256": "72b7bf6fdfb3c3959ba69586edbfc74495b5a1e1f2b4c341286ec92fa20014e5",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_35\\final_predictions_unreferenced.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "cb879bf6d94b9ecefd68900ccc0bd0dec4754b18ecdeac928c6d0fbe98acac93",
+      "observed_sha256": "cb879bf6d94b9ecefd68900ccc0bd0dec4754b18ecdeac928c6d0fbe98acac93",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_35\\patient_prediction_lock.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "c8b1f5acc568f92a01abe7888adacf60ef73b7a6f8a26274c9d8b69693b28a94",
+      "observed_sha256": "c8b1f5acc568f92a01abe7888adacf60ef73b7a6f8a26274c9d8b69693b28a94",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\34_phase_c_final_evaluation_preflight.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "4bc5f6a5290d1d4b6101c2956683de3be4cdf286b13ce761cffc2df4ed4cceab",
+      "observed_sha256": "4bc5f6a5290d1d4b6101c2956683de3be4cdf286b13ce761cffc2df4ed4cceab",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\35_run_phase_c_final_evaluation.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "observed_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_candidate_registry.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "observed_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_implementation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "observed_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+      "observed_sha256": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_reconstruction_protocol.md",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "observed_sha256": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_candidate_registry.csv",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+      "observed_sha256": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_config.json",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+      "observed_sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_implementation_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+      "observed_sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_protocol_hashes.sha256",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+      "observed_sha256": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\29_freeze_phase_c_patient_specific_temporal_protocol.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "observed_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\raman_models.py",
+      "status": "PASS"
+    },
+    {
+      "expected_sha256": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "observed_sha256": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\raman_preprocessing.py",
+      "status": "PASS"
+    }
+  ],
+  "source_to_governing_record_bindings": [
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_split_manifest.csv",
+      "recorded_sha256": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_patient_summary.csv",
+      "recorded_sha256": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_patient_specific_temporal_modeling_protocol.md",
+      "recorded_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_inner_day_block_manifest.csv",
+      "recorded_sha256": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_metrics.json",
+      "recorded_sha256": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_patient_metrics.csv",
+      "recorded_sha256": "e43e4732638ac3f2e2398f9989084e03fd68cb9f2dc4bfdac57397f753401617",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_predictions_with_reference.csv",
+      "recorded_sha256": "8b3d8114761ad6fa0727acabf3bb514476dd9257a869e8c430415ee98024db3e",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Explicit user pin",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_evaluation_lock.sha256",
+      "recorded_sha256": "acfb84fdedda92263f20ede095348687d5322b2a0435a3984dc79b034bae1476",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Paper Source Package C1.02",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_temporal_protocol_hashes.sha256",
+      "recorded_sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Previously verified completed Paper Source Package authority",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt",
+      "recorded_sha256": "4cd3f511ff73c0baa28272f882637551bcbbebf18330fa00f36b39b1f003be8c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "Previously verified completed Paper Source Package authority",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "recorded_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\PACKAGE_SHA256SUMS.txt::00_SCOPE/SOURCE_MANIFEST.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv",
+      "recorded_sha256": "fd16692be37ae172a331ef07ea1e2a101eb005c827d55c01126b04f028edbafe",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=C1.02",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_temporal_protocol_hashes.sha256",
+      "recorded_sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Paper_Source_Packages\\Raman_Glucose_Paper_Source_v1_2026-11-02\\00_SCOPE\\SOURCE_MANIFEST.csv::id=C4.04",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_evaluation_lock.sha256",
+      "recorded_sha256": "acfb84fdedda92263f20ede095348687d5322b2a0435a3984dc79b034bae1476",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::01_raw_extracted/metadata.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\01_raw_extracted\\metadata.csv",
+      "recorded_sha256": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::02_audit/phase_c_patient_specific_temporal_modeling_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_patient_specific_temporal_modeling_protocol.md",
+      "recorded_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_report.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_evaluation_report.md",
+      "recorded_sha256": "0cde2e1665135f2fb2ce47cbb0a0c69d411a6bbbcb6bb8a102b290619818da36",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_metrics.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_metrics.json",
+      "recorded_sha256": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_predictions_with_reference.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_final_predictions_with_reference.csv",
+      "recorded_sha256": "8b3d8114761ad6fa0727acabf3bb514476dd9257a869e8c430415ee98024db3e",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_patient_metrics.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation\\phase_c_patient_metrics.csv",
+      "recorded_sha256": "e43e4732638ac3f2e2398f9989084e03fd68cb9f2dc4bfdac57397f753401617",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation_preflight/phase_c_final_evaluation_preflight.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_final_evaluation_preflight.json",
+      "recorded_sha256": "16571198f79e7497376b172217d11148f121a275fa00ff9967655914e88067d3",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation_preflight/phase_c_final_evaluation_preflight.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_final_evaluation_preflight.md",
+      "recorded_sha256": "25ca09e297b0041bc6f6511e8722c2d9b0d281318898958377831b9565b8b2f4",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/final_evaluation_preflight/phase_c_patient_commit_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\final_evaluation_preflight\\phase_c_patient_commit_manifest.csv",
+      "recorded_sha256": "c3005d0a6f44000f4d3b07c66cd1da33239feb60204fb10f67ab7a51cae845ad",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_01/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_01\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "0d82cfcf73a9a091502b97d5f2984d9aa8499e60bcf94486e603f27019a92ef7",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_01/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_01\\patient_prediction_lock.sha256",
+      "recorded_sha256": "1f578ad79eff20c00cb09b01df6f931a052207545a517183838a6a5bed31ce67",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_02/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_02\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "cc071a472778c776271e91346676f249a8b30d3fc2914fddead1ef31db6c1861",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_02/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_02\\patient_prediction_lock.sha256",
+      "recorded_sha256": "0d052dc51e99854a97484483667ed661c2df7943efd7a87ad69f25f0732353a0",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_03/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_03\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "2df5d64e298c2fb19d0a49799ef5df068b4a77bcaf97c50790601780c998dba3",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_03/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_03\\patient_prediction_lock.sha256",
+      "recorded_sha256": "8eac6eeaf5f0c4f7215e288c4767eeedab872a364a4990e3f185642f1dc296f5",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_04/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_04\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "9fe19b3f4fbcb77836dbd30a0c7753aeee044a72c5b23d3acdac22a759e96339",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_04/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_04\\patient_prediction_lock.sha256",
+      "recorded_sha256": "78f9aafe11638c50e8a64941bacb6ab0ec262f67a60e8536125d846c10a72d14",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_05/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_05\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "96bbe4c80cd34fa392027499aa3a7525cbff0d7c2a8f78eebe20eca9a099a9bd",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_05/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_05\\patient_prediction_lock.sha256",
+      "recorded_sha256": "472f58f64a88afc5040b0058db68f0ad48c311231d1332552950ba3940e58a81",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_06/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_06\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "c2ab06d03218db8f0c324c38169555b666f9cd604d125319a767c4da5d7035f9",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_06/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_06\\patient_prediction_lock.sha256",
+      "recorded_sha256": "6d180d2d31e798093f73b38ea74ee4e416f6276334860d5f23b22f22b0b0d5ea",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_07/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_07\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "f4183cef8950e3b3fdbd93957de1bcf2ae5e1400988d6e99962877d1d5feb15f",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_07/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_07\\patient_prediction_lock.sha256",
+      "recorded_sha256": "ee9423f9666ce3aa715835daf8d940c16430593d0e33e766371fb17764afd303",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_08/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_08\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "150e494dd98a5a72387ce7c9a9e9f8dd0c1f182c2023f151473d28fec9f112c2",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_08/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_08\\patient_prediction_lock.sha256",
+      "recorded_sha256": "b46137692efca731c16c2bf4b7aeffb30eef3d06957a97b48709bfce8d1c1bdb",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_09/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_09\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "442ea781969f760430951b07d6b1769c23aa48dc1b51d7e4aa7e0f4b66c00752",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_09/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_09\\patient_prediction_lock.sha256",
+      "recorded_sha256": "bf7d408931cb8d97e01fcc4b73025a47d3a208c505d4f2bfab97ff2571c51661",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_10/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_10\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "70b5342b7b7466c3b913b96fcee25dacef687e827ec07fee4fdebbf0879e6bde",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_10/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_10\\patient_prediction_lock.sha256",
+      "recorded_sha256": "b47302743ac72408b5e44a6aa9b6b4b5962e3359ff4b739ef4846214617e17b0",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_11/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_11\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "6caa7b2407d875fb5c7ef3348a25b954ddf3f0f73c12d4afc7b9efbe08ac3a65",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_11/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_11\\patient_prediction_lock.sha256",
+      "recorded_sha256": "abb0f6eb8d7df4ae028d8434c5a6d491d8e56e2efb2aa83eeca40a1ce0303ef9",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_12/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_12\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "8bbee048ec46d081da2cd46ed9ba672535729b66a9178180640578e8ed6cb172",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_12/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_12\\patient_prediction_lock.sha256",
+      "recorded_sha256": "677c738e38afcfdb3716157372369cbc5066bd26db98f6cd0fe788c49f850a0a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_13/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_13\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "d456dc4ee4f21f8bf996ebca3eabdd635588794cc87bca3745a14c7aaf1dc463",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_13/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_13\\patient_prediction_lock.sha256",
+      "recorded_sha256": "fb6d12d3b98f5122123223b2528e737bd729ae41e642a50ace6b6ff8fd066e27",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_14/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_14\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "9f69cc44efb4eb74c6119151971a98e787b9c5a1050b0e07f723978d5a6e1be1",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_14/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_14\\patient_prediction_lock.sha256",
+      "recorded_sha256": "798afbc91cf2b9b9e55f5c25c36d70ae504d1c56c41fb06bcb3a5f3b003c8632",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_15/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_15\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "589da4caf18c5f74ede0f4682fe6d6edfa5093cee82ea43ac635df9a0ac16197",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_15/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_15\\patient_prediction_lock.sha256",
+      "recorded_sha256": "c89c3a7a4667ed2e52c46bd4715367c62079685f4551ae7056b502e8dc21026f",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_16/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_16\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "a5a7cdea177e015b1ea030bf67481639e0bae8623d2e32988e8eb6e44f067dc7",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_16/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_16\\patient_prediction_lock.sha256",
+      "recorded_sha256": "562112707dddc55cb138b3b993c43f597484f17b9469a52c73ebe75ce9a1c951",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_17/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_17\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "d3ab1568556b9ac455eeb9ff6a14e9c6f8a6f55912875a9fd5a6d396168feb2c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_17/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_17\\patient_prediction_lock.sha256",
+      "recorded_sha256": "5137023f21f509d9905269315bdfaef47ff831b184d78b516c764dfca87de22d",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_19/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_19\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "78353b822e275fc6a0014bcf1dd9e57653a2648c0b529d23460c6a0ef0dbbe10",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_19/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_19\\patient_prediction_lock.sha256",
+      "recorded_sha256": "785a236fdec234e8f03d8c94fde07d87d04009193f76a191b8ec4239f4450c80",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_20/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_20\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "82ae28e262deee4c209b239b7d3c8a05777b385cba89bb950fef9dc06d434c88",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_20/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_20\\patient_prediction_lock.sha256",
+      "recorded_sha256": "89b70740b2b148c83e834eaedd30fa4c1e40b5e1cb385c0d1c099bcbca6e1a51",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_21/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_21\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "9d8c583e9b5e0dd6c910eae3bcdc0603aff59721d8cb93fe0de20febc298a258",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_21/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_21\\patient_prediction_lock.sha256",
+      "recorded_sha256": "83623a62d82caa399bcad6ff6b363fbb49cdfe15f924be69eb4e7a3fbf90da7d",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_22/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_22\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "25e8373050f870d953cf25270d50d5f4970c7165b8ce07dda842e0845da8427f",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_22/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_22\\patient_prediction_lock.sha256",
+      "recorded_sha256": "ed742a52ecc1bc8ceb6dca38f0714234a475df1ef68dc199c38f232987c696ff",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_23/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_23\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "9375f2cd303af617fdbb9c78e2bc3a3464f52f0ec69f7fcbea63f84418998b4a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_23/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_23\\patient_prediction_lock.sha256",
+      "recorded_sha256": "e365f2fa53b2a1b2e0a7130b69014f92db8f8dfeab76f3f42bf9625e024b8e06",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_24/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_24\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "b383782c0104ccaf7dc88fa97e4297b63a9fc27a40e29a3f34969eb424be977b",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_24/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_24\\patient_prediction_lock.sha256",
+      "recorded_sha256": "3084bb076f2c9ce9337de3fa5203192184610ce7789806ab298ce61345bf6706",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_25/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_25\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "6574dfd6db39df60a691f02374019c450d3b62573866f63a6e9da343c3167f04",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_25/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_25\\patient_prediction_lock.sha256",
+      "recorded_sha256": "5490b030b2e8f49390c4553537cf4887528c926859286f5497c5f334be992b4a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_26/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_26\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "82f654f3adbe5a5b19bd014f15543fd2602fd0d4c38e88a28b1bf971c3158300",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_26/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_26\\patient_prediction_lock.sha256",
+      "recorded_sha256": "310231db027ac05e78d26ea67dbef44d93e4e7b60d0f4f251df872235d96b600",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_27/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_27\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "2b890163937c931a664ed2ac0a2ab9e256e3c0dbdb79d33aadd4b1110fe6bcfa",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_27/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_27\\patient_prediction_lock.sha256",
+      "recorded_sha256": "ecc64dd78a661cc7ffe161a8b29f58de5b88c644aac84eb50f64d80e42e79c0d",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_28/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_28\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "3fcb68a228e65634147b44638575a981a48e4f49e387477b600b245a736fc60c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_28/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_28\\patient_prediction_lock.sha256",
+      "recorded_sha256": "4be494da8a1cf07d6001c477532314743d25ef877455e5a866caff1bcf4d4e04",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_30/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_30\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "617d0e8964b9e9391c4eac3d6e8e095bf54403a758179320e067c13678aac118",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_30/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_30\\patient_prediction_lock.sha256",
+      "recorded_sha256": "e50d58f4151a73bfe34f3d80c91cde3099b11f5919fb4ea78647f3382dd3880c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_31/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_31\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "a35ad99316a5c21600b06d6ed35adeae552d43b2b0bf35a59cc580a72ae58e82",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_31/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_31\\patient_prediction_lock.sha256",
+      "recorded_sha256": "0584eb82c6b0d3a16bc52e659a7244cd1e662541752ede075c794527f0ea395a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_32/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_32\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "fc6b0a542ec4aba1d65369c2c728382ce68ed8047603c73ffbac2c6a8f104d41",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_32/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_32\\patient_prediction_lock.sha256",
+      "recorded_sha256": "10377866abd7b3f3e33b96451b329c3e0726c463cc466ecce281e1d0dd267710",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_33/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_33\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "23db81bedcecc52e08d444b3a75a399ec0ef11362ec5dcc71421aca18830cdfe",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_33/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_33\\patient_prediction_lock.sha256",
+      "recorded_sha256": "58db632fcdbfdcf48fba0fac27ad26b6479c71bff844de59aec0b6d1ac9e004a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_34/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_34\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "9b2fcffc0245e42d7215ce06ab44607b8db6ed5383be043ec33fdf40055cbad9",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_34/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_34\\patient_prediction_lock.sha256",
+      "recorded_sha256": "46df8f4abf2724c8c699fb766a02350f9c12bc91a4edd0cda551154903b3ed1c",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_35/final_predictions_unreferenced.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_35\\final_predictions_unreferenced.csv",
+      "recorded_sha256": "72b7bf6fdfb3c3959ba69586edbfc74495b5a1e1f2b4c341286ec92fa20014e5",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::05_modeling/phase_c_patient_specific_temporal/runtime/patient_35/patient_prediction_lock.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\05_modeling\\phase_c_patient_specific_temporal\\runtime\\patient_35\\patient_prediction_lock.sha256",
+      "recorded_sha256": "cb879bf6d94b9ecefd68900ccc0bd0dec4754b18ecdeac928c6d0fbe98acac93",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::08_code/34_phase_c_final_evaluation_preflight.py",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\34_phase_c_final_evaluation_preflight.py",
+      "recorded_sha256": "c8b1f5acc568f92a01abe7888adacf60ef73b7a6f8a26274c9d8b69693b28a94",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_evaluation_lock.sha256::08_code/35_run_phase_c_final_evaluation.py",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\35_run_phase_c_final_evaluation.py",
+      "recorded_sha256": "4bc5f6a5290d1d4b6101c2956683de3be4cdf286b13ce761cffc2df4ed4cceab",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/model_candidate_registry.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_candidate_registry.csv",
+      "recorded_sha256": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/model_implementation_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_implementation_hashes.sha256",
+      "recorded_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/model_protocol_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\model_protocol_hashes.sha256",
+      "recorded_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/original_style_candidate_patient_summary.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_patient_summary.csv",
+      "recorded_sha256": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/original_style_candidate_split_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_candidate_split_manifest.csv",
+      "recorded_sha256": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/original_style_reconstruction_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\original_style_reconstruction_protocol.md",
+      "recorded_sha256": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/phase_c_inner_day_block_manifest.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_inner_day_block_manifest.csv",
+      "recorded_sha256": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/phase_c_patient_specific_temporal_modeling_protocol.md",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_patient_specific_temporal_modeling_protocol.md",
+      "recorded_sha256": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/preprocessing_candidate_registry.csv",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_candidate_registry.csv",
+      "recorded_sha256": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/preprocessing_config.json",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_config.json",
+      "recorded_sha256": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/preprocessing_implementation_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_implementation_hashes.sha256",
+      "recorded_sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::02_audit/preprocessing_protocol_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\preprocessing_protocol_hashes.sha256",
+      "recorded_sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\29_freeze_phase_c_patient_specific_temporal_protocol.py",
+      "recorded_sha256": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::08_code/raman_models.py",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\raman_models.py",
+      "recorded_sha256": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "02_audit/phase_c_temporal_protocol_hashes.sha256::08_code/raman_preprocessing.py",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\raman_preprocessing.py",
+      "recorded_sha256": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "status": "PASS"
+    },
+    {
+      "governing_record_locator": "05_modeling/phase_c_patient_specific_temporal/runtime/patient_01/patient_prediction_lock.sha256::02_audit/phase_c_temporal_protocol_hashes.sha256",
+      "path": "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\02_audit\\phase_c_temporal_protocol_hashes.sha256",
+      "recorded_sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+      "status": "PASS"
+    }
+  ],
+  "status": "SOURCES_FROZEN_BEFORE_BASELINE_CALCULATION"
+}

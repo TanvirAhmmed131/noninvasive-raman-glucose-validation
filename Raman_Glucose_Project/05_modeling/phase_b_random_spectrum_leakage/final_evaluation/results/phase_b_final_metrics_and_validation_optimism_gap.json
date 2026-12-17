@@ -1,0 +1,86 @@
+{
+  "additional_metrics_calculated": false,
+  "bootstrap": {
+    "invalid_replicates_discarded_or_redrawn": false,
+    "paired_phase_a_phase_b_draws": true,
+    "quantile_method": "linear",
+    "replicates": 10000,
+    "seed": 20260804,
+    "unit": "PATIENT"
+  },
+  "n_patients": 35,
+  "n_spectra": 4341,
+  "phase_a_verbatim": {
+    "mean_patient_bias": {
+      "ci_95_percentile_mmol_L": {
+        "lower": -1.2367031504291106,
+        "upper": 0.2571283016580346
+      },
+      "point_estimate_mmol_L": -0.4821647190065892
+    },
+    "pb_mae": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 3.1342941877389054,
+        "upper": 3.791128818196817
+      },
+      "point_estimate_mmol_L": 3.4515890927376183
+    },
+    "pb_rmse": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 4.000545773352847,
+        "upper": 4.860323004764722
+      },
+      "definition": "sqrt(mean of patient MSE values); not mean patient RMSE",
+      "point_estimate_mmol_L": 4.430578182248001
+    },
+    "pooled_mae_mmol_L": 3.4393373676431707,
+    "pooled_rmse_mmol_L": 4.406461936392549
+  },
+  "phase_b": {
+    "mean_patient_bias": {
+      "ci_95_percentile_mmol_L": {
+        "lower": -0.1413270054905143,
+        "upper": 0.13090773980993817
+      },
+      "point_estimate_mmol_L": -0.011426415060929661
+    },
+    "pb_mae": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 2.190009105376268,
+        "upper": 2.464800221701025
+      },
+      "point_estimate_mmol_L": 2.322708839210933
+    },
+    "pb_rmse": {
+      "ci_95_percentile_mmol_L": {
+        "lower": 2.8663985328789083,
+        "upper": 3.2224005688611945
+      },
+      "definition": "sqrt(mean of patient MSE values); not mean patient RMSE",
+      "point_estimate_mmol_L": 3.0410882870698015
+    },
+    "pooled_mae_mmol_L": 2.3109535303564113,
+    "pooled_rmse_mmol_L": 3.0216213054177685
+  },
+  "pooled_metric_ci_authorized": false,
+  "scientific_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "secondary_bias_difference_ci_authorized": false,
+  "secondary_bias_difference_mmol_L": -0.4707383039456595,
+  "validation_optimism_gap": {
+    "gap_mae": {
+      "paired_ci_95_percentile_mmol_L": {
+        "lower": 0.8514306094836461,
+        "upper": 1.4335569662823646
+      },
+      "point_estimate_mmol_L": 1.128880253526685
+    },
+    "gap_rmse": {
+      "paired_ci_95_percentile_mmol_L": {
+        "lower": 1.0316225836381392,
+        "upper": 1.764106488117472
+      },
+      "point_estimate_mmol_L": 1.3894898951781998
+    },
+    "sign": "PHASE_A_MINUS_PHASE_B"
+  }
+}

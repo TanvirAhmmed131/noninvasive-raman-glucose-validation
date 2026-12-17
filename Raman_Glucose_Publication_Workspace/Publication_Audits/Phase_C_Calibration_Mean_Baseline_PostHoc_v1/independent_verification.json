@@ -1,0 +1,634 @@
+{
+  "all_authenticated_sources_unchanged": true,
+  "atol": 1e-12,
+  "baseline_patient_maximum_absolute_differences": {
+    "mae_mmol_L": 8.881784197001252e-16,
+    "mse_mmol2_L2": 7.105427357601002e-15
+  },
+  "completed_at_utc": "2026-11-05T11:35:42.959391+00:00",
+  "counters": {
+    "cross_phase_contrasts": 0,
+    "final_validation_references_materialized": 666,
+    "final_verification_additional_dummy_fits": 0,
+    "new_bootstrap_or_intervals": 0,
+    "original_confidence_intervals_recalculated": 0,
+    "original_experiment_scripts_executed": 0,
+    "original_headline_endpoint_checks": 2,
+    "original_models_fitted_or_refitted": 0,
+    "original_patient_mae_mse_verification_rows": 33,
+    "p_values_or_correlations_or_r_squared": 0,
+    "patient_win_counts": 0,
+    "prelock_dummy_placeholder_fits": 33,
+    "preprocessing_or_model_selection": 0
+  },
+  "environment": {
+    "bytecode_disabled": true,
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2"
+  },
+  "execution_binding": {
+    "argv": [
+      "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_C_Calibration_Mean_Baseline_PostHoc_v1\\verify_baseline.py",
+      "--final",
+      "--authorized-run-sha256",
+      "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04",
+      "--authorized-verifier-sha256",
+      "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4",
+      "--authorized-protocol-sha256",
+      "65c63caccf2da370f9ecbbbaa36232303b4b947a6b9ceda717c22abcbc228647",
+      "--authorized-manifest-sha256",
+      "850cb6d41af1ebcd7563d7cbcd8b789ee0ebb0b0f0c242897607267d4ac4bc1b"
+    ],
+    "source_sha256": "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4"
+  },
+  "existing_publication_files_modified": 0,
+  "historical_blinding_restored": false,
+  "independent_baseline_headlines": {
+    "pb_mae_mmol_L": 2.980788469445182,
+    "pb_rmse_mmol_L": 3.8589483850222552
+  },
+  "independent_evaluation_method": "Separate process, Python scalar errors and math.fsum; no primary arithmetic functions imported.",
+  "independent_prelock_evidence": {
+    "atol": 1e-12,
+    "calibration_targets_materialized": 3279,
+    "constants_verified": 33,
+    "created_at_utc": "2026-11-05T11:35:27.587568+00:00",
+    "environment": {
+      "bytecode_disabled": true,
+      "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "python": "3.10.11",
+      "scikit_learn": "1.7.2"
+    },
+    "execution_binding": {
+      "argv": [
+        "C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Publication_Workspace\\Publication_Audits\\Phase_C_Calibration_Mean_Baseline_PostHoc_v1\\verify_baseline.py",
+        "--prelock",
+        "--authorized-run-sha256",
+        "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04",
+        "--authorized-verifier-sha256",
+        "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4",
+        "--authorized-protocol-sha256",
+        "65c63caccf2da370f9ecbbbaa36232303b4b947a6b9ceda717c22abcbc228647",
+        "--authorized-manifest-sha256",
+        "850cb6d41af1ebcd7563d7cbcd8b789ee0ebb0b0f0c242897607267d4ac4bc1b"
+      ],
+      "run_source_sha256": "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04"
+    },
+    "implementation": "Separate process; independent membership reconciliation; sklearn DummyRegressor on zero placeholder features.",
+    "middle_or_ineligible_targets_materialized": 0,
+    "original_models_fitted": 0,
+    "original_performance_records_parsed": 0,
+    "patient_checks": [
+      {
+        "calibration_identity_sha256": "37ef0fc80d7c251a29815256679f5fe8219d2a8e8e3c8408c45cb7687a946d82",
+        "calibration_spectra": 97,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 1,
+        "sklearn_dummy_constant_mmol_L": 11.345950879469598,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "a34f9bec4e2d809dc2fa1a6f3c8611456390290002719510bf3e3efe7ce0b9f7",
+        "calibration_spectra": 190,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 2,
+        "sklearn_dummy_constant_mmol_L": 9.468025068069187,
+        "status": "PASS",
+        "validation_spectra": 38
+      },
+      {
+        "calibration_identity_sha256": "d914d8fe8bdc460b5748b7da4f30268c6b7bf99250346b8314defeb80e79df84",
+        "calibration_spectra": 96,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 3,
+        "sklearn_dummy_constant_mmol_L": 6.6222610294117645,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "930d098f5c2857b4a69bbcb00d95c7fdd663c90935c5ddfd7f17e48015b3c30f",
+        "calibration_spectra": 101,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 4,
+        "sklearn_dummy_constant_mmol_L": 8.499926723441575,
+        "status": "PASS",
+        "validation_spectra": 17
+      },
+      {
+        "calibration_identity_sha256": "875c06457f58d0a3f3a84f194637b891c67c62ee19acbe2e9251b7e55fbbd1d5",
+        "calibration_spectra": 93,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 5,
+        "sklearn_dummy_constant_mmol_L": 7.482773243693759,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "bb92c51cdf2f0ceb3208c4b17e7022dff93a62f8e41b5af35f9527b604f631e1",
+        "calibration_spectra": 95,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 6,
+        "sklearn_dummy_constant_mmol_L": 10.039287866208348,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "449c7789feb64da6e551cad26a163025f00cc36236b06f3fd2eb3821b908228e",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 7,
+        "sklearn_dummy_constant_mmol_L": 8.437933520380328,
+        "status": "PASS",
+        "validation_spectra": 23
+      },
+      {
+        "calibration_identity_sha256": "f5dd7b60a7c31ca24f726ea7e29fc9e114947a158d84c446a53787c62146bd71",
+        "calibration_spectra": 98,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 8,
+        "sklearn_dummy_constant_mmol_L": 11.352721088435375,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "a7209bcea5888a9d0588b9728d638a689e0290815c88abd2c68ae822dca80e56",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 9,
+        "sklearn_dummy_constant_mmol_L": 13.235309017223909,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "8b9ccbd25496f105fd82b701f547bdb7229008310b2e7f0390d31721d8f965dd",
+        "calibration_spectra": 97,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 10,
+        "sklearn_dummy_constant_mmol_L": 8.088501026464945,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "c74de0dd7b7027d18e7d1a5b3911cbbda2615cb173419243db8ec8fa9ea97e78",
+        "calibration_spectra": 100,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 11,
+        "sklearn_dummy_constant_mmol_L": 8.427342490842491,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "e3376e74ce85ab904050e4b288d9a67a9c421b7a4eb7befdf509ebbcd1a3a62d",
+        "calibration_spectra": 98,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 12,
+        "sklearn_dummy_constant_mmol_L": 7.895323146241514,
+        "status": "PASS",
+        "validation_spectra": 14
+      },
+      {
+        "calibration_identity_sha256": "5aa2839c0241920f9da60a5b08f0db657304ef80882ef0382d75c4e447961f6a",
+        "calibration_spectra": 88,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 13,
+        "sklearn_dummy_constant_mmol_L": 9.554047203196774,
+        "status": "PASS",
+        "validation_spectra": 17
+      },
+      {
+        "calibration_identity_sha256": "fc62d8ed226f2f445dda129404b88347b82c282181d354595e9fbb41c11101fe",
+        "calibration_spectra": 98,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 14,
+        "sklearn_dummy_constant_mmol_L": 11.921510862586794,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "afc0e99e9a42a3ddfa2f43a075634e58211f6b0144561567b45cfc7768f7a22a",
+        "calibration_spectra": 98,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 15,
+        "sklearn_dummy_constant_mmol_L": 10.108344491642812,
+        "status": "PASS",
+        "validation_spectra": 19
+      },
+      {
+        "calibration_identity_sha256": "c886f5e43ae4803101868fe15555d7c2a17024414c3fdba28c7826ab3786e5b8",
+        "calibration_spectra": 174,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 16,
+        "sklearn_dummy_constant_mmol_L": 12.646650221820103,
+        "status": "PASS",
+        "validation_spectra": 39
+      },
+      {
+        "calibration_identity_sha256": "1ce06970ffb78310f48f9fb0f4733390af7e607ca6331eaef1a635f1aeb403f0",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 17,
+        "sklearn_dummy_constant_mmol_L": 9.093704670902731,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "c1acf3a61aabed850e1cb01f5d5b9a164c8ec224accfb55fce0b33bf4dc52e11",
+        "calibration_spectra": 92,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 19,
+        "sklearn_dummy_constant_mmol_L": 9.26978314972127,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "be40c1e31570ce6f52ebb0161969abb50f7dd47e8b15fb37f829c9c0a61d9290",
+        "calibration_spectra": 91,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 20,
+        "sklearn_dummy_constant_mmol_L": 9.374327051434408,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "bb60eaa732c28c1a6012ebe1d16dd75cf2170910ba8f2498831f2beec612a807",
+        "calibration_spectra": 90,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 21,
+        "sklearn_dummy_constant_mmol_L": 8.241707803023457,
+        "status": "PASS",
+        "validation_spectra": 16
+      },
+      {
+        "calibration_identity_sha256": "028c919f6f8e6681b533ae9d6882e45209ba9579519fe82e8440bcf0e8ca7ac3",
+        "calibration_spectra": 92,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 22,
+        "sklearn_dummy_constant_mmol_L": 7.514161380689476,
+        "status": "PASS",
+        "validation_spectra": 19
+      },
+      {
+        "calibration_identity_sha256": "473a036e42e18ffa795a82948eb3204d0346bb72fc9c6c234c5a17201f5de206",
+        "calibration_spectra": 98,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 23,
+        "sklearn_dummy_constant_mmol_L": 8.751500124822341,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "96954d3c8735a7c06150a86e851e2559bf85b48362339e31252dd97878bd0ec8",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 24,
+        "sklearn_dummy_constant_mmol_L": 15.708503346172344,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "d44eeea42f244de955229a5dafac82a8f577c08d516a863a01348913daa355c3",
+        "calibration_spectra": 95,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 25,
+        "sklearn_dummy_constant_mmol_L": 11.34688099559243,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "f07d07a8ab1a7682931ebb5d6203a940b334c1468f38d7e8a6ad3d21d6634e6b",
+        "calibration_spectra": 100,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 26,
+        "sklearn_dummy_constant_mmol_L": 11.557707610810242,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "27f1854ccd75817f848b0158ef656d4ae7cb0ba2e23738298d82e904fbfb2803",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 27,
+        "sklearn_dummy_constant_mmol_L": 11.630283484304481,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "0f4ec889195e7757a667b9881c6df614b321e7c708c8784155bb0bc131de85ff",
+        "calibration_spectra": 67,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 28,
+        "sklearn_dummy_constant_mmol_L": 11.223880597014926,
+        "status": "PASS",
+        "validation_spectra": 11
+      },
+      {
+        "calibration_identity_sha256": "06f88818e3cf54bf77356b0b6571fe8a03ea3ac419a45f2c44670c9125784250",
+        "calibration_spectra": 99,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 30,
+        "sklearn_dummy_constant_mmol_L": 7.400827539463903,
+        "status": "PASS",
+        "validation_spectra": 19
+      },
+      {
+        "calibration_identity_sha256": "87d5d0067e3ce3b7d5a0085862171262c99e5bbc86ff4a3b5d44ddbfe3dc3ef5",
+        "calibration_spectra": 94,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 31,
+        "sklearn_dummy_constant_mmol_L": 7.895893746700598,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "d92e4b250cabf140ae66286d4277608c47b88c25efd38e71ba051c6d2e5dbff7",
+        "calibration_spectra": 86,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 32,
+        "sklearn_dummy_constant_mmol_L": 9.145928952275334,
+        "status": "PASS",
+        "validation_spectra": 17
+      },
+      {
+        "calibration_identity_sha256": "82fbef6272dd871f043dfa267b21474c6bd20ca64bb280d353c1dfb573fb0874",
+        "calibration_spectra": 93,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 33,
+        "sklearn_dummy_constant_mmol_L": 10.283084371879438,
+        "status": "PASS",
+        "validation_spectra": 18
+      },
+      {
+        "calibration_identity_sha256": "fca075315ba36b01a528d3e61d65849c73534306c208970376cd83f19cf8a68b",
+        "calibration_spectra": 97,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 34,
+        "sklearn_dummy_constant_mmol_L": 7.539588088166093,
+        "status": "PASS",
+        "validation_spectra": 20
+      },
+      {
+        "calibration_identity_sha256": "a40140250c9f08306f867fce5e0a08c7b45364544e108568b727a69879aef23d",
+        "calibration_spectra": 92,
+        "maximum_prediction_absolute_difference_mmol_L": 0.0,
+        "patient_id": 35,
+        "sklearn_dummy_constant_mmol_L": 8.127046208519056,
+        "status": "PASS",
+        "validation_spectra": 19
+      }
+    ],
+    "performance_calculations": 0,
+    "placeholder_dummy_constant_fits": 33,
+    "prediction_file_sha256": "52c31fc1a5dd0d6699f24310c8f0626d0d3d098a4bc007ce0f1c59c480fc00a3",
+    "predictions_verified": 666,
+    "preprocessing_operations": 0,
+    "role_counts": {
+      "calibration": 3279,
+      "ineligible_insufficient_days": 231,
+      "unassigned_middle": 165,
+      "validation": 666
+    },
+    "rtol": 0,
+    "scientific_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+    "source_verifier_sha256": "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4",
+    "status": "PRELOCK_PASS",
+    "validation_target_values_materialized": 0
+  },
+  "integrity_limits": [
+    "Hashes establish byte integrity/bindings for consulted sources, not validity of unrerun original model internals.",
+    "This new calculation is post-hoc; locking does not recreate historical blinding.",
+    "Original confidence intervals were not reproduced; no new inferential claim is authorized.",
+    "Only a valid final results lock and exact twelve-file membership certify completion."
+  ],
+  "original_files_modified": 0,
+  "original_headline_reproduction": {
+    "pb_mae_mmol_L": 2.5060477729346413,
+    "pb_rmse_mmol_L": 3.4286989736043036
+  },
+  "original_patient_reproduction_maximum_absolute_differences": {
+    "mae_mmol_L": 8.881784197001252e-16,
+    "mse_mmol2_L2": 3.552713678800501e-15
+  },
+  "per_patient_checks": [
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 1
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 38,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 2
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 3
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 17,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 4
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 5
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 6
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 23,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 7
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 8
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 9
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 10
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 11
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 14,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 12
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 17,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 13
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 14
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 19,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 15
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 39,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 16
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 17
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 19
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 20
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 16,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 21
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 19,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 22
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 23
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 24
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 25
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 26
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 27
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 11,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 28
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 19,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 30
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 31
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 17,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 32
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 18,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 33
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 20,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 34
+    },
+    {
+      "baseline_mae_mse_check": "PASS",
+      "n_validation_spectra": 19,
+      "original_mae_mse_reproduction_check": "PASS",
+      "patient_id": 35
+    }
+  ],
+  "post_hoc": true,
+  "primary_payload_sha256_before_final_verification": {
+    "baseline_comparison.json": "0b9cf872b144ff25b819a11667eae924610dfe21988f3b3b1adf374340df3e6b",
+    "baseline_patient_metrics.csv": "ac3f7ed3d185a18758947798992465f2f4d3b367b32ce9230b462698e957db7e",
+    "baseline_prediction_lock.sha256": "6a039fbc110a57382553d91cbeed04cd6035d3387b707efd214360bab2e9402e",
+    "baseline_predictions_reference_free.csv": "52c31fc1a5dd0d6699f24310c8f0626d0d3d098a4bc007ce0f1c59c480fc00a3",
+    "protocol.md": "65c63caccf2da370f9ecbbbaa36232303b4b947a6b9ceda717c22abcbc228647",
+    "protocol_hashes.sha256": "e75ce6a8f9841dad9f7178c5027b185b24be2edca3d681547cfa376aed1ea722",
+    "run_baseline.py": "6fcbea65d590288071bb1ee2f59c21c7979bf0539afbeb7e468beb2ae2bb7f04",
+    "source_manifest.json": "850cb6d41af1ebcd7563d7cbcd8b789ee0ebb0b0f0c242897607267d4ac4bc1b",
+    "verify_baseline.py": "efd60d4750e7b4ea17c4acb297c435299c0e4ab352cd7b335ffab38a8ba4e9e4"
+  },
+  "rtol": 0,
+  "scientific_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+  "source_manifest_sha256": "850cb6d41af1ebcd7563d7cbcd8b789ee0ebb0b0f0c242897607267d4ac4bc1b",
+  "status": "COMPLETE_AND_LOCKED",
+  "unique_authenticated_source_files": 95
+}

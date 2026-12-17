@@ -1,0 +1,1217 @@
+{
+  "architecture": {
+    "adapter_contract": {
+      "model_fit_has_free_standing_y": false,
+      "model_fit_parameters": [
+        "self",
+        "X_train",
+        "spectrum_ids",
+        "source_rows",
+        "patient_ids",
+        "feature_binding",
+        "target_binding"
+      ],
+      "preprocessor_binding_parameters": [
+        "self",
+        "X_raw",
+        "spectrum_ids",
+        "source_rows",
+        "patient_ids"
+      ],
+      "preprocessor_fit_parameters": [
+        "self",
+        "X_train",
+        "spectrum_ids",
+        "source_rows",
+        "patient_ids"
+      ],
+      "target_binding_loader_callable": true
+    },
+    "checkpoint": {
+      "atomic_write_round_trip": true,
+      "candidate_digest_deterministic_under_metric_order": true,
+      "candidate_digest_rejects_mutation": true,
+      "checkpoint_key": [
+        "outer_fold",
+        "inner_fold",
+        "joint_candidate_id"
+      ]
+    },
+    "commands": {
+      "all_folds_command_available": false,
+      "new_outer_fold": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\25_run_phase_b_random_spectrum_leakage.py --outer-fold <1..5>",
+      "preflight": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\25_run_phase_b_random_spectrum_leakage.py --preflight",
+      "resume_outer_fold": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe C:\\Users\\admin\\Desktop\\Study\\Raman_Glucose_Project\\08_code\\25_run_phase_b_random_spectrum_leakage.py --outer-fold <1..5> --resume"
+    },
+    "prediction_columns": [
+      "spectrum_id",
+      "source_row",
+      "patient_id",
+      "outer_fold",
+      "selected_joint_candidate_id",
+      "selected_pipeline_id",
+      "selected_model_config_id",
+      "prediction_glucose_mmol_L",
+      "prediction_order",
+      "preprocessing_state_hash",
+      "model_state_hash"
+    ]
+  },
+  "candidates": {
+    "inner_fits_per_outer_fold": 516,
+    "joint_candidates": 129,
+    "model_configurations": 33,
+    "preprocessing_pipelines": 4,
+    "selected_development_refits_per_outer_fold": 1,
+    "selection_function_executed_in_preflight": false,
+    "selection_function_source_sha256": "fa5378f014a2a9b689dbf1bf70665a25e7a359ab84524a96f2be34fb6259547d",
+    "selection_tolerance": 1e-12,
+    "total_model_fitting_attempts_per_completed_outer_fold": 517
+  },
+  "check_summary": {
+    "failed": 0,
+    "passed": 42,
+    "total": 42
+  },
+  "checks": [
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md",
+      "details": "",
+      "expected": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "observed": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "observed": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/inner_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "observed": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/split_balance_report.md",
+      "details": "",
+      "expected": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "observed": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_split_audit.json",
+      "details": "",
+      "expected": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "observed": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256",
+      "details": "",
+      "expected": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "observed": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 02_audit/preprocessing_candidate_registry.csv",
+      "details": "",
+      "expected": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "observed": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 02_audit/model_candidate_registry.csv",
+      "details": "",
+      "expected": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "observed": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 02_audit/joint_preprocessing_model_registry.csv",
+      "details": "",
+      "expected": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "observed": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 01_raw_extracted/metadata.csv",
+      "details": "",
+      "expected": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "observed": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 01_raw_extracted/spectra.npy",
+      "details": "",
+      "expected": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "observed": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 01_raw_extracted/raman_axis.npy",
+      "details": "",
+      "expected": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "observed": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/raman_preprocessing.py",
+      "details": "",
+      "expected": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "observed": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/raman_models.py",
+      "details": "",
+      "expected": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "observed": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/23_run_phase_b_random_spectrum_leakage.py",
+      "details": "",
+      "expected": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "observed": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 02_audit/phase_b_implementation_contract_amendment_01.md",
+      "details": "",
+      "expected": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+      "observed": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/phase_b_preprocessing_adapter.py",
+      "details": "",
+      "expected": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7",
+      "observed": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/phase_b_model_adapter.py",
+      "details": "",
+      "expected": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+      "observed": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 08_code/24_validate_phase_b_compatibility.py",
+      "details": "",
+      "expected": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+      "observed": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_implementation_compatibility_audit.json",
+      "details": "",
+      "expected": "91f4a41674d474f3dcc9a5a0e1de242988240e219dbdb47c3603b9956a1513ad",
+      "observed": "91f4a41674d474f3dcc9a5a0e1de242988240e219dbdb47c3603b9956a1513ad",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 02_audit/phase_b_implementation_compatibility_hashes.sha256",
+      "details": "",
+      "expected": "e2b526d7ecca13b6ec17987237d214dd50a42efc0de91c7aea127c84aa73dbc9",
+      "observed": "e2b526d7ecca13b6ec17987237d214dd50a42efc0de91c7aea127c84aa73dbc9",
+      "status": "PASS"
+    },
+    {
+      "category": "governance hashes",
+      "check": "SHA-256 05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json",
+      "details": "",
+      "expected": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "observed": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "status": "PASS"
+    },
+    {
+      "category": "split governance",
+      "check": "Phase B split sidecar exact members and hashes",
+      "details": "",
+      "expected": {
+        "inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+        "outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+        "phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8"
+      },
+      "observed": {
+        "inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+        "outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+        "phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "compatibility governance",
+      "check": "compatibility sidecar exact five members and hashes",
+      "details": "",
+      "expected": {
+        "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_implementation_compatibility_audit.json": "91f4a41674d474f3dcc9a5a0e1de242988240e219dbdb47c3603b9956a1513ad",
+        "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+        "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+        "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+      },
+      "observed": {
+        "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+        "05_modeling/phase_b_random_spectrum_leakage/phase_b_implementation_compatibility_audit.json": "91f4a41674d474f3dcc9a5a0e1de242988240e219dbdb47c3603b9956a1513ad",
+        "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+        "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+        "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "compatibility governance",
+      "check": "compatibility audit passed exact frozen contract",
+      "details": "",
+      "expected": {
+        "binding_tests": "PASS",
+        "checks_failed": 0,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "frozen_provenance_unchanged": true,
+        "inner_contracts_checked": 20,
+        "known_failures_preserved": true,
+        "models_checked": 33,
+        "numerical_operations_changed": false,
+        "outer_contracts_checked": 5,
+        "phase_a_model_modified": false,
+        "phase_a_preprocessing_modified": false,
+        "pipelines_checked": 4,
+        "real_metadata_glucose_materialized": false,
+        "real_outer_test_glucose_loaded": false,
+        "sealed_target_binding": true,
+        "status": "PASS",
+        "unauthorized_rejection": true
+      },
+      "observed": {
+        "binding_tests": "PASS",
+        "checks_failed": 0,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "frozen_provenance_unchanged": true,
+        "inner_contracts_checked": 20,
+        "known_failures_preserved": true,
+        "models_checked": 33,
+        "numerical_operations_changed": false,
+        "outer_contracts_checked": 5,
+        "phase_a_model_modified": false,
+        "phase_a_preprocessing_modified": false,
+        "pipelines_checked": 4,
+        "real_metadata_glucose_materialized": false,
+        "real_outer_test_glucose_loaded": false,
+        "sealed_target_binding": true,
+        "status": "PASS",
+        "unauthorized_rejection": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "split governance",
+      "check": "frozen Phase B split audit remains PASSED",
+      "details": "",
+      "expected": {
+        "checks": 39,
+        "result": "PASSED"
+      },
+      "observed": {
+        "checks": 39,
+        "result": "PASSED"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "4,341 spectra, 35 patients, and 940-variable raw arrays",
+      "details": "",
+      "expected": {
+        "patients": 35,
+        "spectra": 4341,
+        "variables": 940
+      },
+      "observed": {
+        "patients": 35,
+        "spectra": 4341,
+        "variables": 940
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "split design",
+      "check": "spectrum-level stratification labels and seeds remain frozen",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer splits",
+      "check": "five exact outer folds with intentional patient overlap and zero spectrum overlap",
+      "details": "",
+      "expected": true,
+      "observed": [
+        {
+          "development_patients": 35,
+          "development_spectra": 3472,
+          "outer_fold": 1,
+          "patient_overlap": 35,
+          "spectrum_overlap": 0,
+          "status": "PASS",
+          "test_patients": 35,
+          "test_spectra": 869
+        },
+        {
+          "development_patients": 35,
+          "development_spectra": 3473,
+          "outer_fold": 2,
+          "patient_overlap": 35,
+          "spectrum_overlap": 0,
+          "status": "PASS",
+          "test_patients": 35,
+          "test_spectra": 868
+        },
+        {
+          "development_patients": 35,
+          "development_spectra": 3473,
+          "outer_fold": 3,
+          "patient_overlap": 35,
+          "spectrum_overlap": 0,
+          "status": "PASS",
+          "test_patients": 35,
+          "test_spectra": 868
+        },
+        {
+          "development_patients": 35,
+          "development_spectra": 3473,
+          "outer_fold": 4,
+          "patient_overlap": 35,
+          "spectrum_overlap": 0,
+          "status": "PASS",
+          "test_patients": 35,
+          "test_spectra": 868
+        },
+        {
+          "development_patients": 35,
+          "development_spectra": 3473,
+          "outer_fold": 5,
+          "patient_overlap": 35,
+          "spectrum_overlap": 0,
+          "status": "PASS",
+          "test_patients": 35,
+          "test_spectra": 868
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "inner splits",
+      "check": "four exact inner folds per outer fold with one validation assignment per development spectrum",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "coverage_exact": true,
+        "partitions": 20,
+        "rows": 17364
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "candidate registries",
+      "check": "four pipelines, 33 models, and 129 exact joint candidates",
+      "details": "",
+      "expected": {
+        "joint": 129,
+        "models": 33,
+        "pipelines": 4
+      },
+      "observed": {
+        "family_counts": {
+          "ELASTIC_NET": 12,
+          "MEAN_ONLY": 1,
+          "PLSR": 8,
+          "RBF_SVR": 6,
+          "RIDGE": 6
+        },
+        "joint": 129,
+        "models": 33,
+        "pipelines": 4
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "outer-test isolation",
+      "check": "outer-test feature loading uses identifiers and X only",
+      "details": "",
+      "expected": true,
+      "observed": [
+        {
+          "columns": [
+            "spectrum_id",
+            "source_row",
+            "patient_id",
+            "outer_test_fold"
+          ],
+          "glucose_column_present": false,
+          "outer_fold": 1,
+          "rows": 869,
+          "status": "PASS",
+          "variables": 940
+        },
+        {
+          "columns": [
+            "spectrum_id",
+            "source_row",
+            "patient_id",
+            "outer_test_fold"
+          ],
+          "glucose_column_present": false,
+          "outer_fold": 2,
+          "rows": 868,
+          "status": "PASS",
+          "variables": 940
+        },
+        {
+          "columns": [
+            "spectrum_id",
+            "source_row",
+            "patient_id",
+            "outer_test_fold"
+          ],
+          "glucose_column_present": false,
+          "outer_fold": 3,
+          "rows": 868,
+          "status": "PASS",
+          "variables": 940
+        },
+        {
+          "columns": [
+            "spectrum_id",
+            "source_row",
+            "patient_id",
+            "outer_test_fold"
+          ],
+          "glucose_column_present": false,
+          "outer_fold": 4,
+          "rows": 868,
+          "status": "PASS",
+          "variables": 940
+        },
+        {
+          "columns": [
+            "spectrum_id",
+            "source_row",
+            "patient_id",
+            "outer_test_fold"
+          ],
+          "glucose_column_present": false,
+          "outer_fold": 5,
+          "rows": 868,
+          "status": "PASS",
+          "variables": 940
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "engine imports",
+      "check": "production engine imports both compatibility adapters and no Phase A fit class",
+      "details": "",
+      "expected": {
+        "adapter_imports": true,
+        "phase_a_fit_imports": []
+      },
+      "observed": {
+        "adapter_imports": true,
+        "phase_a_fit_imports": []
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "adapter contract",
+      "check": "exact membership, feature binding, and development-target binding APIs operational",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "model_fit_has_free_standing_y": false,
+        "model_fit_parameters": [
+          "self",
+          "X_train",
+          "spectrum_ids",
+          "source_rows",
+          "patient_ids",
+          "feature_binding",
+          "target_binding"
+        ],
+        "preprocessor_binding_parameters": [
+          "self",
+          "X_raw",
+          "spectrum_ids",
+          "source_rows",
+          "patient_ids"
+        ],
+        "preprocessor_fit_parameters": [
+          "self",
+          "X_train",
+          "spectrum_ids",
+          "source_rows",
+          "patient_ids"
+        ],
+        "target_binding_loader_callable": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "prediction lock",
+      "check": "future outer prediction schema contains no reference or error field",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_fold",
+        "selected_joint_candidate_id",
+        "selected_pipeline_id",
+        "selected_model_config_id",
+        "prediction_glucose_mmol_L",
+        "prediction_order",
+        "preprocessing_state_hash",
+        "model_state_hash"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_fold",
+        "selected_joint_candidate_id",
+        "selected_pipeline_id",
+        "selected_model_config_id",
+        "prediction_glucose_mmol_L",
+        "prediction_order",
+        "preprocessing_state_hash",
+        "model_state_hash"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "runtime architecture",
+      "check": "fold-specific execution, immutable resume journal, and prediction locking prepared",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "checkpoint_canary": {
+          "atomic_write_round_trip": true,
+          "candidate_digest_deterministic_under_metric_order": true,
+          "candidate_digest_rejects_mutation": true,
+          "checkpoint_key": [
+            "outer_fold",
+            "inner_fold",
+            "joint_candidate_id"
+          ]
+        },
+        "fold_specific_commands_present": true,
+        "prediction_schema_safe": true,
+        "required_functions": {
+          "commit_completed_candidate": true,
+          "execute_outer_fold": true,
+          "initialize_fold_runtime": true,
+          "load_validation_targets_after_prediction": true,
+          "validate_locked_fold": true,
+          "verify_fold_runtime": true
+        },
+        "resume_enabled": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "scope isolation",
+      "check": "no Phase A result path or Validation Optimism Gap calculation path",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "phase_a_result_path_absent": true,
+        "vog_counter": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "selection",
+      "check": "hash-gated frozen Script 23 selection implementation prepared without execution",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "callable": true,
+        "executed": false,
+        "source_sha256": "fa5378f014a2a9b689dbf1bf70665a25e7a359ab84524a96f2be34fb6259547d",
+        "tie_tolerance": 1e-12
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "thread policy",
+      "check": "all thread variables and effective numerical pools limited to one",
+      "details": "",
+      "expected": true,
+      "observed": {
+        "environment": {
+          "BLIS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1"
+        },
+        "threadpools": [
+          {
+            "architecture": "Haswell",
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libscipy_openblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.29"
+          },
+          {
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "vcomp",
+            "user_api": "openmp",
+            "version": null
+          },
+          {
+            "architecture": "Haswell",
+            "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libscipy_openblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.28"
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "preflight execution",
+      "check": "zero fitting, prediction, performance, Phase A result, and VOG activity",
+      "details": "",
+      "expected": {
+        "model_fits_executed": 0,
+        "outer_test_glucose_loaded": false,
+        "performance_values_calculated": 0,
+        "phase_a_results_read": false,
+        "predictions_generated": 0,
+        "preprocessing_fits_executed": 0,
+        "validation_optimism_gap_calculated": false
+      },
+      "observed": {
+        "model_fits_executed": 0,
+        "outer_test_glucose_loaded": false,
+        "performance_values_calculated": 0,
+        "phase_a_results_read": false,
+        "predictions_generated": 0,
+        "preprocessing_fits_executed": 0,
+        "preprocessing_transforms_executed": 0,
+        "validation_optimism_gap_calculated": false
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "check": "all frozen inputs unchanged during preflight",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "runtime isolation",
+      "check": "preflight does not create or alter the runtime directory",
+      "details": "",
+      "expected": {
+        "after": false,
+        "before": false
+      },
+      "observed": {
+        "after": false,
+        "before": false
+      },
+      "status": "PASS"
+    }
+  ],
+  "counters": {
+    "model_fits_executed": 0,
+    "outer_test_glucose_loaded": false,
+    "performance_values_calculated": 0,
+    "phase_a_results_read": false,
+    "predictions_generated": 0,
+    "preprocessing_fits_executed": 0,
+    "preprocessing_transforms_executed": 0,
+    "validation_optimism_gap_calculated": false
+  },
+  "created_at_utc": "2026-08-10T07:55:17Z",
+  "dataset": {
+    "patients": 35,
+    "raman_variables": 940,
+    "spectra": 4341
+  },
+  "engine_version": "1.0",
+  "governance": {
+    "compatibility_audit_status": "PASS",
+    "compatibility_sidecar_exact": true,
+    "frozen_hashes": {
+      "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "02_audit/joint_preprocessing_model_registry.csv": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "02_audit/phase_b_implementation_compatibility_hashes.sha256": "e2b526d7ecca13b6ec17987237d214dd50a42efc0de91c7aea127c84aa73dbc9",
+      "02_audit/phase_b_implementation_contract_amendment_01.md": "954c3b584303e98c02f75d44b7a1fdbdf0e8266026d4125f81ec8609c6d7be0d",
+      "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "05_modeling/phase_b_random_spectrum_leakage/inner_spectrum_fold_manifest.csv": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "05_modeling/phase_b_random_spectrum_leakage/outer_spectrum_fold_manifest.csv": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json": "b994f426b8567963f8fe1adb1009d1c24247eb0554b18b9a1fcf35796fe0db96",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_implementation_compatibility_audit.json": "91f4a41674d474f3dcc9a5a0e1de242988240e219dbdb47c3603b9956a1513ad",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_random_spectrum_validation_protocol.md": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_audit.json": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "05_modeling/phase_b_random_spectrum_leakage/phase_b_split_hashes.sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "05_modeling/phase_b_random_spectrum_leakage/split_balance_report.md": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "08_code/23_run_phase_b_random_spectrum_leakage.py": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+      "08_code/24_validate_phase_b_compatibility.py": "b736ec0f6f409edecefc2e106dadcfe8e70dd41ed1e685b00a9acff01427ded3",
+      "08_code/phase_b_model_adapter.py": "ee71d9bea148c60a555428789356cbe87bc571c88cb06121fdc67b6519fafc29",
+      "08_code/phase_b_preprocessing_adapter.py": "b28a1c4f99f4dd531239e63db83d590321c2661f4a5dc8c4330f6b39fbcfcbe7",
+      "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+      "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+    },
+    "phase_a_modules_unchanged": true,
+    "script_23_unchanged": true
+  },
+  "outer_test_feature_loading": [
+    {
+      "columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "glucose_column_present": false,
+      "outer_fold": 1,
+      "rows": 869,
+      "status": "PASS",
+      "variables": 940
+    },
+    {
+      "columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "glucose_column_present": false,
+      "outer_fold": 2,
+      "rows": 868,
+      "status": "PASS",
+      "variables": 940
+    },
+    {
+      "columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "glucose_column_present": false,
+      "outer_fold": 3,
+      "rows": 868,
+      "status": "PASS",
+      "variables": 940
+    },
+    {
+      "columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "glucose_column_present": false,
+      "outer_fold": 4,
+      "rows": 868,
+      "status": "PASS",
+      "variables": 940
+    },
+    {
+      "columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "glucose_column_present": false,
+      "outer_fold": 5,
+      "rows": 868,
+      "status": "PASS",
+      "variables": 940
+    }
+  ],
+  "preflight_version": "2.0",
+  "python": {
+    "executable": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3",
+    "version": "3.10.11"
+  },
+  "required_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "script_25_sha256": "e4691d2bf6449c68158c05450202678bf7b5dfa02cae8c6ca77e71e178440406",
+  "split_design": {
+    "inner_balance": [
+      {
+        "inner_fold": 1,
+        "outer_fold": 1,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 2,
+        "outer_fold": 1,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 3,
+        "outer_fold": 1,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 4,
+        "outer_fold": 1,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 1,
+        "outer_fold": 2,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 869
+      },
+      {
+        "inner_fold": 2,
+        "outer_fold": 2,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 3,
+        "outer_fold": 2,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 4,
+        "outer_fold": 2,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 1,
+        "outer_fold": 3,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 869
+      },
+      {
+        "inner_fold": 2,
+        "outer_fold": 3,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 3,
+        "outer_fold": 3,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 4,
+        "outer_fold": 3,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 1,
+        "outer_fold": 4,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 869
+      },
+      {
+        "inner_fold": 2,
+        "outer_fold": 4,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 3,
+        "outer_fold": 4,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 4,
+        "outer_fold": 4,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 1,
+        "outer_fold": 5,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2604,
+        "validation_patients": 35,
+        "validation_spectra": 869
+      },
+      {
+        "inner_fold": 2,
+        "outer_fold": 5,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 3,
+        "outer_fold": 5,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      },
+      {
+        "inner_fold": 4,
+        "outer_fold": 5,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "training_patients": 35,
+        "training_spectra": 2605,
+        "validation_patients": 35,
+        "validation_spectra": 868
+      }
+    ],
+    "inner_folds_per_outer": 4,
+    "intentional_patient_overlap_confirmed": true,
+    "outer_balance": [
+      {
+        "development_patients": 35,
+        "development_spectra": 3472,
+        "outer_fold": 1,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "test_patients": 35,
+        "test_spectra": 869
+      },
+      {
+        "development_patients": 35,
+        "development_spectra": 3473,
+        "outer_fold": 2,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "test_patients": 35,
+        "test_spectra": 868
+      },
+      {
+        "development_patients": 35,
+        "development_spectra": 3473,
+        "outer_fold": 3,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "test_patients": 35,
+        "test_spectra": 868
+      },
+      {
+        "development_patients": 35,
+        "development_spectra": 3473,
+        "outer_fold": 4,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "test_patients": 35,
+        "test_spectra": 868
+      },
+      {
+        "development_patients": 35,
+        "development_spectra": 3473,
+        "outer_fold": 5,
+        "patient_overlap": 35,
+        "spectrum_overlap": 0,
+        "status": "PASS",
+        "test_patients": 35,
+        "test_spectra": 868
+      }
+    ],
+    "outer_folds": 5,
+    "prohibited_spectrum_overlap_zero": true
+  },
+  "status": "PASS",
+  "thread_policy": {
+    "environment": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "threadpool_limit": 1,
+    "threadpools": [
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.29"
+      },
+      {
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.28"
+      }
+    ]
+  }
+}

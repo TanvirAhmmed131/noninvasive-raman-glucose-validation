@@ -1,0 +1,7 @@
+{
+  "new_code_sha256": "8f4ec2a59de5590c2f2d5ad22760479395d22f10f06049515a2fb6ba40f02eb6",
+  "previous_code_sha256": "cfd4b4aafe81277919c8b1cf4cf517b0e8a486ab3e91b8a46165d9b7d8cb1725",
+  "reason": "F11 visual review: move small-multiple grid top from0.94 to0.90 of canvas to separate main and first-row titles. All ten identities/raw channels and scales unchanged; prior attempt retained.",
+  "scientific_recipe_changes": 0,
+  "version": "v009"
+}

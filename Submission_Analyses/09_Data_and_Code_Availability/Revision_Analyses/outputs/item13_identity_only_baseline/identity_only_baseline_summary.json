@@ -1,0 +1,16 @@
+{
+  "fingerprint_patient_macro_accuracy": 0.8371270886249129,
+  "identity_only_pred": {
+    "pb_mae": 3.0544144101029005,
+    "pb_rmse": 3.923261032534881,
+    "mean_patient_bias": -0.02748659004270946
+  },
+  "oracle_identity_pred": {
+    "pb_mae": 2.9575451450395405,
+    "pb_rmse": 3.819752600689978,
+    "mean_patient_bias": -0.019043411898024876
+  },
+  "phase_B_pb_mae_for_reference": 2.322708839210933,
+  "phase_B_pb_rmse_for_reference": 3.0410882870698015,
+  "phase_A_pb_mae_for_reference": 3.4515890927376183
+}

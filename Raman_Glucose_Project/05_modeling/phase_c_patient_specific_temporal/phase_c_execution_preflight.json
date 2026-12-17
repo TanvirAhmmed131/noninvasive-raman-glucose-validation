@@ -1,0 +1,453 @@
+{
+  "activity_counters": {
+    "calibration_targets_loaded": 0,
+    "final_validation_glucose_loaded": false,
+    "phase_c_final_refits": 0,
+    "phase_c_inner_fits": 0,
+    "phase_c_lv_selections": 0,
+    "phase_c_oof_predictions": 0,
+    "phase_c_performance_calculations": 0,
+    "phase_c_validation_predictions": 0
+  },
+  "architecture": {
+    "exact_final_calibration_membership_implemented": true,
+    "exact_final_refit_sequence_implemented": true,
+    "exact_patient_local_membership_implemented": true,
+    "final_performance_calculation_absent": true,
+    "final_validation_target_isolation_implemented": true,
+    "generic_blocked_routes_absent": true,
+    "heldout_reference_loader_membership_sealed": true,
+    "implemented": true,
+    "patient_local_8_by_10_loop_implemented": true,
+    "phase_a_phase_b_results_absent": true,
+    "pooled_oof_rmse_and_tie_rule_implemented": true,
+    "prediction_first_inner_scoring_implemented": true,
+    "preflight_call_graph_isolated": true,
+    "reference_free_prediction_lock_implemented": true,
+    "required_adapter_methods_present": true,
+    "required_functions_present": true,
+    "selection_lock_before_validation_implemented": true
+  },
+  "artifact_type": "PHASE_C_PRODUCTION_EXECUTION_PREFLIGHT",
+  "check_summary": {
+    "failed": 0,
+    "passed": 18,
+    "total": 18
+  },
+  "checks": [
+    {
+      "category": "governance",
+      "expected": {
+        "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+        "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+        "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_implementation_compatibility_hashes.sha256": "922d3679e7d43f62567479898bf2a74741df9780efefafd7c3aaa2852e5530e2",
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/phase_c_temporal_protocol_hashes.sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "name": "all pinned Phase C and frozen Phase A hashes",
+      "observed": {
+        "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+        "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+        "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_implementation_compatibility_hashes.sha256": "922d3679e7d43f62567479898bf2a74741df9780efefafd7c3aaa2852e5530e2",
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/phase_c_temporal_protocol_hashes.sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "governance",
+      "expected": {
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "name": "temporal protocol sidecar exact",
+      "observed": {
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "governance",
+      "expected": {
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f"
+      },
+      "name": "compatibility sidecar exact",
+      "observed": {
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "compatibility",
+      "expected": true,
+      "name": "compatibility audit 15 of 15 zero-activity PASS",
+      "observed": {
+        "activity_counters": {
+          "final_validation_glucose_loaded": false,
+          "phase_c_final_refits": 0,
+          "phase_c_lv_selections": 0,
+          "phase_c_oof_predictions": 0,
+          "phase_c_performance_calculations": 0,
+          "phase_c_validation_predictions": 0
+        },
+        "check_summary": {
+          "failed": 0,
+          "passed": 15,
+          "total": 15
+        },
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": 33,
+      "name": "eligible patients",
+      "observed": 33,
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": 3279,
+      "name": "calibration spectra",
+      "observed": 3279,
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": {
+        "calibration": 3279,
+        "ineligible_insufficient_days": 231,
+        "unassigned_middle": 165,
+        "validation": 666
+      },
+      "name": "temporal role counts",
+      "observed": {
+        "calibration": 3279,
+        "ineligible_insufficient_days": 231,
+        "unassigned_middle": 165,
+        "validation": 666
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": true,
+      "name": "25 calibration days per patient",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": true,
+      "name": "10 inner blocks per patient",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "structure",
+      "expected": [
+        "PLS_N02",
+        "PLS_N04",
+        "PLS_N06",
+        "PLS_N08",
+        "PLS_N10",
+        "PLS_N12",
+        "PLS_N15",
+        "PLS_N20"
+      ],
+      "name": "eight PLSR candidates",
+      "observed": [
+        "PLS_N02",
+        "PLS_N04",
+        "PLS_N06",
+        "PLS_N08",
+        "PLS_N10",
+        "PLS_N12",
+        "PLS_N15",
+        "PLS_N20"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "workload",
+      "expected": 2640,
+      "name": "expected inner model fits",
+      "observed": 2640,
+      "status": "PASS"
+    },
+    {
+      "category": "workload",
+      "expected": 33,
+      "name": "expected selected final refits",
+      "observed": 33,
+      "status": "PASS"
+    },
+    {
+      "category": "workload",
+      "expected": 666,
+      "name": "expected final-validation predictions",
+      "observed": 666,
+      "status": "PASS"
+    },
+    {
+      "category": "architecture",
+      "expected": true,
+      "name": "future patient execution path",
+      "observed": {
+        "exact_final_calibration_membership_implemented": true,
+        "exact_final_refit_sequence_implemented": true,
+        "exact_patient_local_membership_implemented": true,
+        "final_performance_calculation_absent": true,
+        "final_validation_target_isolation_implemented": true,
+        "generic_blocked_routes_absent": true,
+        "heldout_reference_loader_membership_sealed": true,
+        "implemented": true,
+        "patient_local_8_by_10_loop_implemented": true,
+        "phase_a_phase_b_results_absent": true,
+        "pooled_oof_rmse_and_tie_rule_implemented": true,
+        "prediction_first_inner_scoring_implemented": true,
+        "preflight_call_graph_isolated": true,
+        "reference_free_prediction_lock_implemented": true,
+        "required_adapter_methods_present": true,
+        "required_functions_present": true,
+        "selection_lock_before_validation_implemented": true
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "scope",
+      "expected": true,
+      "name": "preflight zero-activity counters",
+      "observed": {
+        "calibration_targets_loaded": 0,
+        "final_validation_glucose_loaded": false,
+        "phase_c_final_refits": 0,
+        "phase_c_inner_fits": 0,
+        "phase_c_lv_selections": 0,
+        "phase_c_oof_predictions": 0,
+        "phase_c_performance_calculations": 0,
+        "phase_c_validation_predictions": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "output boundary",
+      "expected": true,
+      "name": "no pre-existing Phase C execution/result directory",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "expected": {
+        "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+        "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+        "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_implementation_compatibility_hashes.sha256": "922d3679e7d43f62567479898bf2a74741df9780efefafd7c3aaa2852e5530e2",
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/phase_c_temporal_protocol_hashes.sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "name": "governed inputs unchanged during structural gate",
+      "observed": {
+        "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+        "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+        "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+        "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+        "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+        "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+        "02_audit/phase_c_implementation_compatibility_hashes.sha256": "922d3679e7d43f62567479898bf2a74741df9780efefafd7c3aaa2852e5530e2",
+        "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+        "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+        "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+        "02_audit/phase_c_temporal_protocol_hashes.sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+        "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+        "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+        "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+        "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+        "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+        "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f",
+        "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+        "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "expected": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+      "name": "Script 31 unchanged during AST audit",
+      "observed": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+      "status": "PASS"
+    }
+  ],
+  "created_at_utc": "2026-08-24T07:05:40Z",
+  "data_access_boundary": {
+    "calibration_targets_loaded": 0,
+    "final_validation_glucose_loaded": false,
+    "metadata_access_mode": "SHA256_BYTES_ONLY",
+    "metadata_glucose_parsed": false,
+    "phase_a_performance_loaded": false,
+    "phase_b_result_loaded": false
+  },
+  "evaluation_authorized_by_this_run": false,
+  "governed_hashes": {
+    "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+    "01_raw_extracted/raman_axis.npy": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+    "01_raw_extracted/spectra.npy": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+    "02_audit/model_candidate_registry.csv": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+    "02_audit/model_implementation_hashes.sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+    "02_audit/model_protocol_hashes.sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+    "02_audit/original_style_candidate_patient_summary.csv": "851426111da3df9290adea144a109927427bd3c9246ac1aec138b6c6030d2a71",
+    "02_audit/original_style_candidate_split_manifest.csv": "b6f9dd723b1739ccef76c065cb54ceb7610e0537a995514cc4fb5ca7c6fda080",
+    "02_audit/original_style_reconstruction_protocol.md": "a7c883e305c0e6d18a5b52a2d5a66d9413383d484587e0e10113b3b6bac15279",
+    "02_audit/phase_c_implementation_compatibility_hashes.sha256": "922d3679e7d43f62567479898bf2a74741df9780efefafd7c3aaa2852e5530e2",
+    "02_audit/phase_c_implementation_contract_amendment_01.md": "1c46a6a57738feb7e39b44dd4ecd457fecb4074938410a95d386b31706fe62a6",
+    "02_audit/phase_c_inner_day_block_manifest.csv": "72bf2182f957d1bd4eb57ada9b45c869b7835d276058e35c820188a5f4733e9a",
+    "02_audit/phase_c_patient_specific_temporal_modeling_protocol.md": "fe5bfcc76670e72f380030a64ab5d5b12f700f33040e01d41a60988813fadc43",
+    "02_audit/phase_c_temporal_protocol_hashes.sha256": "b23082453e546f14be2b88c4b14d54ccbb9e9322dc319e7688a57df0a666365e",
+    "02_audit/preprocessing_candidate_registry.csv": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+    "02_audit/preprocessing_config.json": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+    "02_audit/preprocessing_implementation_hashes.sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+    "02_audit/preprocessing_protocol_hashes.sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+    "06_diagnostics/phase_c_implementation_compatibility_audit.json": "753c1e6df2d25c2580432f9b305d08ce730c5943512c44b9fee6bc5a5b3890e8",
+    "08_code/29_freeze_phase_c_patient_specific_temporal_protocol.py": "597fbfc6ce2a07dcd2caf0a948be1bad89fce4b7b378784021ad9fec18110fff",
+    "08_code/30_validate_phase_c_compatibility.py": "9725bc3f36731d622b50f0199f17eba659197473d2265f8a454965ebd20c122d",
+    "08_code/phase_c_model_adapter.py": "10739d4e7564987c51ffc3116c35b2d4977dc92dd7b45d6995f5b43cb970c78b",
+    "08_code/phase_c_preprocessing_adapter.py": "191952e8ac24d7a2818863491b7bafed9e3dab8751b82c158d17efe79331df9f",
+    "08_code/raman_models.py": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+    "08_code/raman_preprocessing.py": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+  },
+  "mode": "PREFLIGHT_ONLY",
+  "outputs": {
+    "preflight_json": "05_modeling/phase_c_patient_specific_temporal/phase_c_execution_preflight.json"
+  },
+  "required_label": "Approximate original-style patient-specific temporal benchmark; not an exact reproduction and not an unseen-patient evaluation.",
+  "schema_version": "1.0",
+  "script_31_sha256": "0245eb21d1a73adc87b491bc83eccebb98fd1148310acc5ec619b585bad4be5c",
+  "status": "PASS",
+  "structural_summary": {
+    "calibration_days_per_patient": 25,
+    "calibration_spectra": 3279,
+    "eligible_patients": 33,
+    "expected_final_selected_refits": 33,
+    "expected_inner_fits": 2640,
+    "expected_validation_predictions": 666,
+    "ineligible_spectra": 231,
+    "inner_block_day_counts": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "inner_blocks_per_patient": 10,
+    "pls_candidates": 8,
+    "reserved_validation_spectra": 666,
+    "unassigned_middle_spectra": 165
+  }
+}

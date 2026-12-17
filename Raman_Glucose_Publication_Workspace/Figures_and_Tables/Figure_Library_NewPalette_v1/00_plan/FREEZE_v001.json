@@ -1,0 +1,18 @@
+{
+  "bindings": {
+    "00_plan/ENVIRONMENT_v001.json": "108b385449e37e13fbf3feb93950f56b4328fee1489f11e44dc351bc1ae96b52",
+    "00_plan/FIGURE_PROTOCOL_v001.md": "01b90094ec554649431628f5f2e2564953478a18e5a61b79f9fd985620b49db3",
+    "00_plan/FIGURE_SPECIFICATIONS_v001.json": "3a20bae01711b1514edc7fa25f87b1625d2556491f4e763181ba9a1853539d0c",
+    "00_plan/SOURCE_MANIFEST_v001.json": "b84bda64784542bae542cfe1643a66b87c135c6bc8fa90ad03d5fa6a00f6c605",
+    "04_code/figure_specs_v001.py": "d8ede891fab53f158798c50d8ebe3fdbff6b66a6b01991ebcfb204270651cab2",
+    "04_code/manage_library_v001.py": "8721f021d6aa07f033e558efdc2384104f420af0fc3111eb51cc4faedd262fb7",
+    "04_code/render_library_v001.py": "415bb9b96defeabe141410c038c4853ba6af5e59eb1d2a0cf0a5006b26c445c0",
+    "04_code/source_catalog_v001.py": "12c008eab2af3c42d6212d45f8a85c51dbae34e18443f7c343853c6421968a9d",
+    "04_code/verify_library_v001.py": "bd0810a394decedcdbef121e1d6e38714a5ca5d8c92c8657a29117f0df4b9d6a",
+    "RUN_IDENTITY.json": "90e0270ad138cd3d2d67d3cfd5af5a6a225ac361b09f79693cd8a88fdea59ccf"
+  },
+  "created_at": "2026-11-05T15:53:47.140168+00:00",
+  "forbidden_scientific_operations_authorized": 0,
+  "reason": "Initial scientific recipes and independent verification frozen before any new display calculation",
+  "version": "v001"
+}

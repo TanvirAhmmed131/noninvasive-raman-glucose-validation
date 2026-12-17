@@ -1,0 +1,204 @@
+{
+  "status": "PASS: inputs authenticated, joins checked, stored metrics reproduced",
+  "tolerance": 1e-09,
+  "input_sha256": {
+    "01_raw_extracted/metadata.csv": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+    "05_modeling/participant_disjoint_nested_cv_phase_a/outer_test_predictions_locked.csv": "d096fc8694ad9b2ea4aac2f44597c2cf570e3e5a430382d62fc2b464d6ecfab1",
+    "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_01/outer_predictions_unreferenced.csv": "6bced13600e25c21a956cb7b3d6cf5875f40e562f12eee1143d39170a363e5cf",
+    "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_02/outer_predictions_unreferenced.csv": "b66f2fd945ec5849aa7ca38a779f34791519ce6aba96c0a1e3f35e42b80ad01a",
+    "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_03/outer_predictions_unreferenced.csv": "516e8d85c0ecceb3fb2712192be921737e81a0b659547c828baacb73c978d7d5",
+    "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_04/outer_predictions_unreferenced.csv": "a90738c757b404cb7851306ff0ff4f2a4842960747a1a9c6af943a645800a035",
+    "05_modeling/phase_b_random_spectrum_leakage/runtime/outer_fold_05/outer_predictions_unreferenced.csv": "941c81268d5ad358669f79e986fd79a581c086b937a94eb052938b6d8d40006e",
+    "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_predictions_with_reference.csv": "8b3d8114761ad6fa0727acabf3bb514476dd9257a869e8c430415ee98024db3e",
+    "08_external_replication/OSF_V32D4_wrist_replication_v1/outer_predictions_reference_free.csv": "bf2bc48278dbe6cbd2d922609a8b55297fbbf4307e765eb670d6b16d8baa80be",
+    "08_external_replication/OSF_V32D4_wrist_replication_v1/patient_metrics.csv": "441060a0be1c9a5fb66bf5ed20939ba9edc0de084f9acf6ee0885e8ab95e02ab",
+    "08_external_replication/OSF_V32D4_wrist_replication_v1/outer_split_manifest.csv": "c18d410abdc0fbd0646feb038ab9532b0827d71754ceadc7c9ca2ef0d71ec841"
+  },
+  "authority_sha256": {
+    "05_modeling/participant_disjoint_nested_cv_phase_a/final_evaluation/phase_a_headline_metrics.json": "39c7c46dc8c1f719aa4e71916a3b9577b2a3b61a5f6bc578d450944c26d8e227",
+    "05_modeling/phase_b_random_spectrum_leakage/final_evaluation/results/phase_b_final_metrics_and_validation_optimism_gap.json": "22900786ab10d963f3ed8d92cf5333a1041803a3b89db1a53a8bfda0838628b8",
+    "05_modeling/phase_c_patient_specific_temporal/final_evaluation/phase_c_final_metrics.json": "7e1c44727c3b4271188965229264abf87f181d7cd2011c4e4c47ab5e730fb32c",
+    "08_external_replication/OSF_V32D4_wrist_replication_v1/headline_metrics.json": "4013ba8419703da6a692f8f6e259ad694d6eefcf76e73c3e3fe78c65275aeac6"
+  },
+  "tasks": {
+    "Phase A": {
+      "n_patients": 35,
+      "n_prediction_events": 4341,
+      "pb_mae": 3.4515890927376183,
+      "pb_rmse": 4.430578182248001,
+      "pooled_mae": 3.4393373676431644,
+      "pooled_rmse": 4.406461936392546,
+      "pooled_mard_percent": 41.26667573710136,
+      "patient_balanced_mard_percent": 41.17568335465792,
+      "min_reference": 1.8,
+      "gate": {
+        "pb_mae": {
+          "stored": 3.4515890927376183,
+          "recomputed": 3.4515890927376183,
+          "abs_diff": 0.0
+        },
+        "pb_rmse": {
+          "stored": 4.430578182248001,
+          "recomputed": 4.430578182248001,
+          "abs_diff": 0.0
+        },
+        "pooled_mae": {
+          "stored": 3.4393373676431707,
+          "recomputed": 3.4393373676431644,
+          "abs_diff": 6.217248937900877e-15
+        },
+        "pooled_rmse": {
+          "stored": 4.406461936392549,
+          "recomputed": 4.406461936392546,
+          "abs_diff": 2.6645352591003757e-15
+        }
+      },
+      "units_of_error_metrics": "mmol/L"
+    },
+    "Phase B": {
+      "n_patients": 35,
+      "n_prediction_events": 4341,
+      "pb_mae": 2.322708839210933,
+      "pb_rmse": 3.0410882870698015,
+      "pooled_mae": 2.3109535303564184,
+      "pooled_rmse": 3.0216213054177667,
+      "pooled_mard_percent": 28.456363210583703,
+      "patient_balanced_mard_percent": 28.328514234231637,
+      "min_reference": 1.8,
+      "gate": {
+        "pb_mae": {
+          "stored": 2.322708839210933,
+          "recomputed": 2.322708839210933,
+          "abs_diff": 0.0
+        },
+        "pb_rmse": {
+          "stored": 3.0410882870698015,
+          "recomputed": 3.0410882870698015,
+          "abs_diff": 0.0
+        },
+        "pooled_mae": {
+          "stored": 2.3109535303564113,
+          "recomputed": 2.3109535303564184,
+          "abs_diff": 7.105427357601002e-15
+        },
+        "pooled_rmse": {
+          "stored": 3.0216213054177685,
+          "recomputed": 3.0216213054177667,
+          "abs_diff": 1.7763568394002505e-15
+        }
+      },
+      "units_of_error_metrics": "mmol/L"
+    },
+    "Phase C": {
+      "n_patients": 33,
+      "n_prediction_events": 666,
+      "pb_mae": 2.506047772934642,
+      "pb_rmse": 3.428698973604303,
+      "pooled_mae": 2.525695120788873,
+      "pooled_rmse": 3.430282998779189,
+      "pooled_mard_percent": 30.866358433213453,
+      "patient_balanced_mard_percent": 30.4810982636433,
+      "min_reference": 3.163157894736842,
+      "gate": {
+        "pb_mae": {
+          "stored": 2.5060477729346413,
+          "recomputed": 2.506047772934642,
+          "abs_diff": 8.881784197001252e-16
+        },
+        "pb_rmse": {
+          "stored": 3.4286989736043036,
+          "recomputed": 3.428698973604303,
+          "abs_diff": 4.440892098500626e-16
+        },
+        "pooled_mae": {
+          "stored": 2.5256951207888707,
+          "recomputed": 2.525695120788873,
+          "abs_diff": 2.220446049250313e-15
+        },
+        "pooled_rmse": {
+          "stored": 3.430282998779188,
+          "recomputed": 3.430282998779189,
+          "abs_diff": 1.3322676295501878e-15
+        }
+      },
+      "units_of_error_metrics": "mmol/L"
+    },
+    "EXT-PD": {
+      "n_patients": 45,
+      "n_prediction_events": 1765,
+      "pb_mae": 54.0755025737712,
+      "pb_rmse": 70.80447449651439,
+      "pooled_mae": 53.69735052881325,
+      "pooled_rmse": 70.59856532262201,
+      "pooled_mard_percent": 40.41041955938396,
+      "patient_balanced_mard_percent": 40.37207568973807,
+      "min_reference": 55.999999999999986,
+      "gate": {
+        "pb_mae": {
+          "stored": 54.075502573771196,
+          "recomputed": 54.0755025737712,
+          "abs_diff": 7.105427357601002e-15
+        },
+        "pb_rmse": {
+          "stored": 70.80447449651439,
+          "recomputed": 70.80447449651439,
+          "abs_diff": 0.0
+        },
+        "pooled_mae": {
+          "stored": 53.697350528813196,
+          "recomputed": 53.69735052881325,
+          "abs_diff": 5.684341886080802e-14
+        },
+        "pooled_rmse": {
+          "stored": 70.59856532262206,
+          "recomputed": 70.59856532262201,
+          "abs_diff": 5.684341886080802e-14
+        }
+      },
+      "participant_max_abs_residual": {
+        "MAE_p_mg_dL": 9.947598300641403e-14,
+        "MSE_p_mg_dL_squared": 5.093170329928398e-11
+      },
+      "units_of_error_metrics": "mg/dL"
+    },
+    "EXT-SL": {
+      "n_patients": 45,
+      "n_prediction_events": 1765,
+      "pb_mae": 37.4457683370608,
+      "pb_rmse": 50.983129767123955,
+      "pooled_mae": 37.04294660430901,
+      "pooled_rmse": 50.765098254402766,
+      "pooled_mard_percent": 27.0448590003542,
+      "patient_balanced_mard_percent": 27.124402074360553,
+      "min_reference": 56.000000000000014,
+      "gate": {
+        "pb_mae": {
+          "stored": 37.4457683370608,
+          "recomputed": 37.4457683370608,
+          "abs_diff": 0.0
+        },
+        "pb_rmse": {
+          "stored": 50.98312976712395,
+          "recomputed": 50.983129767123955,
+          "abs_diff": 7.105427357601002e-15
+        },
+        "pooled_mae": {
+          "stored": 37.04294660430899,
+          "recomputed": 37.04294660430901,
+          "abs_diff": 2.1316282072803006e-14
+        },
+        "pooled_rmse": {
+          "stored": 50.76509825440273,
+          "recomputed": 50.765098254402766,
+          "abs_diff": 3.552713678800501e-14
+        }
+      },
+      "participant_max_abs_residual": {
+        "MAE_p_mg_dL": 5.684341886080802e-14,
+        "MSE_p_mg_dL_squared": 1.8189894035458565e-11
+      },
+      "units_of_error_metrics": "mg/dL"
+    }
+  },
+  "external_reference_regime_agreement_max_abs_mg_dL": 1.1368683772161603e-13
+}

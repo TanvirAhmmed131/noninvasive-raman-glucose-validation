@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-08-11T05:39:21Z",
+  "fallback_authorized": false,
+  "outer_fold": 2,
+  "refit_attempts_authorized": 1,
+  "selected_joint_candidate_id": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+  "selected_model_config_id": "RIDGE_A0001",
+  "selected_pipeline_id": "PP02_SG15P1_SNV_MC",
+  "selected_rank": 1,
+  "selection_sha256": "aa54c1e94c100b524941751a89396a5eb9ccb73d957806999e5934fd9e3693a2",
+  "status": "IRREVERSIBLE_REFIT_INTENT"
+}

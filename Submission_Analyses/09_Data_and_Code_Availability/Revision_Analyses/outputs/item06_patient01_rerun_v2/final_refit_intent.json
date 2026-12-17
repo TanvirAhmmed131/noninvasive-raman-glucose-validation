@@ -1,0 +1,9 @@
+{
+  "artifact_type": "PHASE_C_FINAL_REFIT_INTENT",
+  "intent_boundary": "NO_AUTOMATIC_RETRY_AFTER_THIS_COMMIT",
+  "patient_id": 1,
+  "schema_version": "1.0",
+  "selected_model_config_id": "PLS_N15",
+  "selected_n_components": 15,
+  "selection_lock_sha256": "1f5b69b1e521e97c81facb84886cd9ccd33c9a0adbe5e8215359d8da02e7a99f"
+}

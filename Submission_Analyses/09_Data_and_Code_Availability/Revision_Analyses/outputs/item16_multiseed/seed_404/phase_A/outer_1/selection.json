@@ -1,0 +1,12 @@
+{
+  "seed": 404,
+  "phase": "A",
+  "outer_fold": 1,
+  "selected": "PP01_SG15P1_MC__SVR_C01_E01",
+  "refit_attempts": [
+    {
+      "candidate": "PP01_SG15P1_MC__SVR_C01_E01",
+      "refit": "ok"
+    }
+  ]
+}

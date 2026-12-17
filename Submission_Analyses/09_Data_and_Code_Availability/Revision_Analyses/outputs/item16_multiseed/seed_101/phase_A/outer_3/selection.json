@@ -1,0 +1,12 @@
+{
+  "seed": 101,
+  "phase": "A",
+  "outer_fold": 3,
+  "selected": "PP03_SG15P1_EMSC6_MC__RIDGE_A100000",
+  "refit_attempts": [
+    {
+      "candidate": "PP03_SG15P1_EMSC6_MC__RIDGE_A100000",
+      "refit": "ok"
+    }
+  ]
+}

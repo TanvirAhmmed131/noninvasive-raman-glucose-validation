@@ -1,0 +1,170 @@
+{
+  "complete_raman_range_policy": "Use the complete released 940-variable Raman range without cropping, resampling, interpolation, peak removal, clipping, winsorization, imputation, synthetic noise, DWT, ALS, derivatives as model inputs, feature selection, or peak selection.",
+  "emsc": {
+    "corrected_spectrum": "(x - additive_polynomial_baseline) / b",
+    "design_matrix_columns": [
+      "reference",
+      "t^0",
+      "t^1",
+      "t^2",
+      "t^3",
+      "t^4",
+      "t^5",
+      "t^6"
+    ],
+    "failure_rule": "Fail explicitly for non-finite b or abs(b) < 1e-8; do not clip, replace, or silently retain uncorrected spectra; negative b values are logged.",
+    "input": "Savitzky-Golay-smoothed spectrum",
+    "minimum_absolute_multiplicative_coefficient": 1e-08,
+    "normalized_coordinate": "t = 2 * (axis - axis_min) / (axis_max - axis_min) - 1",
+    "polynomial_degree": 6,
+    "reference": "Arithmetic mean of Savitzky-Golay-smoothed spectra in current training partition only",
+    "solver": "numpy.linalg.lstsq(B, x, rcond=None)"
+  },
+  "expected_axis_length": 940,
+  "expected_spectra_shape": [
+    4341,
+    940
+  ],
+  "feature_mean_centering": {
+    "apply": "subtract same training-derived center vector from corresponding training, inner-validation, and outer-test spectra",
+    "fit": "mean(transformed_training_spectra, axis=0)",
+    "unit_variance_scaling": false
+  },
+  "fit_apply_contract": {
+    "emsc_application": "EMSC coefficients are solved independently for the spectrum currently being transformed using only that spectrum, the fixed Raman-axis basis, and the training-derived EMSC reference; this is application-time transformation, not shared fitting or leakage.",
+    "shared_fitted_state": "EMSC reference, feature center vector, and any later model-specific scaler are training-derived shared state; validation and outer-test data never contribute to or modify it.",
+    "snv_application": "SNV computes mean and standard deviation independently from the spectrum currently being transformed, including validation and test spectra; this is application-time transformation, not shared fitting or leakage.",
+    "validation_and_test_may_transform_with_frozen_state": true
+  },
+  "nested_cv_fit_policy": {
+    "fitted_objects_not_reused_across_inner_folds": true,
+    "inner_fit": "Fit EMSC reference and feature center on the 21 inner-training patients only; apply to seven inner-validation patients.",
+    "outer_refit": "After inner selection, refit chosen candidate on all 28 outer-development patients and apply once to seven untouched outer-test patients.",
+    "outer_test_never_used_for_fit": true
+  },
+  "pipeline_selection": {
+    "complexity_ranks": {
+      "PP00_RAW_MC": 0,
+      "PP01_SG15P1_MC": 1,
+      "PP02_SG15P1_SNV_MC": 2,
+      "PP03_SG15P1_EMSC6_MC": 3
+    },
+    "not_performed_in_this_step": true,
+    "primary_metric": "patient-balanced MAE across inner-validation patients",
+    "tie_breaking": [
+      "lower patient-balanced MAE",
+      "lower patient-balanced RMSE",
+      "lower preprocessing complexity rank"
+    ],
+    "tie_tolerance": 1e-12
+  },
+  "pipelines": [
+    {
+      "complexity_rank": 0,
+      "emsc_enabled": false,
+      "exact_original_reproduction": false,
+      "feature_mean_centering": true,
+      "operation_order": "raw spectrum (all 940 Raman variables) -> training-fitted feature mean-centering",
+      "paper_inspired": false,
+      "pipeline_id": "PP00_RAW_MC",
+      "pipeline_name": "Raw spectrum plus training feature mean-centering",
+      "savitzky_golay_applied": false,
+      "snv_enabled": false,
+      "uses_all_940_raman_variables": true
+    },
+    {
+      "complexity_rank": 1,
+      "emsc_enabled": false,
+      "exact_original_reproduction": false,
+      "feature_mean_centering": true,
+      "operation_order": "raw spectrum (all 940 Raman variables) -> Savitzky-Golay smoothing -> training-fitted feature mean-centering",
+      "paper_inspired": false,
+      "pipeline_id": "PP01_SG15P1_MC",
+      "pipeline_name": "Savitzky-Golay smoothing plus training feature mean-centering",
+      "savitzky_golay_applied": true,
+      "snv_enabled": false,
+      "uses_all_940_raman_variables": true
+    },
+    {
+      "complexity_rank": 2,
+      "emsc_enabled": false,
+      "exact_original_reproduction": false,
+      "feature_mean_centering": true,
+      "operation_order": "raw spectrum (all 940 Raman variables) -> Savitzky-Golay smoothing -> spectrum-wise SNV -> training-fitted feature mean-centering",
+      "paper_inspired": false,
+      "pipeline_id": "PP02_SG15P1_SNV_MC",
+      "pipeline_name": "Savitzky-Golay smoothing plus SNV plus training feature mean-centering",
+      "savitzky_golay_applied": true,
+      "snv_enabled": true,
+      "uses_all_940_raman_variables": true
+    },
+    {
+      "complexity_rank": 3,
+      "emsc_enabled": true,
+      "exact_original_reproduction": false,
+      "feature_mean_centering": true,
+      "operation_order": "raw spectrum (all 940 Raman variables) -> Savitzky-Golay smoothing -> training-fitted sixth-order EMSC -> training-fitted feature mean-centering",
+      "paper_inspired": true,
+      "pipeline_id": "PP03_SG15P1_EMSC6_MC",
+      "pipeline_name": "Savitzky-Golay smoothing plus sixth-order EMSC plus training feature mean-centering",
+      "savitzky_golay_applied": true,
+      "snv_enabled": false,
+      "uses_all_940_raman_variables": true
+    }
+  ],
+  "prohibited_operations": [
+    "crop Raman range",
+    "resample Raman axis",
+    "interpolate spectra",
+    "remove peaks",
+    "clip intensities",
+    "winsorize",
+    "impute spectral values",
+    "synthetic noise",
+    "DWT",
+    "ALS",
+    "derivatives as model inputs",
+    "feature selection",
+    "peak selection",
+    "full-dataset preprocessing fit",
+    "glucose-informed preprocessing fit"
+  ],
+  "protocol_date": "2026-08-04",
+  "protocol_version": "1.1",
+  "savitzky_golay": {
+    "axis": "Raman-variable dimension",
+    "delta": 1.0,
+    "deriv": 0,
+    "fixed_globally_not_tuned": true,
+    "function": "scipy.signal.savgol_filter",
+    "mode": "interp",
+    "polyorder": 1,
+    "window_length": 15
+  },
+  "snv": {
+    "ddof": 1,
+    "definition": "(x - mean(x)) / std(x, ddof=1)",
+    "failure_rule": "Fail explicitly for non-finite standard deviation or standard deviation < 1e-12.",
+    "minimum_valid_standard_deviation": 1e-12,
+    "scope": "each individual spectrum"
+  },
+  "software_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "source_input_paths": {
+    "metadata": "01_raw_extracted/metadata.csv",
+    "original_style_reconstruction_protocol": "02_audit/original_style_reconstruction_protocol.md",
+    "participant_disjoint_inner_fold_manifest": "02_audit/participant_disjoint_inner_fold_manifest.csv",
+    "participant_disjoint_outer_fold_manifest": "02_audit/participant_disjoint_outer_fold_manifest.csv",
+    "participant_disjoint_patient_fold_summary": "02_audit/participant_disjoint_patient_fold_summary.csv",
+    "participant_disjoint_validation_hashes": "02_audit/participant_disjoint_validation_hashes.sha256",
+    "participant_disjoint_validation_protocol": "02_audit/participant_disjoint_validation_protocol.md",
+    "qc_policy_amendment_001": "02_audit/qc_policy_amendment_001.md",
+    "raman_axis": "01_raw_extracted/raman_axis.npy",
+    "spectra": "01_raw_extracted/spectra.npy"
+  }
+}

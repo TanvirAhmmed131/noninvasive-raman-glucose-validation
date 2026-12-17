@@ -1,0 +1,2064 @@
+{
+  "allowed_file_reads": [
+    "frozen Phase B protocol/manifests/audit/sidecar",
+    "frozen preprocessing/model registries and governed sidecars",
+    "metadata header, identifier columns, and whole-file SHA-256 only",
+    "raw spectra and Raman axis read-only memory maps",
+    "frozen preprocessing/model source text for compatibility audit only"
+  ],
+  "blockers": [
+    {
+      "code": "PHASE_B_IMPLEMENTATION_CONTRACT_INCOMPATIBLE",
+      "required_resolution": "Before full Phase B execution, authorize and freeze a numbered Phase B implementation-contract amendment plus separately governed compatibility adapters/tests that retain all numerical operations and hyperparameters while validating exact training spectrum membership. Do not alter Phase A-locked modules.",
+      "summary": "The locked Phase A preprocessing and model classes reject the 35-patient Phase B training partitions."
+    }
+  ],
+  "candidate_registry": {
+    "joint_candidates": 129,
+    "mean_baseline_selectable": true,
+    "model_configurations": 33,
+    "model_family_counts": {
+      "ELASTIC_NET": 12,
+      "MEAN_ONLY": 1,
+      "PLSR": 8,
+      "RBF_SVR": 6,
+      "RIDGE": 6
+    },
+    "preprocessing_pipelines": 4
+  },
+  "checks": [
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: phase_b_random_spectrum_validation_protocol.md",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: outer_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: inner_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: split_balance_report.md",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: phase_b_split_audit.json",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen artifacts",
+      "check": "required frozen Phase B file exists: phase_b_split_hashes.sha256",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "scientific label",
+      "check": "required leakage-stress-test label is exact",
+      "details": "",
+      "expected": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+      "observed": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen protocol",
+      "check": "outer splitter contract",
+      "details": "",
+      "expected": "StratifiedKFold(n_splits=5, shuffle=True, random_state=20260804)",
+      "observed": "present",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen protocol",
+      "check": "inner seed rule",
+      "details": "",
+      "expected": "20260804 + k",
+      "observed": "present",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "Phase B sidecar has exact governed entries",
+      "details": "",
+      "expected": [
+        "inner_spectrum_fold_manifest.csv",
+        "outer_spectrum_fold_manifest.csv",
+        "phase_b_random_spectrum_validation_protocol.md"
+      ],
+      "observed": [
+        "inner_spectrum_fold_manifest.csv",
+        "outer_spectrum_fold_manifest.csv",
+        "phase_b_random_spectrum_validation_protocol.md"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B SHA-256: phase_b_random_spectrum_validation_protocol.md",
+      "details": "",
+      "expected": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "observed": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B SHA-256: outer_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "observed": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B SHA-256: inner_spectrum_fold_manifest.csv",
+      "details": "",
+      "expected": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "observed": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B auxiliary SHA-256: split_balance_report.md",
+      "details": "",
+      "expected": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "observed": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B auxiliary SHA-256: phase_b_split_audit.json",
+      "details": "",
+      "expected": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "observed": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "frozen Phase B auxiliary SHA-256: phase_b_split_hashes.sha256",
+      "details": "",
+      "expected": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "observed": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen audit",
+      "check": "Phase B split audit status and all checks",
+      "details": "",
+      "expected": "PASSED and all PASS",
+      "observed": {
+        "check_count": 39,
+        "failed_count": 0,
+        "result": "PASSED"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "schemas",
+      "check": "outer manifest full schema exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_test_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_test_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "schemas",
+      "check": "inner manifest full schema exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_fold",
+        "inner_validation_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um",
+        "outer_fold",
+        "inner_validation_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "schemas",
+      "check": "metadata full schema exact",
+      "details": "",
+      "expected": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um"
+      ],
+      "observed": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "analysis_day",
+        "timestamp_raw",
+        "glucose_mmol_L",
+        "collection_depth_um",
+        "skin_thickness_um"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "structural outer manifest loader excludes glucose_mmol_L",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "structural inner manifest loader excludes glucose_mmol_L",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "outer manifest row count",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "unique outer spectrum IDs",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "unique outer source rows",
+      "details": "",
+      "expected": 4341,
+      "observed": 4341,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "source rows are zero-based 0..4340",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "dataset",
+      "check": "unique patients",
+      "details": "",
+      "expected": 35,
+      "observed": 35,
+      "status": "PASS"
+    },
+    {
+      "category": "mapping",
+      "check": "metadata identifier mapping equals frozen outer manifest",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "mapping",
+      "check": "metadata physical row order equals zero-based source_row",
+      "details": "Required for parser-level skiprows authorization by source_row.",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "split design",
+      "check": "spectrum split and patient stratification labels exact",
+      "details": "",
+      "expected": {
+        "split_unit": "SPECTRUM (spectrum_id membership)",
+        "stratification_label": "patient_id"
+      },
+      "observed": {
+        "inner_split_unit": [
+          "SPECTRUM"
+        ],
+        "inner_stratification": [
+          "patient_id"
+        ],
+        "outer_split_unit": [
+          "SPECTRUM"
+        ],
+        "outer_stratification": [
+          "patient_id"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "split design",
+      "check": "GroupKFold and patient-disjoint splitting are absent",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "seeds",
+      "check": "outer seed exact",
+      "details": "",
+      "expected": [
+        20260804
+      ],
+      "observed": [
+        20260804
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "raw features",
+      "check": "spectra.npy SHA-256",
+      "details": "",
+      "expected": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "observed": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+      "status": "PASS"
+    },
+    {
+      "category": "raw features",
+      "check": "raman_axis.npy SHA-256",
+      "details": "",
+      "expected": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "observed": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+      "status": "PASS"
+    },
+    {
+      "category": "raw features",
+      "check": "spectra shape",
+      "details": "",
+      "expected": [
+        4341,
+        940
+      ],
+      "observed": [
+        4341,
+        940
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "raw features",
+      "check": "Raman axis shape",
+      "details": "",
+      "expected": [
+        940
+      ],
+      "observed": [
+        940
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "raw features",
+      "check": "Raman axis finite and strictly increasing",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "outer folds",
+      "check": "five outer folds",
+      "details": "",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer folds",
+      "check": "exact development/test spectrum counts",
+      "details": "",
+      "expected": {
+        "1": {
+          "development": 3472,
+          "test": 869
+        },
+        "2": {
+          "development": 3473,
+          "test": 868
+        },
+        "3": {
+          "development": 3473,
+          "test": 868
+        },
+        "4": {
+          "development": 3473,
+          "test": 868
+        },
+        "5": {
+          "development": 3473,
+          "test": 868
+        }
+      },
+      "observed": {
+        "1": {
+          "development": 3472,
+          "test": 869
+        },
+        "2": {
+          "development": 3473,
+          "test": 868
+        },
+        "3": {
+          "development": 3473,
+          "test": 868
+        },
+        "4": {
+          "development": 3473,
+          "test": 868
+        },
+        "5": {
+          "development": 3473,
+          "test": 868
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "outer folds",
+      "check": "development/test spectrum overlap is zero",
+      "details": "",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "outer folds",
+      "check": "all 35 patients intentionally overlap development/test",
+      "details": "",
+      "expected": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "observed": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "outer-test raw feature loader excludes glucose in all folds",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "inner folds",
+      "check": "inner manifest row count",
+      "details": "",
+      "expected": 17364,
+      "observed": 17364,
+      "status": "PASS"
+    },
+    {
+      "category": "inner folds",
+      "check": "four exact inner folds per outer development set",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "inner folds",
+      "check": "exact inner training/validation spectrum counts",
+      "details": "",
+      "expected": {
+        "1": {
+          "1": {
+            "training": 2604,
+            "validation": 868
+          },
+          "2": {
+            "training": 2604,
+            "validation": 868
+          },
+          "3": {
+            "training": 2604,
+            "validation": 868
+          },
+          "4": {
+            "training": 2604,
+            "validation": 868
+          }
+        },
+        "2": {
+          "1": {
+            "training": 2604,
+            "validation": 869
+          },
+          "2": {
+            "training": 2605,
+            "validation": 868
+          },
+          "3": {
+            "training": 2605,
+            "validation": 868
+          },
+          "4": {
+            "training": 2605,
+            "validation": 868
+          }
+        },
+        "3": {
+          "1": {
+            "training": 2604,
+            "validation": 869
+          },
+          "2": {
+            "training": 2605,
+            "validation": 868
+          },
+          "3": {
+            "training": 2605,
+            "validation": 868
+          },
+          "4": {
+            "training": 2605,
+            "validation": 868
+          }
+        },
+        "4": {
+          "1": {
+            "training": 2604,
+            "validation": 869
+          },
+          "2": {
+            "training": 2605,
+            "validation": 868
+          },
+          "3": {
+            "training": 2605,
+            "validation": 868
+          },
+          "4": {
+            "training": 2605,
+            "validation": 868
+          }
+        },
+        "5": {
+          "1": {
+            "training": 2604,
+            "validation": 869
+          },
+          "2": {
+            "training": 2605,
+            "validation": 868
+          },
+          "3": {
+            "training": 2605,
+            "validation": 868
+          },
+          "4": {
+            "training": 2605,
+            "validation": 868
+          }
+        }
+      },
+      "observed": {
+        "1.1": {
+          "training": 2604,
+          "validation": 868
+        },
+        "1.2": {
+          "training": 2604,
+          "validation": 868
+        },
+        "1.3": {
+          "training": 2604,
+          "validation": 868
+        },
+        "1.4": {
+          "training": 2604,
+          "validation": 868
+        },
+        "2.1": {
+          "training": 2604,
+          "validation": 869
+        },
+        "2.2": {
+          "training": 2605,
+          "validation": 868
+        },
+        "2.3": {
+          "training": 2605,
+          "validation": 868
+        },
+        "2.4": {
+          "training": 2605,
+          "validation": 868
+        },
+        "3.1": {
+          "training": 2604,
+          "validation": 869
+        },
+        "3.2": {
+          "training": 2605,
+          "validation": 868
+        },
+        "3.3": {
+          "training": 2605,
+          "validation": 868
+        },
+        "3.4": {
+          "training": 2605,
+          "validation": 868
+        },
+        "4.1": {
+          "training": 2604,
+          "validation": 869
+        },
+        "4.2": {
+          "training": 2605,
+          "validation": 868
+        },
+        "4.3": {
+          "training": 2605,
+          "validation": 868
+        },
+        "4.4": {
+          "training": 2605,
+          "validation": 868
+        },
+        "5.1": {
+          "training": 2604,
+          "validation": 869
+        },
+        "5.2": {
+          "training": 2605,
+          "validation": 868
+        },
+        "5.3": {
+          "training": 2605,
+          "validation": 868
+        },
+        "5.4": {
+          "training": 2605,
+          "validation": 868
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "inner folds",
+      "check": "inner training/validation spectrum overlap is zero",
+      "details": "",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "inner folds",
+      "check": "all 35 patients intentionally overlap inner training/validation",
+      "details": "",
+      "expected": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "observed": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "seeds",
+      "check": "inner seeds equal 20260804 + outer_fold",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "metadata SHA-256",
+      "details": "",
+      "expected": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "observed": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "registry SHA-256: preprocessing_candidate_registry.csv",
+      "details": "",
+      "expected": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "observed": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "registry SHA-256: model_candidate_registry.csv",
+      "details": "",
+      "expected": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "observed": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+      "status": "PASS"
+    },
+    {
+      "category": "frozen hashes",
+      "check": "registry SHA-256: joint_preprocessing_model_registry.csv",
+      "details": "",
+      "expected": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "observed": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+      "status": "PASS"
+    },
+    {
+      "category": "registries",
+      "check": "four frozen pipeline IDs and ranks",
+      "details": "",
+      "expected": {
+        "ids": [
+          "PP00_RAW_MC",
+          "PP01_SG15P1_MC",
+          "PP02_SG15P1_SNV_MC",
+          "PP03_SG15P1_EMSC6_MC"
+        ],
+        "ranks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "observed": {
+        "ids": [
+          "PP00_RAW_MC",
+          "PP01_SG15P1_MC",
+          "PP02_SG15P1_SNV_MC",
+          "PP03_SG15P1_EMSC6_MC"
+        ],
+        "ranks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "registries",
+      "check": "33 frozen model configurations by family",
+      "details": "",
+      "expected": {
+        "ELASTIC_NET": 12,
+        "MEAN_ONLY": 1,
+        "PLSR": 8,
+        "RBF_SVR": 6,
+        "RIDGE": 6
+      },
+      "observed": {
+        "ELASTIC_NET": 12,
+        "MEAN_ONLY": 1,
+        "PLSR": 8,
+        "RBF_SVR": 6,
+        "RIDGE": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "registries",
+      "check": "129 compatible joint candidates with reconciled identities/ranks",
+      "details": "",
+      "expected": 129,
+      "observed": 129,
+      "status": "PASS"
+    },
+    {
+      "category": "registries",
+      "check": "mean baseline remains selectable only with PP00_RAW_MC",
+      "details": "",
+      "expected": [
+        "PP00_RAW_MC"
+      ],
+      "observed": [
+        "PP00_RAW_MC"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection contract",
+      "check": "frozen selection field order",
+      "details": "",
+      "expected": [
+        "patient_balanced_mae_mmol_L",
+        "patient_balanced_rmse_mmol_L",
+        "preprocessing_complexity_rank",
+        "model_family_complexity_rank",
+        "within_family_rank",
+        "joint_candidate_id"
+      ],
+      "observed": [
+        "patient_balanced_mae_mmol_L",
+        "patient_balanced_rmse_mmol_L",
+        "preprocessing_complexity_rank",
+        "model_family_complexity_rank",
+        "within_family_rank",
+        "joint_candidate_id"
+      ],
+      "status": "PASS"
+    },
+    {
+      "category": "selection contract",
+      "check": "tie tolerance",
+      "details": "",
+      "expected": 1e-12,
+      "observed": 1e-12,
+      "status": "PASS"
+    },
+    {
+      "category": "selection contract",
+      "check": "frozen tolerance-aware ranking function is defined but not executed",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "governed implementations",
+      "check": "all preprocessing/model protocol and implementation sidecars match",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "development target authorization is derived from exact frozen fold membership",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "development target loader uses fold-derived composite keys and parser-level outer-test row skipping",
+      "details": "A same-patient synthetic canary contains a nonnumeric prohibited outer-test target; parser-level row skipping prevents its conversion or materialization in the returned target table.",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "public development target loader is sealed to frozen manifest and metadata hashes",
+      "details": "Synthetic negative canary is rejected at the frozen outer-manifest hash gate before target parsing.",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "real metadata glucose values materialized during preflight",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "target provenance",
+      "check": "outer-test glucose loaded",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "execution compatibility",
+      "check": "frozen preprocessing implementation accepts Phase B training partitions",
+      "details": "Every Phase B inner-training and outer-development partition contains all 35 patients but fewer than all 4,341 spectra. The frozen Phase A classes require 21/28 patients and explicitly reject 35. They must not be monkey-patched, bypassed with false patient IDs, or edited because their hashes govern locked Phase A outputs.",
+      "expected": {
+        "INNER_TRAIN": 35,
+        "OUTER_DEVELOPMENT_REFIT": 35
+      },
+      "observed": {
+        "INNER_TRAIN": 21,
+        "OUTER_DEVELOPMENT_REFIT": 28
+      },
+      "status": "FAIL"
+    },
+    {
+      "category": "execution compatibility",
+      "check": "frozen model implementation accepts Phase B training partitions",
+      "details": "Every Phase B inner-training and outer-development partition contains all 35 patients but fewer than all 4,341 spectra. The frozen Phase A classes require 21/28 patients and explicitly reject 35. They must not be monkey-patched, bypassed with false patient IDs, or edited because their hashes govern locked Phase A outputs.",
+      "expected": {
+        "INNER_TRAIN": 35,
+        "OUTER_DEVELOPMENT_REFIT": 35
+      },
+      "observed": {
+        "INNER_TRAIN": 21,
+        "OUTER_DEVELOPMENT_REFIT": 28
+      },
+      "status": "FAIL"
+    },
+    {
+      "category": "threads",
+      "check": "thread environment set to one before numerical imports",
+      "details": "",
+      "expected": {
+        "BLIS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "observed": {
+        "BLIS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "status": "PASS"
+    },
+    {
+      "category": "threads",
+      "check": "effective numerical thread pools limited to one",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "preprocessing_fit_calls",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "preprocessing_transform_calls",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "estimator_fit_calls",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "prediction_calls",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "performance_calculations",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "phase_a_result_reads",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "validation_optimism_gap_calculations",
+      "details": "",
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "zero execution",
+      "check": "full fitting command is enabled",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "selection isolation",
+      "check": "Phase A results used for Phase B selection",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "selection isolation",
+      "check": "Validation Optimism Gap calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "selection isolation",
+      "check": "prediction-performance values calculated",
+      "details": "",
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    {
+      "category": "immutability",
+      "check": "frozen Phase B files unchanged during preflight checks",
+      "details": "",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "created_at_utc": "2026-08-10T04:14:13Z",
+  "dataset": {
+    "patients": 35,
+    "raman_variables": 940,
+    "spectra": 4341
+  },
+  "execution_counters": {
+    "estimator_fit_calls": 0,
+    "performance_calculations": 0,
+    "phase_a_result_reads": 0,
+    "prediction_calls": 0,
+    "preprocessing_fit_calls": 0,
+    "preprocessing_transform_calls": 0,
+    "validation_optimism_gap_calculations": 0
+  },
+  "fit_apply_contract": {
+    "inner_model_target_scope": "inner-training targets only",
+    "inner_shared_preprocessing_fit_scope": "inner-training spectra only",
+    "inner_validation_target_use": "scoring only after prediction",
+    "outer_model_target_scope": "outer-development targets only",
+    "outer_shared_preprocessing_fit_scope": "outer-development spectra only",
+    "outer_test_state_contribution": false,
+    "per_spectrum_snv_and_emsc_application_is_shared_fit": false
+  },
+  "full_fitting_enabled": false,
+  "hashes": {
+    "execution_script_sha256": "f1eea62af9d8db6dbe2cd02a66e86ff43019ce3ce62dbb8368c12fecb677ce9e",
+    "governed_sidecars": {
+      "model_implementation_hashes.sha256": {
+        "all_match": true,
+        "entries": {
+          "19_implement_models_and_leakage_tests.py": {
+            "expected": "43e9b985b2ccbeea1fbb5369c91edc65280cc6c5cb0b4569b0895dbf8d008c78",
+            "match": true,
+            "observed": "43e9b985b2ccbeea1fbb5369c91edc65280cc6c5cb0b4569b0895dbf8d008c78"
+          },
+          "joint_candidate_smoke_audit.csv": {
+            "expected": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352",
+            "match": true,
+            "observed": "ad8c07b35f940ac1bcdc8412bd23ff9afba222a875b6c3663a4c1f7df62a0352"
+          },
+          "model_factory_audit.csv": {
+            "expected": "54e1d105ad29ff91203e1f30bc29c06c00b28912e4b1a7e280c58399b43cfb25",
+            "match": true,
+            "observed": "54e1d105ad29ff91203e1f30bc29c06c00b28912e4b1a7e280c58399b43cfb25"
+          },
+          "model_implementation_report.md": {
+            "expected": "d78596d3275c282fa89da8a7750de08627fbc9eac9077a9c1d29b70bb7d52e80",
+            "match": true,
+            "observed": "d78596d3275c282fa89da8a7750de08627fbc9eac9077a9c1d29b70bb7d52e80"
+          },
+          "model_leakage_test_results.csv": {
+            "expected": "b85f3c9f6c67163d17d9433c806f4b462e4449cd1322ae1d5cf47cfcacedd582",
+            "match": true,
+            "observed": "b85f3c9f6c67163d17d9433c806f4b462e4449cd1322ae1d5cf47cfcacedd582"
+          },
+          "model_numerical_failure_log.csv": {
+            "expected": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881",
+            "match": true,
+            "observed": "408342cf8994bd7641fdeb8b9886ad2dd044a717a6089d67a3c9360beb80a881"
+          },
+          "raman_models.py": {
+            "expected": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb",
+            "match": true,
+            "observed": "211880e080b41b29989763729e7bcbd57f0ef0e51bc542541f848afd6ad6ddbb"
+          }
+        },
+        "expected_members": [
+          "19_implement_models_and_leakage_tests.py",
+          "joint_candidate_smoke_audit.csv",
+          "model_factory_audit.csv",
+          "model_implementation_report.md",
+          "model_leakage_test_results.csv",
+          "model_numerical_failure_log.csv",
+          "raman_models.py"
+        ],
+        "expected_sidecar_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "members_exact": true,
+        "observed_members": [
+          "19_implement_models_and_leakage_tests.py",
+          "joint_candidate_smoke_audit.csv",
+          "model_factory_audit.csv",
+          "model_implementation_report.md",
+          "model_leakage_test_results.csv",
+          "model_numerical_failure_log.csv",
+          "raman_models.py"
+        ],
+        "observed_sidecar_sha256": "777ae7e7d4a63fc27e4932f6e2166be2758016269c689565f6abc8e36431feb7",
+        "sidecar_hash_match": true
+      },
+      "model_protocol_hashes.sha256": {
+        "all_match": true,
+        "entries": {
+          "joint_preprocessing_model_registry.csv": {
+            "expected": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+            "match": true,
+            "observed": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd"
+          },
+          "model_candidate_registry.csv": {
+            "expected": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+            "match": true,
+            "observed": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15"
+          },
+          "model_fit_apply_contract.csv": {
+            "expected": "f5edcdee07a03a795630e50f06e0b3135c629d0a62860cc18950872b62a0b7d0",
+            "match": true,
+            "observed": "f5edcdee07a03a795630e50f06e0b3135c629d0a62860cc18950872b62a0b7d0"
+          },
+          "model_selection_config.json": {
+            "expected": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d",
+            "match": true,
+            "observed": "c1aed1eb74a8050e1fa6369ffae28a724969bcd8dab4fc3fb81dc544a593a32d"
+          },
+          "model_selection_protocol.md": {
+            "expected": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25",
+            "match": true,
+            "observed": "8bd39f40c84fa5208bc1c5e7f94226f5a589dcf71ce5f27c6076d460403aed25"
+          },
+          "model_workload_report.md": {
+            "expected": "5d61fc89a9e35c153be43e88a5271b6670bee94af1b48d9d4c964c89b7865e98",
+            "match": true,
+            "observed": "5d61fc89a9e35c153be43e88a5271b6670bee94af1b48d9d4c964c89b7865e98"
+          }
+        },
+        "expected_members": [
+          "joint_preprocessing_model_registry.csv",
+          "model_candidate_registry.csv",
+          "model_fit_apply_contract.csv",
+          "model_selection_config.json",
+          "model_selection_protocol.md",
+          "model_workload_report.md"
+        ],
+        "expected_sidecar_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "members_exact": true,
+        "observed_members": [
+          "joint_preprocessing_model_registry.csv",
+          "model_candidate_registry.csv",
+          "model_fit_apply_contract.csv",
+          "model_selection_config.json",
+          "model_selection_protocol.md",
+          "model_workload_report.md"
+        ],
+        "observed_sidecar_sha256": "1223798a3d44de45827bd1d73909e8ba61c60450bc131bfd16bea7f4f74c8fdd",
+        "sidecar_hash_match": true
+      },
+      "preprocessing_implementation_hashes.sha256": {
+        "all_match": true,
+        "entries": {
+          "17_implement_preprocessing_and_leakage_tests.py": {
+            "expected": "32bcc29f4245f630179e8a042d10f239ee043a6c2eaea7af60a171d646651f8a",
+            "match": true,
+            "observed": "32bcc29f4245f630179e8a042d10f239ee043a6c2eaea7af60a171d646651f8a"
+          },
+          "preprocessing_implementation_report.md": {
+            "expected": "073c2818c9a8b046a30cf1ac74e5b8167d8191358afb5c8aa69250aaab5b01d2",
+            "match": true,
+            "observed": "073c2818c9a8b046a30cf1ac74e5b8167d8191358afb5c8aa69250aaab5b01d2"
+          },
+          "preprocessing_leakage_test_results.csv": {
+            "expected": "76f511e08a6642653cb21ca464ba408090b77292ce3d67cb6decbd5c7cefaf2e",
+            "match": true,
+            "observed": "76f511e08a6642653cb21ca464ba408090b77292ce3d67cb6decbd5c7cefaf2e"
+          },
+          "preprocessing_numerical_failure_log.csv": {
+            "expected": "3f1f355aa164e79dbb66b906ed9a84b420d7cdcb601c3c2fe40647128990f4fa",
+            "match": true,
+            "observed": "3f1f355aa164e79dbb66b906ed9a84b420d7cdcb601c3c2fe40647128990f4fa"
+          },
+          "preprocessing_outer_candidate_validity.csv": {
+            "expected": "574ce17d06753eb020c3bf4cba5211abe02643cefbe65f2b1ee9ba7b17e2a2c8",
+            "match": true,
+            "observed": "574ce17d06753eb020c3bf4cba5211abe02643cefbe65f2b1ee9ba7b17e2a2c8"
+          },
+          "preprocessing_partition_audit.csv": {
+            "expected": "012d03fc32294cdff974c13186442638ac035574ba3eeb9c2ac1ce2d5d89eb2e",
+            "match": true,
+            "observed": "012d03fc32294cdff974c13186442638ac035574ba3eeb9c2ac1ce2d5d89eb2e"
+          },
+          "raman_preprocessing.py": {
+            "expected": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0",
+            "match": true,
+            "observed": "5590e2a409d4060b733688d241bd2380e7465a8a9b726de742fbf32a3cda5bd0"
+          }
+        },
+        "expected_members": [
+          "17_implement_preprocessing_and_leakage_tests.py",
+          "preprocessing_implementation_report.md",
+          "preprocessing_leakage_test_results.csv",
+          "preprocessing_numerical_failure_log.csv",
+          "preprocessing_outer_candidate_validity.csv",
+          "preprocessing_partition_audit.csv",
+          "raman_preprocessing.py"
+        ],
+        "expected_sidecar_sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "members_exact": true,
+        "observed_members": [
+          "17_implement_preprocessing_and_leakage_tests.py",
+          "preprocessing_implementation_report.md",
+          "preprocessing_leakage_test_results.csv",
+          "preprocessing_numerical_failure_log.csv",
+          "preprocessing_outer_candidate_validity.csv",
+          "preprocessing_partition_audit.csv",
+          "raman_preprocessing.py"
+        ],
+        "observed_sidecar_sha256": "7dcace053ffecd21582b7b3680de812dc8a1767728f4ae4a39cc3d7938eb5bd3",
+        "sidecar_hash_match": true
+      },
+      "preprocessing_protocol_hashes.sha256": {
+        "all_match": true,
+        "entries": {
+          "preprocessing_candidate_registry.csv": {
+            "expected": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+            "match": true,
+            "observed": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba"
+          },
+          "preprocessing_config.json": {
+            "expected": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422",
+            "match": true,
+            "observed": "51bdb087f4388999c710fcd9a02e4b737d0328ace89c6dcd3c12fe7ead648422"
+          },
+          "preprocessing_fit_apply_contract.csv": {
+            "expected": "41762450b9812517b5b03d5df5993f44a149c27288be076f320d85e2014aa231",
+            "match": true,
+            "observed": "41762450b9812517b5b03d5df5993f44a149c27288be076f320d85e2014aa231"
+          },
+          "preprocessing_leakage_test_plan.md": {
+            "expected": "1f9113d400459057abaee19aac12cdaff978788882b7b8556f113ff122b95432",
+            "match": true,
+            "observed": "1f9113d400459057abaee19aac12cdaff978788882b7b8556f113ff122b95432"
+          },
+          "preprocessing_protocol.md": {
+            "expected": "9f4cd1c64445f682a9ec6b626c72e4baa2d7d01ef121dec9e212c7fcb56f9949",
+            "match": true,
+            "observed": "9f4cd1c64445f682a9ec6b626c72e4baa2d7d01ef121dec9e212c7fcb56f9949"
+          }
+        },
+        "expected_members": [
+          "preprocessing_candidate_registry.csv",
+          "preprocessing_config.json",
+          "preprocessing_fit_apply_contract.csv",
+          "preprocessing_leakage_test_plan.md",
+          "preprocessing_protocol.md"
+        ],
+        "expected_sidecar_sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "members_exact": true,
+        "observed_members": [
+          "preprocessing_candidate_registry.csv",
+          "preprocessing_config.json",
+          "preprocessing_fit_apply_contract.csv",
+          "preprocessing_leakage_test_plan.md",
+          "preprocessing_protocol.md"
+        ],
+        "observed_sidecar_sha256": "00e87fcafdcf22b8d88bb0c812e2469b17eb62c1dd981e2aab0bf7e3ea9558d4",
+        "sidecar_hash_match": true
+      }
+    },
+    "metadata": {
+      "expected": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd",
+      "match": true,
+      "observed": "42e49cb7281bd29425aae4e7dedabfa0c8105d48d94612d77b435924bc50cfdd"
+    },
+    "phase_b_auxiliary": {
+      "phase_b_split_audit.json": {
+        "expected": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+        "match": true,
+        "observed": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407"
+      },
+      "phase_b_split_hashes.sha256": {
+        "expected": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+        "match": true,
+        "observed": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4"
+      },
+      "split_balance_report.md": {
+        "expected": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e",
+        "match": true,
+        "observed": "94868578917ecd949e904fcd6be585cc7c23f48d95cd73adc0e84fac129e356e"
+      }
+    },
+    "phase_b_frozen": {
+      "inner_spectrum_fold_manifest.csv": {
+        "expected": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+        "match": true,
+        "observed": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4",
+        "sidecar": "a7b7ee17d530c01f3910ab6a32008013cb2e2f4c6c802ab2256a37c120a063e4"
+      },
+      "outer_spectrum_fold_manifest.csv": {
+        "expected": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+        "match": true,
+        "observed": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0",
+        "sidecar": "63d455b1ffa10805947b82fc5793d1ee63d4475142945e36a12b4d92cabcc4e0"
+      },
+      "phase_b_random_spectrum_validation_protocol.md": {
+        "expected": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+        "match": true,
+        "observed": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8",
+        "sidecar": "10cc2968d35e0c87b7c609d1429633f387bd7eeed421f6d7cc4f6d494a9163f8"
+      }
+    },
+    "phase_b_split_audit_sha256": "33143279ee8e8fcb01c10a924c55752ce3aeb9810bcb3992e97da45e7961d407",
+    "phase_b_split_sidecar_sha256": "7cb0805028a01d65c7ba74bf451cf0df6c6c67683bc419b40197aee5f75b25b4",
+    "raw_features": {
+      "raman_axis.npy": {
+        "expected": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c",
+        "match": true,
+        "observed": "883498f3e48a314ca68564378d931ec3dd768bf2c761e6cd455bdbc7135ab86c"
+      },
+      "spectra.npy": {
+        "expected": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d",
+        "match": true,
+        "observed": "eb3d7a1c831fecd36d46a9c826abb8a65be419553ea3acbac9adbcd369fc5e3d"
+      }
+    },
+    "registries": {
+      "joint_preprocessing_model_registry.csv": {
+        "expected": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd",
+        "match": true,
+        "observed": "54e334268f3b9623d25af83ba2b6483de2cd7841fbe03c3f6ab2da210694b7fd"
+      },
+      "model_candidate_registry.csv": {
+        "expected": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15",
+        "match": true,
+        "observed": "5bedabc6103021925fec8b09cf450b3c85cedffa0f6a0a7f7b6837f344bffe15"
+      },
+      "preprocessing_candidate_registry.csv": {
+        "expected": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba",
+        "match": true,
+        "observed": "6a4c02a3cee08417c9292db5d95b6b7d7984c4d27e0a8b0c57709d42621df4ba"
+      }
+    }
+  },
+  "implementation_compatibility": {
+    "frozen_model_fit_stage_counts": {
+      "INNER_TRAIN": 21,
+      "OUTER_DEVELOPMENT_REFIT": 28
+    },
+    "frozen_preprocessing_fit_stage_counts": {
+      "INNER_TRAIN": 21,
+      "OUTER_DEVELOPMENT_REFIT": 28
+    },
+    "model_supports_phase_b": false,
+    "phase_b_training_partition_patient_counts": [
+      35
+    ],
+    "preprocessing_supports_phase_b": false,
+    "status": "BLOCKED"
+  },
+  "inner_balance": [
+    {
+      "inner_fold": 1,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 1,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 2,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 3,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 4,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 1,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2604,
+      "validation_patients": 35,
+      "validation_spectra": 869
+    },
+    {
+      "inner_fold": 2,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 3,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    },
+    {
+      "inner_fold": 4,
+      "outer_fold": 5,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0,
+      "training_patients": 35,
+      "training_spectra": 2605,
+      "validation_patients": 35,
+      "validation_spectra": 868
+    }
+  ],
+  "only_output_created": "05_modeling/phase_b_random_spectrum_leakage/phase_b_execution_preflight.json",
+  "outer_balance": [
+    {
+      "development_patients": 35,
+      "development_spectra": 3472,
+      "outer_fold": 1,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 869,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 2,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 3,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 4,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    },
+    {
+      "development_patients": 35,
+      "development_spectra": 3473,
+      "outer_fold": 5,
+      "outer_test_patients": 35,
+      "outer_test_spectra": 868,
+      "overlapping_patients": 35,
+      "overlapping_spectra": 0
+    }
+  ],
+  "outer_test_feature_loads": [
+    {
+      "feature_shape": [
+        869,
+        940
+      ],
+      "features_finite": true,
+      "glucose_column_present": false,
+      "identifier_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "outer_fold": 1
+    },
+    {
+      "feature_shape": [
+        868,
+        940
+      ],
+      "features_finite": true,
+      "glucose_column_present": false,
+      "identifier_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "outer_fold": 2
+    },
+    {
+      "feature_shape": [
+        868,
+        940
+      ],
+      "features_finite": true,
+      "glucose_column_present": false,
+      "identifier_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "outer_fold": 3
+    },
+    {
+      "feature_shape": [
+        868,
+        940
+      ],
+      "features_finite": true,
+      "glucose_column_present": false,
+      "identifier_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "outer_fold": 4
+    },
+    {
+      "feature_shape": [
+        868,
+        940
+      ],
+      "features_finite": true,
+      "glucose_column_present": false,
+      "identifier_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold"
+      ],
+      "outer_fold": 5
+    }
+  ],
+  "phase_a_result_files_read": [],
+  "phase_a_results_used_for_phase_b_selection": false,
+  "prediction_performance_values": [],
+  "preflight_version": "1.0",
+  "protocol_version": "1.0",
+  "readiness": "REVIEW_REQUIRED",
+  "required_label": "Intentional random spectrum-level subject-leakage stress test. Not a valid estimate of unseen-patient generalization.",
+  "selection_contract": {
+    "joint_registry_row_order_preserved": true,
+    "metrics_unrounded": true,
+    "ordered_fields": [
+      "patient_balanced_mae_mmol_L",
+      "patient_balanced_rmse_mmol_L",
+      "preprocessing_complexity_rank",
+      "model_family_complexity_rank",
+      "within_family_rank",
+      "joint_candidate_id"
+    ],
+    "selection_executed_during_preflight": false,
+    "selection_weighting": "patient-balanced scoring",
+    "tie_rule": "absolute metric difference strictly smaller than 1e-12",
+    "tie_tolerance": 1e-12,
+    "training_weighting": "unweighted spectrum-level fitting"
+  },
+  "software_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.11",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "split_design": {
+    "group_k_fold_used": false,
+    "inner_folds_per_outer": 4,
+    "inner_seed_rule": "20260804 + outer_fold",
+    "intentional_patient_overlap": true,
+    "outer_folds": 5,
+    "outer_seed": 20260804,
+    "patient_disjoint": false,
+    "stratification_label": "patient_id",
+    "unit": "spectrum_id"
+  },
+  "status": "FAIL",
+  "target_provenance": {
+    "authorization_key": [
+      "spectrum_id",
+      "source_row",
+      "patient_id"
+    ],
+    "development_loader_canary": {
+      "allowed_spectrum_count": 1,
+      "allowed_spectrum_id_hash": "bd2ebb6ca271fe4635d0b833a6935228a38f0f3d842c700e67e4ecb62602e1ba",
+      "authorization_columns": [
+        "spectrum_id",
+        "source_row",
+        "patient_id"
+      ],
+      "loaded_spectrum_count": 1,
+      "loaded_spectrum_id_hash": "bd2ebb6ca271fe4635d0b833a6935228a38f0f3d842c700e67e4ecb62602e1ba",
+      "parser_level_disallowed_row_skip": true,
+      "patient_only_authorization": false
+    },
+    "fold_authorizations": [
+      {
+        "authorization_overlap": 0,
+        "authorized_development_spectra": 3472,
+        "authorized_spectrum_id_hash": "9ff749e97fc001c89179e446a33ee9d5a691659e2e53144404e776833a4c16a8",
+        "outer_fold": 1,
+        "outer_test_spectrum_id_hash": "cb9be5340ec6754edf88a3ff34240390bb635efab489fac31979f679e366f41e",
+        "prohibited_outer_test_spectra": 869
+      },
+      {
+        "authorization_overlap": 0,
+        "authorized_development_spectra": 3473,
+        "authorized_spectrum_id_hash": "18e4b1e9c2266129224c14404ab24c7c755e855c8a9792f00ada3fe9920d12f3",
+        "outer_fold": 2,
+        "outer_test_spectrum_id_hash": "12d3182fd090b22a0eb0a07c1b76e51040aef89d8a6ceee58e6beab86d4a7f04",
+        "prohibited_outer_test_spectra": 868
+      },
+      {
+        "authorization_overlap": 0,
+        "authorized_development_spectra": 3473,
+        "authorized_spectrum_id_hash": "4b0bc7bef25e5f5f53940749db6c24d105494eb8b4a6930a146a8c77067f05e8",
+        "outer_fold": 3,
+        "outer_test_spectrum_id_hash": "2a1ad18750866ac77f9eafff207e8933dd6b24ddb56b0b39ea6e41f6a16c3099",
+        "prohibited_outer_test_spectra": 868
+      },
+      {
+        "authorization_overlap": 0,
+        "authorized_development_spectra": 3473,
+        "authorized_spectrum_id_hash": "899aa5f8dbad61b733b2a66e73944bcf476dfa096032851e77b7cd70e2076484",
+        "outer_fold": 4,
+        "outer_test_spectrum_id_hash": "d7118e27e3bfcf7c2020068c60b3be5f80c2631777963023e238c8bb45fe61b3",
+        "prohibited_outer_test_spectra": 868
+      },
+      {
+        "authorization_overlap": 0,
+        "authorized_development_spectra": 3473,
+        "authorized_spectrum_id_hash": "b1e434ea49ec875427c33c87dd99cca3df26902fd9599d0a0bafe5bf9f50f078",
+        "outer_fold": 5,
+        "outer_test_spectrum_id_hash": "651e6b7bb246880cdc183a986aeb4e0b0b154166da9b22cb1d617c398ec88f0d",
+        "prohibited_outer_test_spectra": 868
+      }
+    ],
+    "outer_test_glucose_loaded": false,
+    "outer_test_loader_columns": [
+      "spectrum_id",
+      "source_row",
+      "patient_id",
+      "outer_test_fold"
+    ],
+    "outer_test_reference_available_to_future_prediction_lock": false,
+    "patient_only_authorization_prohibited": true,
+    "public_loader_sealed_to_frozen_hashes": true,
+    "real_metadata_glucose_values_materialized": false,
+    "structural_manifest_columns_loaded": {
+      "inner": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_fold",
+        "inner_validation_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ],
+      "outer": [
+        "spectrum_id",
+        "source_row",
+        "patient_id",
+        "outer_test_fold",
+        "split_unit",
+        "stratification_label",
+        "random_seed"
+      ]
+    }
+  },
+  "thread_policy": {
+    "candidate_concurrency": false,
+    "effective_threadpools": [
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.29"
+      },
+      {
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.28"
+      }
+    ],
+    "environment": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "future_numerical_region_threadpool_limit": 1,
+    "joblib_parallel": false,
+    "multiprocessing": false
+  },
+  "validation_optimism_gap_calculated": false
+}

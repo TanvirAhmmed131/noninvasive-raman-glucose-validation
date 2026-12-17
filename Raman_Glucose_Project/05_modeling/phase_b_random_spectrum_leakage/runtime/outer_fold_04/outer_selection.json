@@ -1,0 +1,18 @@
+{
+  "candidate_ranking_sha256": "4e8f0883551c86f645b763d7e6e096d670b0ef199f051b573383fa4efd3ea998",
+  "candidate_summary_sha256": "88ff1e6ed5f8c596cd7bb0f80bf76cd88b35ec908de9fa5cd1d4c21f1761be23",
+  "fallback_candidate_authorized": false,
+  "mean_patient_bias_mmol_L": 0.012861262207301903,
+  "outer_fold": 4,
+  "patient_balanced_mae_mmol_L": 2.3380789036142136,
+  "patient_balanced_rmse_mmol_L": 3.063106276768529,
+  "selected_at_utc": "2026-08-12T06:08:20Z",
+  "selected_joint_candidate_id": "PP02_SG15P1_SNV_MC__RIDGE_A0001",
+  "selected_model_config_id": "RIDGE_A0001",
+  "selected_pipeline_id": "PP02_SG15P1_SNV_MC",
+  "selected_rank": 1,
+  "selection_hierarchy": "patient_balanced_MAE; patient_balanced_RMSE; preprocessing_complexity_rank; model_family_complexity_rank; within_family_rank; joint_candidate_id",
+  "selection_uses_outer_test_reference": false,
+  "tie_tolerance": 1e-12,
+  "valid_candidates": 106
+}

@@ -1,0 +1,130 @@
+joint_candidate_id,success,failure,n_pred,seconds
+PP00_RAW_MC__DUMMY_MEAN,True,,834,0.11508009996032342
+PP00_RAW_MC__RIDGE_A0001,True,,834,4.176165200013202
+PP00_RAW_MC__RIDGE_A0010,True,,834,2.3361662999959663
+PP00_RAW_MC__RIDGE_A0100,True,,834,1.503703799971845
+PP00_RAW_MC__RIDGE_A1000,True,,834,0.9918306000181474
+PP00_RAW_MC__RIDGE_A10000,True,,834,0.6181964999996126
+PP00_RAW_MC__RIDGE_A100000,True,,834,0.6146465000347234
+PP00_RAW_MC__PLS_N02,True,,834,0.3743710999842733
+PP00_RAW_MC__PLS_N04,True,,834,0.5340080000460148
+PP00_RAW_MC__PLS_N06,True,,834,0.695014099997934
+PP00_RAW_MC__PLS_N08,True,,834,0.8478981999796815
+PP00_RAW_MC__PLS_N10,True,,834,1.0570891999523155
+PP00_RAW_MC__PLS_N12,True,,834,1.1234047000179999
+PP00_RAW_MC__PLS_N15,True,,834,1.509552200033795
+PP00_RAW_MC__PLS_N20,True,,834,1.80521730001783
+PP00_RAW_MC__ENET_A01_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.635e+04, tolerance: 4.602e-02",0,600.9961017000023
+PP00_RAW_MC__ENET_A01_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.070e+04, tolerance: 4.602e-02",0,523.7868065999937
+PP00_RAW_MC__ENET_A01_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.165e+03, tolerance: 4.602e-02",0,465.53219810000155
+PP00_RAW_MC__ENET_A02_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.542e+03, tolerance: 4.602e-02",0,525.5744845000445
+PP00_RAW_MC__ENET_A02_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.730e+01, tolerance: 4.602e-02",0,459.3925807000487
+PP00_RAW_MC__ENET_A02_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.565e-01, tolerance: 4.602e-02",0,502.3206043999526
+PP00_RAW_MC__ENET_A03_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.636e+01, tolerance: 4.602e-02",0,507.4187027000007
+PP00_RAW_MC__ENET_A03_L02,True,,834,40.14627259998815
+PP00_RAW_MC__ENET_A03_L03,True,,834,5.401202699984424
+PP00_RAW_MC__ENET_A04_L01,True,,834,2.2951102000079118
+PP00_RAW_MC__ENET_A04_L02,True,,834,0.5173015999607742
+PP00_RAW_MC__ENET_A04_L03,True,,834,0.5211524000042118
+PP00_RAW_MC__SVR_C01_E01,True,,834,37.8519096999662
+PP00_RAW_MC__SVR_C01_E02,True,,834,35.60144880000735
+PP00_RAW_MC__SVR_C02_E01,True,,834,62.140759200032335
+PP00_RAW_MC__SVR_C02_E02,True,,834,57.83468009997159
+PP00_RAW_MC__SVR_C03_E01,True,,834,247.1631386000081
+PP00_RAW_MC__SVR_C03_E02,True,,834,275.2288693000446
+PP01_SG15P1_MC__RIDGE_A0001,True,,834,3.2120887000346556
+PP01_SG15P1_MC__RIDGE_A0010,True,,834,2.121173000021372
+PP01_SG15P1_MC__RIDGE_A0100,True,,834,1.3503325000056066
+PP01_SG15P1_MC__RIDGE_A1000,True,,834,1.000960599980317
+PP01_SG15P1_MC__RIDGE_A10000,True,,834,0.7050534999580123
+PP01_SG15P1_MC__RIDGE_A100000,True,,834,0.586572400003206
+PP01_SG15P1_MC__PLS_N02,True,,834,0.3423338999855332
+PP01_SG15P1_MC__PLS_N04,True,,834,0.5118418000056408
+PP01_SG15P1_MC__PLS_N06,True,,834,0.6290653999894857
+PP01_SG15P1_MC__PLS_N08,True,,834,0.8646139000193216
+PP01_SG15P1_MC__PLS_N10,True,,834,0.9357072000275366
+PP01_SG15P1_MC__PLS_N12,True,,834,1.1069982999470085
+PP01_SG15P1_MC__PLS_N15,True,,834,1.3285406000213698
+PP01_SG15P1_MC__PLS_N20,True,,834,1.757645000005141
+PP01_SG15P1_MC__ENET_A01_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.696e+04, tolerance: 4.602e-02",0,568.2865899999742
+PP01_SG15P1_MC__ENET_A01_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.051e+04, tolerance: 4.602e-02",0,521.3593454000074
+PP01_SG15P1_MC__ENET_A01_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.468e+03, tolerance: 4.602e-02",0,472.2035485000233
+PP01_SG15P1_MC__ENET_A02_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.868e+03, tolerance: 4.602e-02",0,523.7766541999881
+PP01_SG15P1_MC__ENET_A02_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.184e+02, tolerance: 4.602e-02",0,447.0938213999616
+PP01_SG15P1_MC__ENET_A02_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.920e+00, tolerance: 4.602e-02",0,408.5111111999722
+PP01_SG15P1_MC__ENET_A03_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.600e+01, tolerance: 4.602e-02",0,500.9844524000073
+PP01_SG15P1_MC__ENET_A03_L02,True,,834,24.041408699995372
+PP01_SG15P1_MC__ENET_A03_L03,True,,834,11.108245499955956
+PP01_SG15P1_MC__ENET_A04_L01,True,,834,2.5783243000041693
+PP01_SG15P1_MC__ENET_A04_L02,True,,834,0.5333640000317246
+PP01_SG15P1_MC__ENET_A04_L03,True,,834,0.5071202000253834
+PP01_SG15P1_MC__SVR_C01_E01,True,,834,37.879083600011654
+PP01_SG15P1_MC__SVR_C01_E02,True,,834,34.46947630000068
+PP01_SG15P1_MC__SVR_C02_E01,True,,834,64.6597347999923
+PP01_SG15P1_MC__SVR_C02_E02,True,,834,61.59257089998573
+PP01_SG15P1_MC__SVR_C03_E01,True,,834,275.9341337000369
+PP01_SG15P1_MC__SVR_C03_E02,True,,834,262.674751500017
+PP02_SG15P1_SNV_MC__RIDGE_A0001,True,,834,8.822423900011927
+PP02_SG15P1_SNV_MC__RIDGE_A0010,True,,834,4.84733459999552
+PP02_SG15P1_SNV_MC__RIDGE_A0100,True,,834,2.6943466999800876
+PP02_SG15P1_SNV_MC__RIDGE_A1000,True,,834,1.5963450000272132
+PP02_SG15P1_SNV_MC__RIDGE_A10000,True,,834,1.0469356999965385
+PP02_SG15P1_SNV_MC__RIDGE_A100000,True,,834,0.7236356000066735
+PP02_SG15P1_SNV_MC__PLS_N02,True,,834,0.330056999984663
+PP02_SG15P1_SNV_MC__PLS_N04,True,,834,0.4913833000464365
+PP02_SG15P1_SNV_MC__PLS_N06,True,,834,0.6960807000286877
+PP02_SG15P1_SNV_MC__PLS_N08,True,,834,0.7961053000180982
+PP02_SG15P1_SNV_MC__PLS_N10,True,,834,0.9529217999661341
+PP02_SG15P1_SNV_MC__PLS_N12,True,,834,1.1108405000413768
+PP02_SG15P1_SNV_MC__PLS_N15,True,,834,1.3572624999796972
+PP02_SG15P1_SNV_MC__PLS_N20,True,,834,1.7009862999548204
+PP02_SG15P1_SNV_MC__ENET_A01_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.364e+04, tolerance: 4.602e-02",0,594.4268905000063
+PP02_SG15P1_SNV_MC__ENET_A01_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.171e+04, tolerance: 4.602e-02",0,537.0012550000101
+PP02_SG15P1_SNV_MC__ENET_A01_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.137e+03, tolerance: 4.602e-02",0,459.21421669999836
+PP02_SG15P1_SNV_MC__ENET_A02_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.318e+03, tolerance: 4.602e-02",0,527.7678560999921
+PP02_SG15P1_SNV_MC__ENET_A02_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.045e+02, tolerance: 4.602e-02",0,452.83760050003184
+PP02_SG15P1_SNV_MC__ENET_A02_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.082e+00, tolerance: 4.602e-02",0,421.86464250000427
+PP02_SG15P1_SNV_MC__ENET_A03_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.807e-01, tolerance: 4.602e-02",0,559.3374619999668
+PP02_SG15P1_SNV_MC__ENET_A03_L02,True,,834,24.066115199995693
+PP02_SG15P1_SNV_MC__ENET_A03_L03,True,,834,12.347136800002772
+PP02_SG15P1_SNV_MC__ENET_A04_L01,True,,834,5.802005800011102
+PP02_SG15P1_SNV_MC__ENET_A04_L02,True,,834,0.6664707000018097
+PP02_SG15P1_SNV_MC__ENET_A04_L03,True,,834,0.4658029999700375
+PP02_SG15P1_SNV_MC__SVR_C01_E01,True,,834,38.380017399962526
+PP02_SG15P1_SNV_MC__SVR_C01_E02,True,,834,33.38964389998
+PP02_SG15P1_SNV_MC__SVR_C02_E01,True,,834,76.88731730001746
+PP02_SG15P1_SNV_MC__SVR_C02_E02,True,,834,78.82521030004136
+PP02_SG15P1_SNV_MC__SVR_C03_E01,True,,834,385.5411366999615
+PP02_SG15P1_SNV_MC__SVR_C03_E02,True,,834,395.8764833000023
+PP03_SG15P1_EMSC6_MC__RIDGE_A0001,True,,834,21.534343699982855
+PP03_SG15P1_EMSC6_MC__RIDGE_A0010,True,,834,10.559672700008377
+PP03_SG15P1_EMSC6_MC__RIDGE_A0100,True,,834,5.305830499972217
+PP03_SG15P1_EMSC6_MC__RIDGE_A1000,True,,834,2.5840675000217743
+PP03_SG15P1_EMSC6_MC__RIDGE_A10000,True,,834,1.507325700018555
+PP03_SG15P1_EMSC6_MC__RIDGE_A100000,True,,834,0.9507326000020839
+PP03_SG15P1_EMSC6_MC__PLS_N02,True,,834,0.3538354999618605
+PP03_SG15P1_EMSC6_MC__PLS_N04,True,,834,0.4827532999916002
+PP03_SG15P1_EMSC6_MC__PLS_N06,True,,834,0.6225647999672219
+PP03_SG15P1_EMSC6_MC__PLS_N08,True,,834,0.7716701999888755
+PP03_SG15P1_EMSC6_MC__PLS_N10,True,,834,0.9687464999733493
+PP03_SG15P1_EMSC6_MC__PLS_N12,True,,834,1.165976500022225
+PP03_SG15P1_EMSC6_MC__PLS_N15,True,,834,1.3607758000143804
+PP03_SG15P1_EMSC6_MC__PLS_N20,True,,834,1.7049654999864288
+PP03_SG15P1_EMSC6_MC__ENET_A01_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.523e+03, tolerance: 4.602e-02",0,616.4192036999739
+PP03_SG15P1_EMSC6_MC__ENET_A01_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.257e+02, tolerance: 4.602e-02",0,523.0495811000001
+PP03_SG15P1_EMSC6_MC__ENET_A01_L03,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.579e+02, tolerance: 4.602e-02",0,447.75427320000017
+PP03_SG15P1_EMSC6_MC__ENET_A02_L01,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.830e+02, tolerance: 4.602e-02",0,520.0184116999735
+PP03_SG15P1_EMSC6_MC__ENET_A02_L02,False,"ModelConvergenceError:Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.705e+00, tolerance: 4.602e-02",0,483.0108973000315
+PP03_SG15P1_EMSC6_MC__ENET_A02_L03,True,,834,310.46333160001086
+PP03_SG15P1_EMSC6_MC__ENET_A03_L01,True,,834,205.12887459999183
+PP03_SG15P1_EMSC6_MC__ENET_A03_L02,True,,834,16.781257299997378
+PP03_SG15P1_EMSC6_MC__ENET_A03_L03,True,,834,7.816507900017314
+PP03_SG15P1_EMSC6_MC__ENET_A04_L01,True,,834,3.1983920999919064
+PP03_SG15P1_EMSC6_MC__ENET_A04_L02,True,,834,1.1371857000049204
+PP03_SG15P1_EMSC6_MC__ENET_A04_L03,True,,834,1.026347099978011
+PP03_SG15P1_EMSC6_MC__SVR_C01_E01,True,,834,36.80020070000319
+PP03_SG15P1_EMSC6_MC__SVR_C01_E02,True,,834,34.630703400005586
+PP03_SG15P1_EMSC6_MC__SVR_C02_E01,True,,834,78.4464297000086
+PP03_SG15P1_EMSC6_MC__SVR_C02_E02,True,,834,72.41802690003533
+PP03_SG15P1_EMSC6_MC__SVR_C03_E01,True,,834,438.9870665000053
+PP03_SG15P1_EMSC6_MC__SVR_C03_E02,True,,834,447.34243840002455
