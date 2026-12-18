@@ -2,7 +2,9 @@
 
 Code and derived data for:
 
-> Ahmmed T, Kim S. Validation design and reported error of noninvasive Raman glucose estimation: Participant-disjoint versus same-participant testing in two cohorts. Manuscript submitted for publication.
+> Ahmmed T, Kim S. Validation design and reported error of noninvasive Raman glucose estimation: Participant-disjoint versus same-participant testing in two cohorts.
+
+Archived version: doi:10.5281/zenodo.25380200
 
 The repository holds the analysis code, fold assignments, locked predictions and stored results behind every result reported in the manuscript, its tables and figures, and its supporting information. Code is under the MIT License (`LICENSE`). Derived data are under CC BY 4.0 with attribution to the two source datasets (`DATA_LICENSE.md`). Please cite the article and this repository (`CITATION.cff`).
 
