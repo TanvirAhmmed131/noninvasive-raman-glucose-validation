@@ -10,7 +10,14 @@ authors:
     given-names: Sungho
     affiliation: "Department of Electronic Engineering, Yeungnam University, Gyeongsan, South Korea"
 license: MIT
-doi: "10.5281/zenodo.25380200"
+abstract: "Analysis code, fold assignments, locked predictions and stored results for the article 'Validation design and reported error of noninvasive Raman glucose estimation: Participant-disjoint versus same-participant testing in two cohorts'. The archive reproduces every result reported in the article, its tables and figures, and its supporting information; verification/verify_results.py checks the reported values against the stored results. Code is released under the MIT License and derived data under CC BY 4.0 (DATA_LICENSE.md). The two source datasets are not redistributed."
+keywords:
+  - Raman spectroscopy
+  - noninvasive glucose monitoring
+  - validation design
+  - cross-validation
+  - data leakage
+  - diabetes
 version: "1.0.0"
 date-released: "2026-12-18"
 preferred-citation:
