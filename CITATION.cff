@@ -18,6 +18,14 @@ keywords:
   - cross-validation
   - data leakage
   - diabetes
+doi: "10.5281/zenodo.25381826"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25381826"
+    description: "Version 1.0.0 archived on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25381825"
+    description: "All versions on Zenodo (concept DOI)"
 version: "1.0.0"
 date-released: "2026-12-18"
 preferred-citation:
